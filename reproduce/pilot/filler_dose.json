@@ -1,0 +1,159 @@
+{
+  "maxerror_integer_repeat": 6.217248937900877e-15,
+  "cases": [
+    {
+      "seed": 81,
+      "key": 20,
+      "label": 4,
+      "head": 0,
+      "full_crossings_grid": [
+        0.8764520865927036
+      ],
+      "shadow_short_crossings_exact": [],
+      "shadow_long_crossings_grid": [
+        0.5405361735110789
+      ],
+      "short_frozen_numerator_k1": 2.6547498760020165,
+      "full_numerator_k1": -0.33529339406060255,
+      "cue_masses_long": [
+        0.6452873069877249,
+        0.478579593312919
+      ]
+    },
+    {
+      "seed": 81,
+      "key": 30,
+      "label": 2,
+      "head": 0,
+      "full_crossings_grid": [
+        0.9831403344521846
+      ],
+      "shadow_short_crossings_exact": [],
+      "shadow_long_crossings_grid": [
+        0.9482216094325215
+      ],
+      "short_frozen_numerator_k1": 2.0461323498691484,
+      "full_numerator_k1": -0.028040541227729088,
+      "cue_masses_long": [
+        0.5045945948462993,
+        0.29616072562035856
+      ]
+    },
+    {
+      "seed": 82,
+      "key": 25,
+      "label": 2,
+      "head": 1,
+      "full_crossings_grid": [
+        0.9026328861945475
+      ],
+      "shadow_short_crossings_exact": [],
+      "shadow_long_crossings_grid": [
+        0.6915601916157338
+      ],
+      "short_frozen_numerator_k1": 2.4445076413479874,
+      "full_numerator_k1": -0.20912215262213185,
+      "cue_masses_long": [
+        0.26709217280692177,
+        0.7466240132046665
+      ]
+    },
+    {
+      "seed": 82,
+      "key": 26,
+      "label": 0,
+      "head": 1,
+      "full_crossings_grid": [
+        0.9050957930137611
+      ],
+      "shadow_short_crossings_exact": [],
+      "shadow_long_crossings_grid": [
+        0.6426852396619019
+      ],
+      "short_frozen_numerator_k1": 2.4999178966303863,
+      "full_numerator_k1": -0.21622012222405218,
+      "cue_masses_long": [
+        0.4656964020574763,
+        0.6389138964408334
+      ]
+    },
+    {
+      "seed": 82,
+      "key": 26,
+      "label": 2,
+      "head": 1,
+      "full_crossings_grid": [
+        0.8844291766294216
+      ],
+      "shadow_short_crossings_exact": [],
+      "shadow_long_crossings_grid": [
+        0.6409540589628909
+      ],
+      "short_frozen_numerator_k1": 2.0857732230359813,
+      "full_numerator_k1": -0.23143639816370387,
+      "cue_masses_long": [
+        0.345618845921525,
+        0.7023160286518263
+      ]
+    },
+    {
+      "seed": 82,
+      "key": 26,
+      "label": 4,
+      "head": 1,
+      "full_crossings_grid": [
+        0.8232191266368403
+      ],
+      "shadow_short_crossings_exact": [],
+      "shadow_long_crossings_grid": [
+        0.3944693273928333
+      ],
+      "short_frozen_numerator_k1": 2.81489931701976,
+      "full_numerator_k1": -0.49976317444407575,
+      "cue_masses_long": [
+        0.4657664758521503,
+        0.6613467824804423
+      ]
+    },
+    {
+      "seed": 83,
+      "key": 19,
+      "label": 5,
+      "head": 0,
+      "full_crossings_grid": [
+        0.9926007158631096
+      ],
+      "shadow_short_crossings_exact": [],
+      "shadow_long_crossings_grid": [
+        0.9672907229585795
+      ],
+      "short_frozen_numerator_k1": 2.6731285488858,
+      "full_numerator_k1": -0.01636162440900446,
+      "cue_masses_long": [
+        0.5457440898014965,
+        0.6022033179878661
+      ]
+    },
+    {
+      "seed": 86,
+      "key": 21,
+      "label": 0,
+      "head": 0,
+      "full_crossings_grid": [
+        0.8739745146083548
+      ],
+      "shadow_short_crossings_exact": [
+        6.6855342046303345
+      ],
+      "shadow_long_crossings_grid": [
+        0.7116595378343196
+      ],
+      "short_frozen_numerator_k1": 0.9089267247099712,
+      "full_numerator_k1": -0.14691396595636935,
+      "cue_masses_long": [
+        0.3239168079316494,
+        0.7748209240576797
+      ]
+    }
+  ]
+}
