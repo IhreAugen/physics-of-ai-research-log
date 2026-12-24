@@ -11,3 +11,7 @@
 ## 2026-12-24 阶段补录
 
 [本次独立探索/协作研究归档](logs/2026-12-24-collected/README.md)：真实 Pythia-410M 冻结面板负结果、12 月 10–22 日历史摘要、证据与复跑说明；不将弱原生绑定解释为普遍机制。
+
+## 2026-12-24 · Qwen 的单 token 误判与显式答案对照
+
+[初始方案](logs/2026-12-24_word_event/PREREGISTRATION.md)仅有 1/12 组通过单 token 门槛。看到无上下文的分词现象后，追加[词首概率检验](logs/2026-12-24_word_event/WORD_EVENT.md)，实际完成 8 个事实问题和 32 个假想首都条件。原有 144 条贪心续写暴露出间接题的困难，随后登记[配对对照](logs/2026-12-24_word_event/MATCHED_CONTROL.md)。两种显式提示都救回了全部 13 个失败样例。保留原始失败、后续对照及各阶段哈希。[完整记录](logs/2026-12-24_word_event/README.md) · [复核与限制](RESEARCH_PLAN.md)

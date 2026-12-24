@@ -23,3 +23,17 @@ python reproduce/verify_release.py
 ## 2026-12-24 补充复跑
 
 [本次独立探索/协作研究归档](logs/2026-12-24-collected/README.md)：真实 Pythia-410M 冻结面板负结果、12 月 10–22 日历史摘要、证据与复跑说明；不将弱原生绑定解释为普遍机制。
+
+## 12 月 24 日 · Qwen 答案判分与配对对照
+
+在仓库根目录运行以下命令。只需要 Python 标准库，已在 Python 3.12 下复核。
+
+~~~sh
+python3 reproduce/verify_word_event.py
+~~~
+
+[脚本](reproduce/verify_word_event.py)核对归档和分阶段哈希，在临时目录重建两份汇总，运行 1,440 个有理区间检验和 80 个穷举对照，并从保存的文本重新判定 144 条续写与 32 条配对回答。预期默认位置的字面、假想、间接任务分别命中 15、15、3 条，两组显式提示各命中 16 条。末行以 PASS 开头。这个流程复核已有输出，不运行 Qwen。
+
+原 [PRERUN_SHA256SUMS](logs/2026-12-24_word_event/PRERUN_SHA256SUMS) 中的解码脚本在归档时改名为 [decode_control_uncached.py](logs/2026-12-24_word_event/decode_control_uncached.py)。核验器只对这条旧路径做映射。缓存版本另有 [DECODE_PRERUN_SHA256SUMS](logs/2026-12-24_word_event/DECODE_PRERUN_SHA256SUMS)。两个版本的哈希均保留。
+
+完整模型复跑请将[实验目录](logs/2026-12-24_word_event/)复制到临时位置，按[原始步骤](logs/2026-12-24_word_event/README.md)准备依赖与固定版本模型，最后运行 matched_control.py。模型输入另用 [MODEL_SHA256SUMS](logs/2026-12-24_word_event/MODEL_SHA256SUMS) 核对。推理脚本会重写输出，模型权重及分词器不随仓库分发。

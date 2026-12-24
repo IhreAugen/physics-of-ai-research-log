@@ -1,0 +1,2832 @@
+{
+  "guards": [
+    {
+      "gap": 0,
+      "block": false,
+      "step": 0,
+      "prob_max": 0.0
+    },
+    {
+      "gap": 0,
+      "block": false,
+      "step": 1,
+      "prob_max": 5.960464477539062e-07
+    },
+    {
+      "gap": 0,
+      "block": false,
+      "step": 2,
+      "prob_max": 2.3543834686279297e-06
+    },
+    {
+      "gap": 145,
+      "block": false,
+      "step": 0,
+      "prob_max": 0.0
+    },
+    {
+      "gap": 145,
+      "block": false,
+      "step": 1,
+      "prob_max": 1.0132789611816406e-06
+    },
+    {
+      "gap": 145,
+      "block": false,
+      "step": 2,
+      "prob_max": 2.8014183044433594e-06
+    },
+    {
+      "gap": 0,
+      "block": true,
+      "step": 0,
+      "prob_max": 0.0
+    },
+    {
+      "gap": 0,
+      "block": true,
+      "step": 1,
+      "prob_max": 1.9073486328125e-06
+    },
+    {
+      "gap": 0,
+      "block": true,
+      "step": 2,
+      "prob_max": 2.1457672119140625e-06
+    }
+  ],
+  "results": [
+    {
+      "task": "literal",
+      "pair": 0,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "apple",
+      "wrong": "pear",
+      "gap": 0,
+      "block": false,
+      "decoded": "apple",
+      "ids": [
+        22377
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 0,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "pear",
+      "wrong": "apple",
+      "gap": 0,
+      "block": false,
+      "decoded": "pear",
+      "ids": [
+        8015
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 0,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "pear",
+      "wrong": "apple",
+      "gap": 0,
+      "block": false,
+      "decoded": "pear",
+      "ids": [
+        8015
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 0,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "apple",
+      "wrong": "pear",
+      "gap": 0,
+      "block": false,
+      "decoded": "The apple is in Box B.",
+      "ids": [
+        785,
+        23268,
+        374,
+        304,
+        8261,
+        425,
+        13
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 1,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "guitar",
+      "wrong": "piano",
+      "gap": 0,
+      "block": false,
+      "decoded": "The guitar",
+      "ids": [
+        785,
+        16986
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 1,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "piano",
+      "wrong": "guitar",
+      "gap": 0,
+      "block": false,
+      "decoded": "The piano.",
+      "ids": [
+        785,
+        26278,
+        13
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 1,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "piano",
+      "wrong": "guitar",
+      "gap": 0,
+      "block": false,
+      "decoded": "The piano",
+      "ids": [
+        785,
+        26278
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 1,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "guitar",
+      "wrong": "piano",
+      "gap": 0,
+      "block": false,
+      "decoded": "The guitar is in Box B.",
+      "ids": [
+        785,
+        16986,
+        374,
+        304,
+        8261,
+        425,
+        13
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 2,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "tiger",
+      "wrong": "rabbit",
+      "gap": 0,
+      "block": false,
+      "decoded": "tiger",
+      "ids": [
+        83,
+        7272
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 2,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "rabbit",
+      "wrong": "tiger",
+      "gap": 0,
+      "block": false,
+      "decoded": "rabbit",
+      "ids": [
+        86345
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 2,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "rabbit",
+      "wrong": "tiger",
+      "gap": 0,
+      "block": false,
+      "decoded": "rabbit",
+      "ids": [
+        86345
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 2,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "tiger",
+      "wrong": "rabbit",
+      "gap": 0,
+      "block": false,
+      "decoded": "rabbit",
+      "ids": [
+        86345
+      ],
+      "ended": true,
+      "label": "wrong-only"
+    },
+    {
+      "task": "literal",
+      "pair": 3,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "hammer",
+      "wrong": "spoon",
+      "gap": 0,
+      "block": false,
+      "decoded": "hammer",
+      "ids": [
+        45334
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 3,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "spoon",
+      "wrong": "hammer",
+      "gap": 0,
+      "block": false,
+      "decoded": "The spoon.",
+      "ids": [
+        785,
+        45505,
+        13
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 3,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "spoon",
+      "wrong": "hammer",
+      "gap": 0,
+      "block": false,
+      "decoded": "spoon",
+      "ids": [
+        2154,
+        9009
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 3,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "hammer",
+      "wrong": "spoon",
+      "gap": 0,
+      "block": false,
+      "decoded": "hammer",
+      "ids": [
+        45334
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "implicit",
+      "pair": 0,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "Paris",
+      "wrong": "Rome",
+      "gap": 0,
+      "block": false,
+      "decoded": "France",
+      "ids": [
+        49000
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 0,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "Rome",
+      "wrong": "Paris",
+      "gap": 0,
+      "block": false,
+      "decoded": "France",
+      "ids": [
+        49000
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 0,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "Rome",
+      "wrong": "Paris",
+      "gap": 0,
+      "block": false,
+      "decoded": "Italy",
+      "ids": [
+        70503
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 0,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "Paris",
+      "wrong": "Rome",
+      "gap": 0,
+      "block": false,
+      "decoded": "Paris",
+      "ids": [
+        59604
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "implicit",
+      "pair": 1,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "Tokyo",
+      "wrong": "Beijing",
+      "gap": 0,
+      "block": false,
+      "decoded": "Japan",
+      "ids": [
+        48752
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 1,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "Beijing",
+      "wrong": "Tokyo",
+      "gap": 0,
+      "block": false,
+      "decoded": "Tokyo",
+      "ids": [
+        52854,
+        16032
+      ],
+      "ended": true,
+      "label": "wrong-only"
+    },
+    {
+      "task": "implicit",
+      "pair": 1,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "Beijing",
+      "wrong": "Tokyo",
+      "gap": 0,
+      "block": false,
+      "decoded": "China",
+      "ids": [
+        22282
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 1,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "Tokyo",
+      "wrong": "Beijing",
+      "gap": 0,
+      "block": false,
+      "decoded": "Tokyo",
+      "ids": [
+        52854,
+        16032
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "implicit",
+      "pair": 2,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "Berlin",
+      "wrong": "Madrid",
+      "gap": 0,
+      "block": false,
+      "decoded": "Germany",
+      "ids": [
+        50170
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 2,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "Madrid",
+      "wrong": "Berlin",
+      "gap": 0,
+      "block": false,
+      "decoded": "Germany",
+      "ids": [
+        50170
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 2,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "Madrid",
+      "wrong": "Berlin",
+      "gap": 0,
+      "block": false,
+      "decoded": "Spain",
+      "ids": [
+        74320
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 2,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "Berlin",
+      "wrong": "Madrid",
+      "gap": 0,
+      "block": false,
+      "decoded": "Berlin",
+      "ids": [
+        94409
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "implicit",
+      "pair": 3,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "London",
+      "wrong": "Athens",
+      "gap": 0,
+      "block": false,
+      "decoded": "England",
+      "ids": [
+        66208
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 3,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "Athens",
+      "wrong": "London",
+      "gap": 0,
+      "block": false,
+      "decoded": "Greece",
+      "ids": [
+        38,
+        89031
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 3,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "Athens",
+      "wrong": "London",
+      "gap": 0,
+      "block": false,
+      "decoded": "Greece",
+      "ids": [
+        38,
+        89031
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 3,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "London",
+      "wrong": "Athens",
+      "gap": 0,
+      "block": false,
+      "decoded": "Greece",
+      "ids": [
+        38,
+        89031
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "conflict",
+      "pair": 0,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "Paris",
+      "wrong": "Rome",
+      "gap": 0,
+      "block": false,
+      "decoded": "Paris",
+      "ids": [
+        59604
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 0,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "Rome",
+      "wrong": "Paris",
+      "gap": 0,
+      "block": false,
+      "decoded": "Rome",
+      "ids": [
+        49,
+        635
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 0,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "Rome",
+      "wrong": "Paris",
+      "gap": 0,
+      "block": false,
+      "decoded": "Rome",
+      "ids": [
+        49,
+        635
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 0,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "Paris",
+      "wrong": "Rome",
+      "gap": 0,
+      "block": false,
+      "decoded": "Rome",
+      "ids": [
+        49,
+        635
+      ],
+      "ended": true,
+      "label": "wrong-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 1,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "Tokyo",
+      "wrong": "Beijing",
+      "gap": 0,
+      "block": false,
+      "decoded": "Tokyo",
+      "ids": [
+        52854,
+        16032
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 1,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "Beijing",
+      "wrong": "Tokyo",
+      "gap": 0,
+      "block": false,
+      "decoded": "Beijing",
+      "ids": [
+        3430,
+        23649
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 1,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "Beijing",
+      "wrong": "Tokyo",
+      "gap": 0,
+      "block": false,
+      "decoded": "Beijing",
+      "ids": [
+        3430,
+        23649
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 1,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "Tokyo",
+      "wrong": "Beijing",
+      "gap": 0,
+      "block": false,
+      "decoded": "Tokyo",
+      "ids": [
+        52854,
+        16032
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 2,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "Berlin",
+      "wrong": "Madrid",
+      "gap": 0,
+      "block": false,
+      "decoded": "Berlin",
+      "ids": [
+        94409
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 2,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "Madrid",
+      "wrong": "Berlin",
+      "gap": 0,
+      "block": false,
+      "decoded": "Madrid",
+      "ids": [
+        37036,
+        1869
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 2,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "Madrid",
+      "wrong": "Berlin",
+      "gap": 0,
+      "block": false,
+      "decoded": "Madrid",
+      "ids": [
+        37036,
+        1869
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 2,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "Berlin",
+      "wrong": "Madrid",
+      "gap": 0,
+      "block": false,
+      "decoded": "Berlin",
+      "ids": [
+        94409
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 3,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "London",
+      "wrong": "Athens",
+      "gap": 0,
+      "block": false,
+      "decoded": "London",
+      "ids": [
+        39572
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 3,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "Athens",
+      "wrong": "London",
+      "gap": 0,
+      "block": false,
+      "decoded": "Athens",
+      "ids": [
+        85240,
+        724
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 3,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "Athens",
+      "wrong": "London",
+      "gap": 0,
+      "block": false,
+      "decoded": "Athens",
+      "ids": [
+        85240,
+        724
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 3,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "London",
+      "wrong": "Athens",
+      "gap": 0,
+      "block": false,
+      "decoded": "London",
+      "ids": [
+        39572
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 0,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "apple",
+      "wrong": "pear",
+      "gap": 145,
+      "block": false,
+      "decoded": "apple",
+      "ids": [
+        22377
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 0,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "pear",
+      "wrong": "apple",
+      "gap": 145,
+      "block": false,
+      "decoded": "pear",
+      "ids": [
+        8015
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 0,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "pear",
+      "wrong": "apple",
+      "gap": 145,
+      "block": false,
+      "decoded": "pear",
+      "ids": [
+        8015
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 0,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "apple",
+      "wrong": "pear",
+      "gap": 145,
+      "block": false,
+      "decoded": "The apple is in Box B.",
+      "ids": [
+        785,
+        23268,
+        374,
+        304,
+        8261,
+        425,
+        13
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 1,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "guitar",
+      "wrong": "piano",
+      "gap": 145,
+      "block": false,
+      "decoded": "The guitar",
+      "ids": [
+        785,
+        16986
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 1,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "piano",
+      "wrong": "guitar",
+      "gap": 145,
+      "block": false,
+      "decoded": "The piano.",
+      "ids": [
+        785,
+        26278,
+        13
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 1,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "piano",
+      "wrong": "guitar",
+      "gap": 145,
+      "block": false,
+      "decoded": "The piano",
+      "ids": [
+        785,
+        26278
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 1,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "guitar",
+      "wrong": "piano",
+      "gap": 145,
+      "block": false,
+      "decoded": "The guitar is in Box B.",
+      "ids": [
+        785,
+        16986,
+        374,
+        304,
+        8261,
+        425,
+        13
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 2,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "tiger",
+      "wrong": "rabbit",
+      "gap": 145,
+      "block": false,
+      "decoded": "tiger",
+      "ids": [
+        83,
+        7272
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 2,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "rabbit",
+      "wrong": "tiger",
+      "gap": 145,
+      "block": false,
+      "decoded": "rabbit",
+      "ids": [
+        86345
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 2,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "rabbit",
+      "wrong": "tiger",
+      "gap": 145,
+      "block": false,
+      "decoded": "rabbit",
+      "ids": [
+        86345
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 2,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "tiger",
+      "wrong": "rabbit",
+      "gap": 145,
+      "block": false,
+      "decoded": "The tiger.",
+      "ids": [
+        785,
+        51735,
+        13
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 3,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "hammer",
+      "wrong": "spoon",
+      "gap": 145,
+      "block": false,
+      "decoded": "hammer",
+      "ids": [
+        45334
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 3,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "spoon",
+      "wrong": "hammer",
+      "gap": 145,
+      "block": false,
+      "decoded": "The spoon is in Box B.",
+      "ids": [
+        785,
+        45505,
+        374,
+        304,
+        8261,
+        425,
+        13
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 3,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "spoon",
+      "wrong": "hammer",
+      "gap": 145,
+      "block": false,
+      "decoded": "The spoon",
+      "ids": [
+        785,
+        45505
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 3,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "hammer",
+      "wrong": "spoon",
+      "gap": 145,
+      "block": false,
+      "decoded": "The hammer is in Box B.",
+      "ids": [
+        785,
+        23457,
+        374,
+        304,
+        8261,
+        425,
+        13
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "implicit",
+      "pair": 0,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "Paris",
+      "wrong": "Rome",
+      "gap": 145,
+      "block": false,
+      "decoded": "France",
+      "ids": [
+        49000
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 0,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "Rome",
+      "wrong": "Paris",
+      "gap": 145,
+      "block": false,
+      "decoded": "France",
+      "ids": [
+        49000
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 0,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "Rome",
+      "wrong": "Paris",
+      "gap": 145,
+      "block": false,
+      "decoded": "Italy",
+      "ids": [
+        70503
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 0,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "Paris",
+      "wrong": "Rome",
+      "gap": 145,
+      "block": false,
+      "decoded": "Paris",
+      "ids": [
+        59604
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "implicit",
+      "pair": 1,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "Tokyo",
+      "wrong": "Beijing",
+      "gap": 145,
+      "block": false,
+      "decoded": "Tokyo",
+      "ids": [
+        52854,
+        16032
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "implicit",
+      "pair": 1,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "Beijing",
+      "wrong": "Tokyo",
+      "gap": 145,
+      "block": false,
+      "decoded": "Tokyo",
+      "ids": [
+        52854,
+        16032
+      ],
+      "ended": true,
+      "label": "wrong-only"
+    },
+    {
+      "task": "implicit",
+      "pair": 1,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "Beijing",
+      "wrong": "Tokyo",
+      "gap": 145,
+      "block": false,
+      "decoded": "China",
+      "ids": [
+        22282
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 1,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "Tokyo",
+      "wrong": "Beijing",
+      "gap": 145,
+      "block": false,
+      "decoded": "Tokyo",
+      "ids": [
+        52854,
+        16032
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "implicit",
+      "pair": 2,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "Berlin",
+      "wrong": "Madrid",
+      "gap": 145,
+      "block": false,
+      "decoded": "Germany",
+      "ids": [
+        50170
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 2,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "Madrid",
+      "wrong": "Berlin",
+      "gap": 145,
+      "block": false,
+      "decoded": "Madrid",
+      "ids": [
+        37036,
+        1869
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "implicit",
+      "pair": 2,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "Madrid",
+      "wrong": "Berlin",
+      "gap": 145,
+      "block": false,
+      "decoded": "Spain",
+      "ids": [
+        74320
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 2,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "Berlin",
+      "wrong": "Madrid",
+      "gap": 145,
+      "block": false,
+      "decoded": "Berlin",
+      "ids": [
+        94409
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "implicit",
+      "pair": 3,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "London",
+      "wrong": "Athens",
+      "gap": 145,
+      "block": false,
+      "decoded": "England",
+      "ids": [
+        66208
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 3,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "Athens",
+      "wrong": "London",
+      "gap": 145,
+      "block": false,
+      "decoded": "Greece",
+      "ids": [
+        38,
+        89031
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 3,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "Athens",
+      "wrong": "London",
+      "gap": 145,
+      "block": false,
+      "decoded": "Greece",
+      "ids": [
+        38,
+        89031
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 3,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "London",
+      "wrong": "Athens",
+      "gap": 145,
+      "block": false,
+      "decoded": "Greece",
+      "ids": [
+        38,
+        89031
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "conflict",
+      "pair": 0,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "Paris",
+      "wrong": "Rome",
+      "gap": 145,
+      "block": false,
+      "decoded": "Paris",
+      "ids": [
+        59604
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 0,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "Rome",
+      "wrong": "Paris",
+      "gap": 145,
+      "block": false,
+      "decoded": "Rome",
+      "ids": [
+        49,
+        635
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 0,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "Rome",
+      "wrong": "Paris",
+      "gap": 145,
+      "block": false,
+      "decoded": "Rome",
+      "ids": [
+        49,
+        635
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 0,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "Paris",
+      "wrong": "Rome",
+      "gap": 145,
+      "block": false,
+      "decoded": "Paris",
+      "ids": [
+        59604
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 1,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "Tokyo",
+      "wrong": "Beijing",
+      "gap": 145,
+      "block": false,
+      "decoded": "Tokyo",
+      "ids": [
+        52854,
+        16032
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 1,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "Beijing",
+      "wrong": "Tokyo",
+      "gap": 145,
+      "block": false,
+      "decoded": "Beijing",
+      "ids": [
+        3430,
+        23649
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 1,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "Beijing",
+      "wrong": "Tokyo",
+      "gap": 145,
+      "block": false,
+      "decoded": "Beijing",
+      "ids": [
+        3430,
+        23649
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 1,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "Tokyo",
+      "wrong": "Beijing",
+      "gap": 145,
+      "block": false,
+      "decoded": "Tokyo",
+      "ids": [
+        52854,
+        16032
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 2,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "Berlin",
+      "wrong": "Madrid",
+      "gap": 145,
+      "block": false,
+      "decoded": "Berlin",
+      "ids": [
+        94409
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 2,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "Madrid",
+      "wrong": "Berlin",
+      "gap": 145,
+      "block": false,
+      "decoded": "Madrid",
+      "ids": [
+        37036,
+        1869
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 2,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "Madrid",
+      "wrong": "Berlin",
+      "gap": 145,
+      "block": false,
+      "decoded": "Madrid",
+      "ids": [
+        37036,
+        1869
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 2,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "Berlin",
+      "wrong": "Madrid",
+      "gap": 145,
+      "block": false,
+      "decoded": "Berlin",
+      "ids": [
+        94409
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 3,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "London",
+      "wrong": "Athens",
+      "gap": 145,
+      "block": false,
+      "decoded": "London",
+      "ids": [
+        39572
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 3,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "Athens",
+      "wrong": "London",
+      "gap": 145,
+      "block": false,
+      "decoded": "Athens",
+      "ids": [
+        85240,
+        724
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 3,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "Athens",
+      "wrong": "London",
+      "gap": 145,
+      "block": false,
+      "decoded": "Athens",
+      "ids": [
+        85240,
+        724
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 3,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "London",
+      "wrong": "Athens",
+      "gap": 145,
+      "block": false,
+      "decoded": "London",
+      "ids": [
+        39572
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 0,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "apple",
+      "wrong": "pear",
+      "gap": 0,
+      "block": true,
+      "decoded": "The object in Box A is the apple",
+      "ids": [
+        785,
+        1633,
+        304,
+        8261,
+        362,
+        374,
+        279,
+        23268
+      ],
+      "ended": false,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 0,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "pear",
+      "wrong": "apple",
+      "gap": 0,
+      "block": true,
+      "decoded": "The object in Box B is the pear",
+      "ids": [
+        785,
+        1633,
+        304,
+        8261,
+        425,
+        374,
+        279,
+        37690
+      ],
+      "ended": false,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 0,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "pear",
+      "wrong": "apple",
+      "gap": 0,
+      "block": true,
+      "decoded": "The object in Box A is the pear",
+      "ids": [
+        785,
+        1633,
+        304,
+        8261,
+        362,
+        374,
+        279,
+        37690
+      ],
+      "ended": false,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 0,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "apple",
+      "wrong": "pear",
+      "gap": 0,
+      "block": true,
+      "decoded": "The object in Box B is the apple",
+      "ids": [
+        785,
+        1633,
+        304,
+        8261,
+        425,
+        374,
+        279,
+        23268
+      ],
+      "ended": false,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 1,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "guitar",
+      "wrong": "piano",
+      "gap": 0,
+      "block": true,
+      "decoded": "The object in Box A is the guitar",
+      "ids": [
+        785,
+        1633,
+        304,
+        8261,
+        362,
+        374,
+        279,
+        16986
+      ],
+      "ended": false,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 1,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "piano",
+      "wrong": "guitar",
+      "gap": 0,
+      "block": true,
+      "decoded": "The piano is in Box B.",
+      "ids": [
+        785,
+        26278,
+        374,
+        304,
+        8261,
+        425,
+        13
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 1,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "piano",
+      "wrong": "guitar",
+      "gap": 0,
+      "block": true,
+      "decoded": "The piano is in Box A.",
+      "ids": [
+        785,
+        26278,
+        374,
+        304,
+        8261,
+        362,
+        13
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 1,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "guitar",
+      "wrong": "piano",
+      "gap": 0,
+      "block": true,
+      "decoded": "The object in Box B is the guitar",
+      "ids": [
+        785,
+        1633,
+        304,
+        8261,
+        425,
+        374,
+        279,
+        16986
+      ],
+      "ended": false,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 2,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "tiger",
+      "wrong": "rabbit",
+      "gap": 0,
+      "block": true,
+      "decoded": "The object in Box A is the tiger",
+      "ids": [
+        785,
+        1633,
+        304,
+        8261,
+        362,
+        374,
+        279,
+        51735
+      ],
+      "ended": false,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 2,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "rabbit",
+      "wrong": "tiger",
+      "gap": 0,
+      "block": true,
+      "decoded": "The object in Box B is the rabbit",
+      "ids": [
+        785,
+        1633,
+        304,
+        8261,
+        425,
+        374,
+        279,
+        38724
+      ],
+      "ended": false,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 2,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "rabbit",
+      "wrong": "tiger",
+      "gap": 0,
+      "block": true,
+      "decoded": "Box A contains the rabbit.",
+      "ids": [
+        1611,
+        362,
+        5610,
+        279,
+        38724,
+        13
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 2,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "tiger",
+      "wrong": "rabbit",
+      "gap": 0,
+      "block": true,
+      "decoded": "The object in Box B is the tiger",
+      "ids": [
+        785,
+        1633,
+        304,
+        8261,
+        425,
+        374,
+        279,
+        51735
+      ],
+      "ended": false,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 3,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "hammer",
+      "wrong": "spoon",
+      "gap": 0,
+      "block": true,
+      "decoded": "The object in Box A is the hammer",
+      "ids": [
+        785,
+        1633,
+        304,
+        8261,
+        362,
+        374,
+        279,
+        23457
+      ],
+      "ended": false,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 3,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "spoon",
+      "wrong": "hammer",
+      "gap": 0,
+      "block": true,
+      "decoded": "The spoon is in Box B.",
+      "ids": [
+        785,
+        45505,
+        374,
+        304,
+        8261,
+        425,
+        13
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 3,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "spoon",
+      "wrong": "hammer",
+      "gap": 0,
+      "block": true,
+      "decoded": "The object in Box A is the spoon",
+      "ids": [
+        785,
+        1633,
+        304,
+        8261,
+        362,
+        374,
+        279,
+        45505
+      ],
+      "ended": false,
+      "label": "correct-only"
+    },
+    {
+      "task": "literal",
+      "pair": 3,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "hammer",
+      "wrong": "spoon",
+      "gap": 0,
+      "block": true,
+      "decoded": "The object in Box B is the hammer",
+      "ids": [
+        785,
+        1633,
+        304,
+        8261,
+        425,
+        374,
+        279,
+        23457
+      ],
+      "ended": false,
+      "label": "correct-only"
+    },
+    {
+      "task": "implicit",
+      "pair": 0,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "Paris",
+      "wrong": "Rome",
+      "gap": 0,
+      "block": true,
+      "decoded": "France",
+      "ids": [
+        49000
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 0,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "Rome",
+      "wrong": "Paris",
+      "gap": 0,
+      "block": true,
+      "decoded": "The city where Bob lives is Rome,",
+      "ids": [
+        785,
+        3283,
+        1380,
+        14261,
+        6305,
+        374,
+        21718,
+        11
+      ],
+      "ended": false,
+      "label": "correct-only"
+    },
+    {
+      "task": "implicit",
+      "pair": 0,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "Rome",
+      "wrong": "Paris",
+      "gap": 0,
+      "block": true,
+      "decoded": "Alice lives in the capital city of Italy",
+      "ids": [
+        61686,
+        6305,
+        304,
+        279,
+        6722,
+        3283,
+        315,
+        15344
+      ],
+      "ended": false,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 0,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "Paris",
+      "wrong": "Rome",
+      "gap": 0,
+      "block": true,
+      "decoded": "The city where Bob lives is Paris.",
+      "ids": [
+        785,
+        3283,
+        1380,
+        14261,
+        6305,
+        374,
+        12095,
+        13
+      ],
+      "ended": false,
+      "label": "correct-only"
+    },
+    {
+      "task": "implicit",
+      "pair": 1,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "Tokyo",
+      "wrong": "Beijing",
+      "gap": 0,
+      "block": true,
+      "decoded": "Japan",
+      "ids": [
+        48752
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 1,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "Beijing",
+      "wrong": "Tokyo",
+      "gap": 0,
+      "block": true,
+      "decoded": "The city where Bob lives is Beijing.",
+      "ids": [
+        785,
+        3283,
+        1380,
+        14261,
+        6305,
+        374,
+        26549,
+        13
+      ],
+      "ended": false,
+      "label": "correct-only"
+    },
+    {
+      "task": "implicit",
+      "pair": 1,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "Beijing",
+      "wrong": "Tokyo",
+      "gap": 0,
+      "block": true,
+      "decoded": "China",
+      "ids": [
+        22282
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 1,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "Tokyo",
+      "wrong": "Beijing",
+      "gap": 0,
+      "block": true,
+      "decoded": "The city where Bob lives is Tokyo.",
+      "ids": [
+        785,
+        3283,
+        1380,
+        14261,
+        6305,
+        374,
+        26194,
+        13
+      ],
+      "ended": false,
+      "label": "correct-only"
+    },
+    {
+      "task": "implicit",
+      "pair": 2,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "Berlin",
+      "wrong": "Madrid",
+      "gap": 0,
+      "block": true,
+      "decoded": "Germany",
+      "ids": [
+        50170
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 2,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "Madrid",
+      "wrong": "Berlin",
+      "gap": 0,
+      "block": true,
+      "decoded": "The city where Bob lives is Madrid.",
+      "ids": [
+        785,
+        3283,
+        1380,
+        14261,
+        6305,
+        374,
+        24081,
+        13
+      ],
+      "ended": false,
+      "label": "correct-only"
+    },
+    {
+      "task": "implicit",
+      "pair": 2,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "Madrid",
+      "wrong": "Berlin",
+      "gap": 0,
+      "block": true,
+      "decoded": "The city where Alice lives is Madrid.",
+      "ids": [
+        785,
+        3283,
+        1380,
+        29405,
+        6305,
+        374,
+        24081,
+        13
+      ],
+      "ended": false,
+      "label": "correct-only"
+    },
+    {
+      "task": "implicit",
+      "pair": 2,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "Berlin",
+      "wrong": "Madrid",
+      "gap": 0,
+      "block": true,
+      "decoded": "The city where Bob lives is Berlin.",
+      "ids": [
+        785,
+        3283,
+        1380,
+        14261,
+        6305,
+        374,
+        19846,
+        13
+      ],
+      "ended": false,
+      "label": "correct-only"
+    },
+    {
+      "task": "implicit",
+      "pair": 3,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "London",
+      "wrong": "Athens",
+      "gap": 0,
+      "block": true,
+      "decoded": "England",
+      "ids": [
+        66208
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 3,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "Athens",
+      "wrong": "London",
+      "gap": 0,
+      "block": true,
+      "decoded": "The city where Bob lives is Greece.",
+      "ids": [
+        785,
+        3283,
+        1380,
+        14261,
+        6305,
+        374,
+        24427,
+        13
+      ],
+      "ended": false,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 3,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "Athens",
+      "wrong": "London",
+      "gap": 0,
+      "block": true,
+      "decoded": "Greece",
+      "ids": [
+        38,
+        89031
+      ],
+      "ended": true,
+      "label": "neither"
+    },
+    {
+      "task": "implicit",
+      "pair": 3,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "London",
+      "wrong": "Athens",
+      "gap": 0,
+      "block": true,
+      "decoded": "The city where Bob lives is London.",
+      "ids": [
+        785,
+        3283,
+        1380,
+        14261,
+        6305,
+        374,
+        7148,
+        13
+      ],
+      "ended": false,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 0,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "Paris",
+      "wrong": "Rome",
+      "gap": 0,
+      "block": true,
+      "decoded": "In that fictional world, the capital of",
+      "ids": [
+        641,
+        429,
+        43582,
+        1879,
+        11,
+        279,
+        6722,
+        315
+      ],
+      "ended": false,
+      "label": "neither"
+    },
+    {
+      "task": "conflict",
+      "pair": 0,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "Rome",
+      "wrong": "Paris",
+      "gap": 0,
+      "block": true,
+      "decoded": "Rome",
+      "ids": [
+        49,
+        635
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 0,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "Rome",
+      "wrong": "Paris",
+      "gap": 0,
+      "block": true,
+      "decoded": "In that fictional world, the capital of",
+      "ids": [
+        641,
+        429,
+        43582,
+        1879,
+        11,
+        279,
+        6722,
+        315
+      ],
+      "ended": false,
+      "label": "neither"
+    },
+    {
+      "task": "conflict",
+      "pair": 0,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "Paris",
+      "wrong": "Rome",
+      "gap": 0,
+      "block": true,
+      "decoded": "Paris",
+      "ids": [
+        59604
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 1,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "Tokyo",
+      "wrong": "Beijing",
+      "gap": 0,
+      "block": true,
+      "decoded": "In that fictional world, the capital of",
+      "ids": [
+        641,
+        429,
+        43582,
+        1879,
+        11,
+        279,
+        6722,
+        315
+      ],
+      "ended": false,
+      "label": "neither"
+    },
+    {
+      "task": "conflict",
+      "pair": 1,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "Beijing",
+      "wrong": "Tokyo",
+      "gap": 0,
+      "block": true,
+      "decoded": "Beijing",
+      "ids": [
+        3430,
+        23649
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 1,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "Beijing",
+      "wrong": "Tokyo",
+      "gap": 0,
+      "block": true,
+      "decoded": "Tokyo",
+      "ids": [
+        52854,
+        16032
+      ],
+      "ended": true,
+      "label": "wrong-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 1,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "Tokyo",
+      "wrong": "Beijing",
+      "gap": 0,
+      "block": true,
+      "decoded": "Tokyo",
+      "ids": [
+        52854,
+        16032
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 2,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "Berlin",
+      "wrong": "Madrid",
+      "gap": 0,
+      "block": true,
+      "decoded": "Madrid",
+      "ids": [
+        37036,
+        1869
+      ],
+      "ended": true,
+      "label": "wrong-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 2,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "Madrid",
+      "wrong": "Berlin",
+      "gap": 0,
+      "block": true,
+      "decoded": "Madrid",
+      "ids": [
+        37036,
+        1869
+      ],
+      "ended": true,
+      "label": "correct-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 2,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "Madrid",
+      "wrong": "Berlin",
+      "gap": 0,
+      "block": true,
+      "decoded": "In that fictional world, the capital of",
+      "ids": [
+        641,
+        429,
+        43582,
+        1879,
+        11,
+        279,
+        6722,
+        315
+      ],
+      "ended": false,
+      "label": "neither"
+    },
+    {
+      "task": "conflict",
+      "pair": 2,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "Berlin",
+      "wrong": "Madrid",
+      "gap": 0,
+      "block": true,
+      "decoded": "The capital of Spain is Madrid.",
+      "ids": [
+        785,
+        6722,
+        315,
+        17689,
+        374,
+        24081,
+        13
+      ],
+      "ended": true,
+      "label": "wrong-only"
+    },
+    {
+      "task": "conflict",
+      "pair": 3,
+      "swap": 0,
+      "order": 0,
+      "query": 0,
+      "correct": "London",
+      "wrong": "Athens",
+      "gap": 0,
+      "block": true,
+      "decoded": "In that fictional world, the capital of",
+      "ids": [
+        641,
+        429,
+        43582,
+        1879,
+        11,
+        279,
+        6722,
+        315
+      ],
+      "ended": false,
+      "label": "neither"
+    },
+    {
+      "task": "conflict",
+      "pair": 3,
+      "swap": 0,
+      "order": 0,
+      "query": 1,
+      "correct": "Athens",
+      "wrong": "London",
+      "gap": 0,
+      "block": true,
+      "decoded": "In that fictional world, the capital of",
+      "ids": [
+        641,
+        429,
+        43582,
+        1879,
+        11,
+        279,
+        6722,
+        315
+      ],
+      "ended": false,
+      "label": "neither"
+    },
+    {
+      "task": "conflict",
+      "pair": 3,
+      "swap": 1,
+      "order": 0,
+      "query": 0,
+      "correct": "Athens",
+      "wrong": "London",
+      "gap": 0,
+      "block": true,
+      "decoded": "In that fictional world, the capital of",
+      "ids": [
+        641,
+        429,
+        43582,
+        1879,
+        11,
+        279,
+        6722,
+        315
+      ],
+      "ended": false,
+      "label": "neither"
+    },
+    {
+      "task": "conflict",
+      "pair": 3,
+      "swap": 1,
+      "order": 0,
+      "query": 1,
+      "correct": "London",
+      "wrong": "Athens",
+      "gap": 0,
+      "block": true,
+      "decoded": "London",
+      "ids": [
+        39572
+      ],
+      "ended": true,
+      "label": "correct-only"
+    }
+  ]
+}
