@@ -1,0 +1,198 @@
+[
+  {
+    "pair": [
+      "Japan",
+      "France"
+    ],
+    "format": "short",
+    "guard": 4.76837158203125e-07,
+    "rows": [
+      {
+        "mapping": 0,
+        "order": 0,
+        "query": 0,
+        "first_near": 0.009747028350830078,
+        "first_far": -0.013806819915771484,
+        "event_near": 0.008862018585205078,
+        "event_far": -0.018146276473999023,
+        "first_flip": false,
+        "event_flip": false
+      },
+      {
+        "mapping": 0,
+        "order": 0,
+        "query": 1,
+        "first_near": 0.022916793823242188,
+        "first_far": -0.0874795913696289,
+        "event_near": 0.02653825283050537,
+        "event_far": -0.08099961280822754,
+        "first_flip": false,
+        "event_flip": false
+      },
+      {
+        "mapping": 0,
+        "order": 1,
+        "query": 0,
+        "first_near": 2.5396461486816406,
+        "first_far": 3.447439193725586,
+        "event_near": 2.5082345008850098,
+        "event_far": 3.445873498916626,
+        "first_flip": false,
+        "event_flip": false
+      },
+      {
+        "mapping": 0,
+        "order": 1,
+        "query": 1,
+        "first_near": -3.2416725158691406,
+        "first_far": -2.919644355773926,
+        "event_near": -3.2404425144195557,
+        "event_far": -2.923143148422241,
+        "first_flip": false,
+        "event_flip": false
+      },
+      {
+        "mapping": 1,
+        "order": 0,
+        "query": 0,
+        "first_near": -0.021050453186035156,
+        "first_far": -0.27330970764160156,
+        "event_near": -0.021112918853759766,
+        "event_far": -0.3312520980834961,
+        "first_flip": false,
+        "event_flip": false
+      },
+      {
+        "mapping": 1,
+        "order": 0,
+        "query": 1,
+        "first_near": 0.0950937271118164,
+        "first_far": 0.2611093521118164,
+        "event_near": 0.09484291076660156,
+        "event_far": 0.27759623527526855,
+        "first_flip": false,
+        "event_flip": false
+      },
+      {
+        "mapping": 1,
+        "order": 1,
+        "query": 0,
+        "first_near": 2.0457653999328613,
+        "first_far": 4.037158012390137,
+        "event_near": 2.0016961097717285,
+        "event_far": 4.0505595207214355,
+        "first_flip": false,
+        "event_flip": false
+      },
+      {
+        "mapping": 1,
+        "order": 1,
+        "query": 1,
+        "first_near": -3.6238818168640137,
+        "first_far": -4.3445634841918945,
+        "event_near": -3.6076555252075195,
+        "event_far": -4.363919734954834,
+        "first_flip": false,
+        "event_flip": false
+      }
+    ]
+  },
+  {
+    "pair": [
+      "Japan",
+      "France"
+    ],
+    "format": "long",
+    "guard": 9.5367431640625e-07,
+    "rows": [
+      {
+        "mapping": 0,
+        "order": 0,
+        "query": 0,
+        "first_near": -0.15264558792114258,
+        "first_far": -0.8583612442016602,
+        "event_near": -0.1555619239807129,
+        "event_far": -0.8496787548065186,
+        "first_flip": false,
+        "event_flip": false
+      },
+      {
+        "mapping": 0,
+        "order": 0,
+        "query": 1,
+        "first_near": 0.02204418182373047,
+        "first_far": 0.5511770248413086,
+        "event_near": 0.026288509368896484,
+        "event_far": 0.5393979549407959,
+        "first_flip": false,
+        "event_flip": false
+      },
+      {
+        "mapping": 0,
+        "order": 1,
+        "query": 0,
+        "first_near": -0.04332256317138672,
+        "first_far": 0.11849784851074219,
+        "event_near": -0.04691815376281738,
+        "event_far": 0.11313199996948242,
+        "first_flip": false,
+        "event_flip": false
+      },
+      {
+        "mapping": 0,
+        "order": 1,
+        "query": 1,
+        "first_near": 0.005698204040527344,
+        "first_far": -0.006916046142578125,
+        "event_near": 0.006716728210449219,
+        "event_far": 3.24249267578125e-05,
+        "first_flip": false,
+        "event_flip": false
+      },
+      {
+        "mapping": 1,
+        "order": 0,
+        "query": 0,
+        "first_near": 0.0957794189453125,
+        "first_far": -0.5246915817260742,
+        "event_near": 0.09328746795654297,
+        "event_far": -0.5036354064941406,
+        "first_flip": true,
+        "event_flip": true
+      },
+      {
+        "mapping": 1,
+        "order": 0,
+        "query": 1,
+        "first_near": -0.030488967895507812,
+        "first_far": -0.07267284393310547,
+        "event_near": -0.028259456157684326,
+        "event_far": -0.07357442378997803,
+        "first_flip": false,
+        "event_flip": false
+      },
+      {
+        "mapping": 1,
+        "order": 1,
+        "query": 0,
+        "first_near": -0.017899513244628906,
+        "first_far": 0.41593456268310547,
+        "event_near": -0.018618464469909668,
+        "event_far": 0.41686201095581055,
+        "first_flip": false,
+        "event_flip": false
+      },
+      {
+        "mapping": 1,
+        "order": 1,
+        "query": 1,
+        "first_near": -0.1750946044921875,
+        "first_far": -0.4404482841491699,
+        "event_near": -0.1732959747314453,
+        "event_far": -0.43996095657348633,
+        "first_flip": false,
+        "event_flip": false
+      }
+    ]
+  }
+]

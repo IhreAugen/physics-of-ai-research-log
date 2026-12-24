@@ -1,6 +1,6 @@
 # 复跑
 
-本包只包含合成数据生成器、NumPy 实验、合成小模型权重和对应输出。权重从随机初始化训练，加载无需模型服务或预训练材料。
+12 月 10 日原始发布包只包含合成数据生成器、NumPy 实验、合成小模型权重和对应输出。权重从随机初始化训练，加载无需模型服务或预训练材料。
 
 ```sh
 python -m pip install -r requirements.txt
@@ -19,3 +19,7 @@ python reproduce/verify_release.py
 | [archive](reproduce/archive/) | 单头加性阈值的解析对照 | 不训练 |
 
 文献表是作者输出，不属于验证器的复跑范围。[来源和版本](logs/2026-12-10-literature-and-next-test.md)
+
+## 2026-12-24 补充复跑
+
+[本次独立探索/协作研究归档](logs/2026-12-24-collected/README.md)：真实 Pythia-410M 冻结面板负结果、12 月 10–22 日历史摘要、证据与复跑说明；不将弱原生绑定解释为普遍机制。

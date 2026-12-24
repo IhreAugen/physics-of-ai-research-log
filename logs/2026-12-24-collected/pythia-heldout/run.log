@@ -1,0 +1,30 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+['Japan', 'France'] short {'endpoint': [0.0033124685287475586, 0.0004869699478149414], 'layer0': 0.0, 'full_guard': 0.0}
+RESULT 1.746926188468933 0.11100912094116211 False 0
+['Japan', 'France'] long {'endpoint': [0.0029222965240478516, 0.0030698776245117188], 'layer0': 0.0, 'full_guard': 0.0}
+RESULT 2.135173797607422 0.20273709297180176 False 1
+['Germany', 'Spain'] short {'endpoint': [0.0021266937255859375, 0.0007653236389160156], 'layer0': 0.0, 'full_guard': 0.0}
+RESULT 1.8453145623207092 0.01862168312072754 False 0
+['Germany', 'Spain'] long {'endpoint': [0.003368854522705078, 0.0033463239669799805], 'layer0': 0.0, 'full_guard': 0.0}
+RESULT 2.5365198254585266 0.2385554313659668 False 0
+['Greece', 'Egypt'] short {'endpoint': [0.002386808395385742, 0.0006277561187744141], 'layer0': 0.0, 'full_guard': 0.0}
+RESULT 1.6046637296676636 0.04137599468231201 False 1
+['Greece', 'Egypt'] long {'endpoint': [0.0035791397094726562, 0.0019550323486328125], 'layer0': 0.0, 'full_guard': 0.0}
+RESULT 1.5778295993804932 0.24738073348999023 False 0
+['Norway', 'Sweden'] short {'endpoint': [0.0033440589904785156, 0.001268625259399414], 'layer0': 0.0, 'full_guard': 0.0}
+RESULT 2.794094443321228 -0.06100285053253174 False 0
+['Norway', 'Sweden'] long {'endpoint': [0.0023632049560546875, 0.0018873028457164764], 'layer0': 0.0, 'full_guard': 0.0}
+RESULT 3.349340558052063 0.3199431896209717 False 0
+['China', 'Russia'] short {'endpoint': [0.0016551017761230469, 0.0007643699645996094], 'layer0': 0.0, 'full_guard': 0.0}
+RESULT 1.5610016584396362 0.07708549499511719 False 0
+['China', 'Russia'] long {'endpoint': [0.0026006698608398438, 0.002222776412963867], 'layer0': 0.0, 'full_guard': 0.0}
+RESULT 1.9579954147338867 0.2602015733718872 False 1
+['Ireland', 'Portugal'] short {'endpoint': [0.001781463623046875, 0.0006036162376403809], 'layer0': 0.0, 'full_guard': 0.0}
+RESULT 2.149533271789551 0.07575333118438721 False 0
+['Ireland', 'Portugal'] long {'endpoint': [0.0029344558715820312, 0.002944350242614746], 'layer0': 0.0, 'full_guard': 0.0}
+RESULT 2.8071129322052 0.3488740921020508 False 0
+['Finland', 'Denmark'] short {'endpoint': [0.0020732879638671875, 0.0011992454528808594], 'layer0': 0.0, 'full_guard': 0.0}
+RESULT 2.7323213815689087 -0.05092954635620117 False 0
+['Finland', 'Denmark'] long {'endpoint': [0.0017943382263183594, 0.002125859260559082], 'layer0': 0.0, 'full_guard': 0.0}
+RESULT 3.517722964286804 0.3793689012527466 False 2
+DONE 782.47476869
