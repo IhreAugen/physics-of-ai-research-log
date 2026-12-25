@@ -1,0 +1,26 @@
+[
+  {
+    "gap": 0,
+    "block": false,
+    "step": 0,
+    "prob_max": 0.0
+  },
+  {
+    "gap": 0,
+    "block": false,
+    "step": 1,
+    "prob_max": 1.1920928955078125e-07
+  },
+  {
+    "gap": 0,
+    "block": false,
+    "step": 0,
+    "prob_max": 0.0
+  },
+  {
+    "gap": 0,
+    "block": false,
+    "step": 1,
+    "prob_max": 1.9371509552001953e-07
+  }
+]

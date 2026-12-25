@@ -1,0 +1,31 @@
+{
+  "base": {
+    "correct_order0": 3,
+    "correct_order1": 0,
+    "transitions": {
+      "(False, False)": 13,
+      "(True, False)": 3
+    },
+    "by_query": {
+      "(0, 0)": 0,
+      "(0, 1)": 3,
+      "(1, 0)": 0,
+      "(1, 1)": 0
+    }
+  },
+  "country": {
+    "correct_order0": 9,
+    "correct_order1": 11,
+    "transitions": {
+      "(True, True)": 4,
+      "(False, True)": 7,
+      "(True, False)": 5
+    },
+    "by_query": {
+      "(0, 0)": 8,
+      "(0, 1)": 1,
+      "(1, 0)": 3,
+      "(1, 1)": 8
+    }
+  }
+}

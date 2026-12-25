@@ -1,0 +1,2182 @@
+{
+  "guards": [
+    0.0,
+    6.416942444076312e-08,
+    5.313059076028637e-07,
+    2.0583258767414847e-06,
+    0.0,
+    4.5879143706351044e-08,
+    0.0,
+    0.0,
+    0.0,
+    1.674958998165721e-07,
+    0.0,
+    0.0,
+    0.0,
+    3.114502721279777e-07,
+    0.0,
+    0.0,
+    0.0,
+    5.340854770663483e-07,
+    0.0,
+    0.0,
+    0.0,
+    1.8591393202704865e-08,
+    2.0671434074470696e-06,
+    3.427305930170377e-07,
+    0.0,
+    2.894863541103021e-07,
+    2.100339024924125e-08,
+    1.004071238819293e-06,
+    0.0,
+    1.2108487323914119e-08,
+    1.4627452442628197e-06,
+    2.0362830520648245e-06,
+    0.0,
+    3.202122889067738e-08,
+    9.548020750704822e-07,
+    5.791441248792495e-08,
+    0.0,
+    9.987452953552634e-08,
+    0.0,
+    0.0,
+    0.0,
+    5.768094557545567e-09,
+    0.0,
+    9.30442857205449e-08,
+    0.0,
+    7.058572570883825e-08,
+    0.0,
+    1.460330813829458e-06,
+    0.0,
+    1.9184388022619459e-07,
+    0.0,
+    3.7545161268859317e-07,
+    0.0,
+    2.4714453150664895e-08,
+    1.4167057416081263e-08,
+    5.254046815394986e-07,
+    0.0,
+    1.1524656995387517e-07,
+    1.6546160430674917e-07,
+    3.1380761456034634e-07,
+    0.0,
+    1.4754501187486113e-07,
+    6.155878313762742e-07,
+    2.1546751038936662e-07,
+    0.0,
+    2.515875660025202e-07,
+    3.197040072677737e-07,
+    1.0301834685311206e-07,
+    0.0,
+    5.449398163825947e-07,
+    5.388975143905128e-08,
+    0.0,
+    0.0,
+    3.868540431328782e-07,
+    5.706811214700735e-07,
+    1.9714479204679947e-07,
+    0.0,
+    2.0831671654342188e-07,
+    2.930213762741829e-07,
+    2.1541032124705595e-07,
+    0.0,
+    8.339058062967197e-07,
+    3.3175176716859767e-08,
+    1.5719610224618208e-07,
+    0.0,
+    9.008268064825131e-08,
+    1.390347805219072e-06,
+    3.1330570304799465e-07,
+    0.0,
+    7.509358703750024e-07,
+    5.867772223666634e-08,
+    2.9589560424092554e-07,
+    0.0,
+    2.8615007663379544e-07,
+    7.998188422675412e-08,
+    4.568523193082541e-08,
+    0.0,
+    2.4695900070481613e-06,
+    7.392664935768067e-08,
+    2.0155105140418073e-08,
+    0.0,
+    1.154533281755299e-06,
+    0.0,
+    0.0,
+    0.0,
+    1.1484849193887925e-07,
+    0.0,
+    2.3698122775250852e-07,
+    0.0,
+    4.4807513788214237e-07,
+    0.0,
+    1.6954791126622126e-07,
+    0.0,
+    3.135597944625701e-07,
+    0.0,
+    3.69067153616065e-07,
+    0.0,
+    3.8888890452337677e-07,
+    2.5815052573374686e-07,
+    2.5651992585640215e-07,
+    0.0,
+    9.934202002126469e-07,
+    1.228043944312418e-08,
+    5.391116134623175e-07,
+    0.0,
+    1.2363223267364276e-07,
+    7.955462671960234e-07,
+    1.0602462807707269e-07
+  ],
+  "results": [
+    {
+      "pair": 0,
+      "swap": 0,
+      "query": 0,
+      "reverse": 0,
+      "case": "identity",
+      "recipient": "Paris",
+      "donor": "Rome",
+      "decoded": " Paris.",
+      "tokens": [
+        12095,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 0,
+      "swap": 0,
+      "query": 1,
+      "reverse": 0,
+      "case": "identity",
+      "recipient": "Rome",
+      "donor": "Paris",
+      "decoded": " Rome.",
+      "tokens": [
+        21718,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 0,
+      "swap": 1,
+      "query": 0,
+      "reverse": 0,
+      "case": "identity",
+      "recipient": "Rome",
+      "donor": "Paris",
+      "decoded": " Rome.",
+      "tokens": [
+        21718,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 0,
+      "swap": 1,
+      "query": 1,
+      "reverse": 0,
+      "case": "identity",
+      "recipient": "Paris",
+      "donor": "Rome",
+      "decoded": " Paris.",
+      "tokens": [
+        12095,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 0,
+      "swap": 0,
+      "query": 0,
+      "reverse": 0,
+      "case": "bridge",
+      "recipient": "Paris",
+      "donor": "Rome",
+      "decoded": " Rome.",
+      "tokens": [
+        21718,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 0,
+      "swap": 0,
+      "query": 1,
+      "reverse": 0,
+      "case": "bridge",
+      "recipient": "Rome",
+      "donor": "Paris",
+      "decoded": " Paris.",
+      "tokens": [
+        12095,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 0,
+      "swap": 1,
+      "query": 0,
+      "reverse": 0,
+      "case": "bridge",
+      "recipient": "Rome",
+      "donor": "Paris",
+      "decoded": " Paris.",
+      "tokens": [
+        12095,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 0,
+      "swap": 1,
+      "query": 1,
+      "reverse": 0,
+      "case": "bridge",
+      "recipient": "Paris",
+      "donor": "Rome",
+      "decoded": " Rome.",
+      "tokens": [
+        21718,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 0,
+      "swap": 0,
+      "query": 0,
+      "reverse": 0,
+      "case": "suffix",
+      "recipient": "Paris",
+      "donor": "Rome",
+      "decoded": " Paris.",
+      "tokens": [
+        12095,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 0,
+      "swap": 0,
+      "query": 1,
+      "reverse": 0,
+      "case": "suffix",
+      "recipient": "Rome",
+      "donor": "Paris",
+      "decoded": " Rome.",
+      "tokens": [
+        21718,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 0,
+      "swap": 1,
+      "query": 0,
+      "reverse": 0,
+      "case": "suffix",
+      "recipient": "Rome",
+      "donor": "Paris",
+      "decoded": " Rome.",
+      "tokens": [
+        21718,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 0,
+      "swap": 1,
+      "query": 1,
+      "reverse": 0,
+      "case": "suffix",
+      "recipient": "Paris",
+      "donor": "Rome",
+      "decoded": " Paris.",
+      "tokens": [
+        12095,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 0,
+      "swap": 0,
+      "query": 0,
+      "reverse": 0,
+      "case": "full",
+      "recipient": "Paris",
+      "donor": "Rome",
+      "decoded": " Rome.",
+      "tokens": [
+        21718,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 0,
+      "swap": 0,
+      "query": 1,
+      "reverse": 0,
+      "case": "full",
+      "recipient": "Rome",
+      "donor": "Paris",
+      "decoded": " Paris.",
+      "tokens": [
+        12095,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 0,
+      "swap": 1,
+      "query": 0,
+      "reverse": 0,
+      "case": "full",
+      "recipient": "Rome",
+      "donor": "Paris",
+      "decoded": " Paris.",
+      "tokens": [
+        12095,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 0,
+      "swap": 1,
+      "query": 1,
+      "reverse": 0,
+      "case": "full",
+      "recipient": "Paris",
+      "donor": "Rome",
+      "decoded": " Rome.",
+      "tokens": [
+        21718,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 0,
+      "swap": 0,
+      "query": 0,
+      "reverse": 1,
+      "case": "identity",
+      "recipient": "Rome",
+      "donor": "Paris",
+      "decoded": " Rome.",
+      "tokens": [
+        21718,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 0,
+      "swap": 0,
+      "query": 1,
+      "reverse": 1,
+      "case": "identity",
+      "recipient": "Paris",
+      "donor": "Rome",
+      "decoded": " Paris.",
+      "tokens": [
+        12095,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 0,
+      "swap": 1,
+      "query": 0,
+      "reverse": 1,
+      "case": "identity",
+      "recipient": "Paris",
+      "donor": "Rome",
+      "decoded": " Paris.",
+      "tokens": [
+        12095,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 0,
+      "swap": 1,
+      "query": 1,
+      "reverse": 1,
+      "case": "identity",
+      "recipient": "Rome",
+      "donor": "Paris",
+      "decoded": " Rome.",
+      "tokens": [
+        21718,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 0,
+      "swap": 0,
+      "query": 0,
+      "reverse": 1,
+      "case": "bridge",
+      "recipient": "Rome",
+      "donor": "Paris",
+      "decoded": " Paris.",
+      "tokens": [
+        12095,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 0,
+      "swap": 0,
+      "query": 1,
+      "reverse": 1,
+      "case": "bridge",
+      "recipient": "Paris",
+      "donor": "Rome",
+      "decoded": " Rome.",
+      "tokens": [
+        21718,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 0,
+      "swap": 1,
+      "query": 0,
+      "reverse": 1,
+      "case": "bridge",
+      "recipient": "Paris",
+      "donor": "Rome",
+      "decoded": " Rome.",
+      "tokens": [
+        21718,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 0,
+      "swap": 1,
+      "query": 1,
+      "reverse": 1,
+      "case": "bridge",
+      "recipient": "Rome",
+      "donor": "Paris",
+      "decoded": " Paris.",
+      "tokens": [
+        12095,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 0,
+      "swap": 0,
+      "query": 0,
+      "reverse": 1,
+      "case": "suffix",
+      "recipient": "Rome",
+      "donor": "Paris",
+      "decoded": " Rome.",
+      "tokens": [
+        21718,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 0,
+      "swap": 0,
+      "query": 1,
+      "reverse": 1,
+      "case": "suffix",
+      "recipient": "Paris",
+      "donor": "Rome",
+      "decoded": " Paris.",
+      "tokens": [
+        12095,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 0,
+      "swap": 1,
+      "query": 0,
+      "reverse": 1,
+      "case": "suffix",
+      "recipient": "Paris",
+      "donor": "Rome",
+      "decoded": " Paris.",
+      "tokens": [
+        12095,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 0,
+      "swap": 1,
+      "query": 1,
+      "reverse": 1,
+      "case": "suffix",
+      "recipient": "Rome",
+      "donor": "Paris",
+      "decoded": " Rome.",
+      "tokens": [
+        21718,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 0,
+      "swap": 0,
+      "query": 0,
+      "reverse": 1,
+      "case": "full",
+      "recipient": "Rome",
+      "donor": "Paris",
+      "decoded": " Paris.",
+      "tokens": [
+        12095,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 0,
+      "swap": 0,
+      "query": 1,
+      "reverse": 1,
+      "case": "full",
+      "recipient": "Paris",
+      "donor": "Rome",
+      "decoded": " Rome.",
+      "tokens": [
+        21718,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 0,
+      "swap": 1,
+      "query": 0,
+      "reverse": 1,
+      "case": "full",
+      "recipient": "Paris",
+      "donor": "Rome",
+      "decoded": " Rome.",
+      "tokens": [
+        21718,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 0,
+      "swap": 1,
+      "query": 1,
+      "reverse": 1,
+      "case": "full",
+      "recipient": "Rome",
+      "donor": "Paris",
+      "decoded": " Paris.",
+      "tokens": [
+        12095,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 1,
+      "swap": 0,
+      "query": 0,
+      "reverse": 0,
+      "case": "identity",
+      "recipient": "Tokyo",
+      "donor": "Beijing",
+      "decoded": " Tokyo.",
+      "tokens": [
+        26194,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 1,
+      "swap": 0,
+      "query": 1,
+      "reverse": 0,
+      "case": "identity",
+      "recipient": "Beijing",
+      "donor": "Tokyo",
+      "decoded": " Beijing.",
+      "tokens": [
+        26549,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 1,
+      "swap": 1,
+      "query": 0,
+      "reverse": 0,
+      "case": "identity",
+      "recipient": "Beijing",
+      "donor": "Tokyo",
+      "decoded": " Beijing.",
+      "tokens": [
+        26549,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 1,
+      "swap": 1,
+      "query": 1,
+      "reverse": 0,
+      "case": "identity",
+      "recipient": "Tokyo",
+      "donor": "Beijing",
+      "decoded": " Tokyo.",
+      "tokens": [
+        26194,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 1,
+      "swap": 0,
+      "query": 0,
+      "reverse": 0,
+      "case": "bridge",
+      "recipient": "Tokyo",
+      "donor": "Beijing",
+      "decoded": " Beijing.",
+      "tokens": [
+        26549,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 1,
+      "swap": 0,
+      "query": 1,
+      "reverse": 0,
+      "case": "bridge",
+      "recipient": "Beijing",
+      "donor": "Tokyo",
+      "decoded": " Tokyo.",
+      "tokens": [
+        26194,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 1,
+      "swap": 1,
+      "query": 0,
+      "reverse": 0,
+      "case": "bridge",
+      "recipient": "Beijing",
+      "donor": "Tokyo",
+      "decoded": " Tokyo.",
+      "tokens": [
+        26194,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 1,
+      "swap": 1,
+      "query": 1,
+      "reverse": 0,
+      "case": "bridge",
+      "recipient": "Tokyo",
+      "donor": "Beijing",
+      "decoded": " Beijing.",
+      "tokens": [
+        26549,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 1,
+      "swap": 0,
+      "query": 0,
+      "reverse": 0,
+      "case": "suffix",
+      "recipient": "Tokyo",
+      "donor": "Beijing",
+      "decoded": " Tokyo.",
+      "tokens": [
+        26194,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 1,
+      "swap": 0,
+      "query": 1,
+      "reverse": 0,
+      "case": "suffix",
+      "recipient": "Beijing",
+      "donor": "Tokyo",
+      "decoded": " Beijing.",
+      "tokens": [
+        26549,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 1,
+      "swap": 1,
+      "query": 0,
+      "reverse": 0,
+      "case": "suffix",
+      "recipient": "Beijing",
+      "donor": "Tokyo",
+      "decoded": " Beijing.",
+      "tokens": [
+        26549,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 1,
+      "swap": 1,
+      "query": 1,
+      "reverse": 0,
+      "case": "suffix",
+      "recipient": "Tokyo",
+      "donor": "Beijing",
+      "decoded": " Tokyo.",
+      "tokens": [
+        26194,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 1,
+      "swap": 0,
+      "query": 0,
+      "reverse": 0,
+      "case": "full",
+      "recipient": "Tokyo",
+      "donor": "Beijing",
+      "decoded": " Beijing.",
+      "tokens": [
+        26549,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 1,
+      "swap": 0,
+      "query": 1,
+      "reverse": 0,
+      "case": "full",
+      "recipient": "Beijing",
+      "donor": "Tokyo",
+      "decoded": " Tokyo.",
+      "tokens": [
+        26194,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 1,
+      "swap": 1,
+      "query": 0,
+      "reverse": 0,
+      "case": "full",
+      "recipient": "Beijing",
+      "donor": "Tokyo",
+      "decoded": " Tokyo.",
+      "tokens": [
+        26194,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 1,
+      "swap": 1,
+      "query": 1,
+      "reverse": 0,
+      "case": "full",
+      "recipient": "Tokyo",
+      "donor": "Beijing",
+      "decoded": " Beijing.",
+      "tokens": [
+        26549,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 1,
+      "swap": 0,
+      "query": 0,
+      "reverse": 1,
+      "case": "identity",
+      "recipient": "Beijing",
+      "donor": "Tokyo",
+      "decoded": " Beijing.",
+      "tokens": [
+        26549,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 1,
+      "swap": 0,
+      "query": 1,
+      "reverse": 1,
+      "case": "identity",
+      "recipient": "Tokyo",
+      "donor": "Beijing",
+      "decoded": " Tokyo.",
+      "tokens": [
+        26194,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 1,
+      "swap": 1,
+      "query": 0,
+      "reverse": 1,
+      "case": "identity",
+      "recipient": "Tokyo",
+      "donor": "Beijing",
+      "decoded": " Tokyo.",
+      "tokens": [
+        26194,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 1,
+      "swap": 1,
+      "query": 1,
+      "reverse": 1,
+      "case": "identity",
+      "recipient": "Beijing",
+      "donor": "Tokyo",
+      "decoded": " Beijing.",
+      "tokens": [
+        26549,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 1,
+      "swap": 0,
+      "query": 0,
+      "reverse": 1,
+      "case": "bridge",
+      "recipient": "Beijing",
+      "donor": "Tokyo",
+      "decoded": " Tokyo.",
+      "tokens": [
+        26194,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 1,
+      "swap": 0,
+      "query": 1,
+      "reverse": 1,
+      "case": "bridge",
+      "recipient": "Tokyo",
+      "donor": "Beijing",
+      "decoded": " Beijing.",
+      "tokens": [
+        26549,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 1,
+      "swap": 1,
+      "query": 0,
+      "reverse": 1,
+      "case": "bridge",
+      "recipient": "Tokyo",
+      "donor": "Beijing",
+      "decoded": " Beijing.",
+      "tokens": [
+        26549,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 1,
+      "swap": 1,
+      "query": 1,
+      "reverse": 1,
+      "case": "bridge",
+      "recipient": "Beijing",
+      "donor": "Tokyo",
+      "decoded": " Tokyo.",
+      "tokens": [
+        26194,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 1,
+      "swap": 0,
+      "query": 0,
+      "reverse": 1,
+      "case": "suffix",
+      "recipient": "Beijing",
+      "donor": "Tokyo",
+      "decoded": " Beijing.",
+      "tokens": [
+        26549,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 1,
+      "swap": 0,
+      "query": 1,
+      "reverse": 1,
+      "case": "suffix",
+      "recipient": "Tokyo",
+      "donor": "Beijing",
+      "decoded": " Tokyo.",
+      "tokens": [
+        26194,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 1,
+      "swap": 1,
+      "query": 0,
+      "reverse": 1,
+      "case": "suffix",
+      "recipient": "Tokyo",
+      "donor": "Beijing",
+      "decoded": " Tokyo.",
+      "tokens": [
+        26194,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 1,
+      "swap": 1,
+      "query": 1,
+      "reverse": 1,
+      "case": "suffix",
+      "recipient": "Beijing",
+      "donor": "Tokyo",
+      "decoded": " Beijing.",
+      "tokens": [
+        26549,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 1,
+      "swap": 0,
+      "query": 0,
+      "reverse": 1,
+      "case": "full",
+      "recipient": "Beijing",
+      "donor": "Tokyo",
+      "decoded": " Tokyo.",
+      "tokens": [
+        26194,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 1,
+      "swap": 0,
+      "query": 1,
+      "reverse": 1,
+      "case": "full",
+      "recipient": "Tokyo",
+      "donor": "Beijing",
+      "decoded": " Beijing.",
+      "tokens": [
+        26549,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 1,
+      "swap": 1,
+      "query": 0,
+      "reverse": 1,
+      "case": "full",
+      "recipient": "Tokyo",
+      "donor": "Beijing",
+      "decoded": " Beijing.",
+      "tokens": [
+        26549,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 1,
+      "swap": 1,
+      "query": 1,
+      "reverse": 1,
+      "case": "full",
+      "recipient": "Beijing",
+      "donor": "Tokyo",
+      "decoded": " Tokyo.",
+      "tokens": [
+        26194,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 2,
+      "swap": 0,
+      "query": 0,
+      "reverse": 0,
+      "case": "identity",
+      "recipient": "Berlin",
+      "donor": "Madrid",
+      "decoded": " Berlin.",
+      "tokens": [
+        19846,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 2,
+      "swap": 0,
+      "query": 1,
+      "reverse": 0,
+      "case": "identity",
+      "recipient": "Madrid",
+      "donor": "Berlin",
+      "decoded": " Madrid.",
+      "tokens": [
+        24081,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 2,
+      "swap": 1,
+      "query": 0,
+      "reverse": 0,
+      "case": "identity",
+      "recipient": "Madrid",
+      "donor": "Berlin",
+      "decoded": " Madrid.",
+      "tokens": [
+        24081,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 2,
+      "swap": 1,
+      "query": 1,
+      "reverse": 0,
+      "case": "identity",
+      "recipient": "Berlin",
+      "donor": "Madrid",
+      "decoded": " Berlin.",
+      "tokens": [
+        19846,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 2,
+      "swap": 0,
+      "query": 0,
+      "reverse": 0,
+      "case": "bridge",
+      "recipient": "Berlin",
+      "donor": "Madrid",
+      "decoded": " Madrid.",
+      "tokens": [
+        24081,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 2,
+      "swap": 0,
+      "query": 1,
+      "reverse": 0,
+      "case": "bridge",
+      "recipient": "Madrid",
+      "donor": "Berlin",
+      "decoded": " Berlin.",
+      "tokens": [
+        19846,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 2,
+      "swap": 1,
+      "query": 0,
+      "reverse": 0,
+      "case": "bridge",
+      "recipient": "Madrid",
+      "donor": "Berlin",
+      "decoded": " Berlin.",
+      "tokens": [
+        19846,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 2,
+      "swap": 1,
+      "query": 1,
+      "reverse": 0,
+      "case": "bridge",
+      "recipient": "Berlin",
+      "donor": "Madrid",
+      "decoded": " Madrid.",
+      "tokens": [
+        24081,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 2,
+      "swap": 0,
+      "query": 0,
+      "reverse": 0,
+      "case": "suffix",
+      "recipient": "Berlin",
+      "donor": "Madrid",
+      "decoded": " Berlin.",
+      "tokens": [
+        19846,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 2,
+      "swap": 0,
+      "query": 1,
+      "reverse": 0,
+      "case": "suffix",
+      "recipient": "Madrid",
+      "donor": "Berlin",
+      "decoded": " Madrid.",
+      "tokens": [
+        24081,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 2,
+      "swap": 1,
+      "query": 0,
+      "reverse": 0,
+      "case": "suffix",
+      "recipient": "Madrid",
+      "donor": "Berlin",
+      "decoded": " Madrid.",
+      "tokens": [
+        24081,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 2,
+      "swap": 1,
+      "query": 1,
+      "reverse": 0,
+      "case": "suffix",
+      "recipient": "Berlin",
+      "donor": "Madrid",
+      "decoded": " Berlin.",
+      "tokens": [
+        19846,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 2,
+      "swap": 0,
+      "query": 0,
+      "reverse": 0,
+      "case": "full",
+      "recipient": "Berlin",
+      "donor": "Madrid",
+      "decoded": " Madrid.",
+      "tokens": [
+        24081,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 2,
+      "swap": 0,
+      "query": 1,
+      "reverse": 0,
+      "case": "full",
+      "recipient": "Madrid",
+      "donor": "Berlin",
+      "decoded": " Berlin.",
+      "tokens": [
+        19846,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 2,
+      "swap": 1,
+      "query": 0,
+      "reverse": 0,
+      "case": "full",
+      "recipient": "Madrid",
+      "donor": "Berlin",
+      "decoded": " Berlin.",
+      "tokens": [
+        19846,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 2,
+      "swap": 1,
+      "query": 1,
+      "reverse": 0,
+      "case": "full",
+      "recipient": "Berlin",
+      "donor": "Madrid",
+      "decoded": " Madrid.",
+      "tokens": [
+        24081,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 2,
+      "swap": 0,
+      "query": 0,
+      "reverse": 1,
+      "case": "identity",
+      "recipient": "Madrid",
+      "donor": "Berlin",
+      "decoded": " Madrid.",
+      "tokens": [
+        24081,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 2,
+      "swap": 0,
+      "query": 1,
+      "reverse": 1,
+      "case": "identity",
+      "recipient": "Berlin",
+      "donor": "Madrid",
+      "decoded": " Berlin.",
+      "tokens": [
+        19846,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 2,
+      "swap": 1,
+      "query": 0,
+      "reverse": 1,
+      "case": "identity",
+      "recipient": "Berlin",
+      "donor": "Madrid",
+      "decoded": " Berlin.",
+      "tokens": [
+        19846,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 2,
+      "swap": 1,
+      "query": 1,
+      "reverse": 1,
+      "case": "identity",
+      "recipient": "Madrid",
+      "donor": "Berlin",
+      "decoded": " Madrid.",
+      "tokens": [
+        24081,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 2,
+      "swap": 0,
+      "query": 0,
+      "reverse": 1,
+      "case": "bridge",
+      "recipient": "Madrid",
+      "donor": "Berlin",
+      "decoded": " Berlin.",
+      "tokens": [
+        19846,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 2,
+      "swap": 0,
+      "query": 1,
+      "reverse": 1,
+      "case": "bridge",
+      "recipient": "Berlin",
+      "donor": "Madrid",
+      "decoded": " Madrid.",
+      "tokens": [
+        24081,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 2,
+      "swap": 1,
+      "query": 0,
+      "reverse": 1,
+      "case": "bridge",
+      "recipient": "Berlin",
+      "donor": "Madrid",
+      "decoded": " Madrid.",
+      "tokens": [
+        24081,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 2,
+      "swap": 1,
+      "query": 1,
+      "reverse": 1,
+      "case": "bridge",
+      "recipient": "Madrid",
+      "donor": "Berlin",
+      "decoded": " Berlin.",
+      "tokens": [
+        19846,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 2,
+      "swap": 0,
+      "query": 0,
+      "reverse": 1,
+      "case": "suffix",
+      "recipient": "Madrid",
+      "donor": "Berlin",
+      "decoded": " Madrid.",
+      "tokens": [
+        24081,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 2,
+      "swap": 0,
+      "query": 1,
+      "reverse": 1,
+      "case": "suffix",
+      "recipient": "Berlin",
+      "donor": "Madrid",
+      "decoded": " Berlin.",
+      "tokens": [
+        19846,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 2,
+      "swap": 1,
+      "query": 0,
+      "reverse": 1,
+      "case": "suffix",
+      "recipient": "Berlin",
+      "donor": "Madrid",
+      "decoded": " Berlin.",
+      "tokens": [
+        19846,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 2,
+      "swap": 1,
+      "query": 1,
+      "reverse": 1,
+      "case": "suffix",
+      "recipient": "Madrid",
+      "donor": "Berlin",
+      "decoded": " Madrid.",
+      "tokens": [
+        24081,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 2,
+      "swap": 0,
+      "query": 0,
+      "reverse": 1,
+      "case": "full",
+      "recipient": "Madrid",
+      "donor": "Berlin",
+      "decoded": " Berlin.",
+      "tokens": [
+        19846,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 2,
+      "swap": 0,
+      "query": 1,
+      "reverse": 1,
+      "case": "full",
+      "recipient": "Berlin",
+      "donor": "Madrid",
+      "decoded": " Madrid.",
+      "tokens": [
+        24081,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 2,
+      "swap": 1,
+      "query": 0,
+      "reverse": 1,
+      "case": "full",
+      "recipient": "Berlin",
+      "donor": "Madrid",
+      "decoded": " Madrid.",
+      "tokens": [
+        24081,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 2,
+      "swap": 1,
+      "query": 1,
+      "reverse": 1,
+      "case": "full",
+      "recipient": "Madrid",
+      "donor": "Berlin",
+      "decoded": " Berlin.",
+      "tokens": [
+        19846,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 3,
+      "swap": 0,
+      "query": 0,
+      "reverse": 0,
+      "case": "identity",
+      "recipient": "London",
+      "donor": "Athens",
+      "decoded": " London.",
+      "tokens": [
+        7148,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 3,
+      "swap": 0,
+      "query": 1,
+      "reverse": 0,
+      "case": "identity",
+      "recipient": "Athens",
+      "donor": "London",
+      "decoded": " Athens.",
+      "tokens": [
+        45826,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 3,
+      "swap": 1,
+      "query": 0,
+      "reverse": 0,
+      "case": "identity",
+      "recipient": "Athens",
+      "donor": "London",
+      "decoded": " Athens.",
+      "tokens": [
+        45826,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 3,
+      "swap": 1,
+      "query": 1,
+      "reverse": 0,
+      "case": "identity",
+      "recipient": "London",
+      "donor": "Athens",
+      "decoded": " London.",
+      "tokens": [
+        7148,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 3,
+      "swap": 0,
+      "query": 0,
+      "reverse": 0,
+      "case": "bridge",
+      "recipient": "London",
+      "donor": "Athens",
+      "decoded": " Athens.",
+      "tokens": [
+        45826,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 3,
+      "swap": 0,
+      "query": 1,
+      "reverse": 0,
+      "case": "bridge",
+      "recipient": "Athens",
+      "donor": "London",
+      "decoded": " London.",
+      "tokens": [
+        7148,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 3,
+      "swap": 1,
+      "query": 0,
+      "reverse": 0,
+      "case": "bridge",
+      "recipient": "Athens",
+      "donor": "London",
+      "decoded": " London.",
+      "tokens": [
+        7148,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 3,
+      "swap": 1,
+      "query": 1,
+      "reverse": 0,
+      "case": "bridge",
+      "recipient": "London",
+      "donor": "Athens",
+      "decoded": " Athens.",
+      "tokens": [
+        45826,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 3,
+      "swap": 0,
+      "query": 0,
+      "reverse": 0,
+      "case": "suffix",
+      "recipient": "London",
+      "donor": "Athens",
+      "decoded": " London.",
+      "tokens": [
+        7148,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 3,
+      "swap": 0,
+      "query": 1,
+      "reverse": 0,
+      "case": "suffix",
+      "recipient": "Athens",
+      "donor": "London",
+      "decoded": " Athens.",
+      "tokens": [
+        45826,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 3,
+      "swap": 1,
+      "query": 0,
+      "reverse": 0,
+      "case": "suffix",
+      "recipient": "Athens",
+      "donor": "London",
+      "decoded": " Athens.",
+      "tokens": [
+        45826,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 3,
+      "swap": 1,
+      "query": 1,
+      "reverse": 0,
+      "case": "suffix",
+      "recipient": "London",
+      "donor": "Athens",
+      "decoded": " London.",
+      "tokens": [
+        7148,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 3,
+      "swap": 0,
+      "query": 0,
+      "reverse": 0,
+      "case": "full",
+      "recipient": "London",
+      "donor": "Athens",
+      "decoded": " Athens.",
+      "tokens": [
+        45826,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 3,
+      "swap": 0,
+      "query": 1,
+      "reverse": 0,
+      "case": "full",
+      "recipient": "Athens",
+      "donor": "London",
+      "decoded": " London.",
+      "tokens": [
+        7148,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 3,
+      "swap": 1,
+      "query": 0,
+      "reverse": 0,
+      "case": "full",
+      "recipient": "Athens",
+      "donor": "London",
+      "decoded": " London.",
+      "tokens": [
+        7148,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 3,
+      "swap": 1,
+      "query": 1,
+      "reverse": 0,
+      "case": "full",
+      "recipient": "London",
+      "donor": "Athens",
+      "decoded": " Athens.",
+      "tokens": [
+        45826,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 3,
+      "swap": 0,
+      "query": 0,
+      "reverse": 1,
+      "case": "identity",
+      "recipient": "Athens",
+      "donor": "London",
+      "decoded": " Athens.",
+      "tokens": [
+        45826,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 3,
+      "swap": 0,
+      "query": 1,
+      "reverse": 1,
+      "case": "identity",
+      "recipient": "London",
+      "donor": "Athens",
+      "decoded": " London.",
+      "tokens": [
+        7148,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 3,
+      "swap": 1,
+      "query": 0,
+      "reverse": 1,
+      "case": "identity",
+      "recipient": "London",
+      "donor": "Athens",
+      "decoded": " London.",
+      "tokens": [
+        7148,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 3,
+      "swap": 1,
+      "query": 1,
+      "reverse": 1,
+      "case": "identity",
+      "recipient": "Athens",
+      "donor": "London",
+      "decoded": " Athens.",
+      "tokens": [
+        45826,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 3,
+      "swap": 0,
+      "query": 0,
+      "reverse": 1,
+      "case": "bridge",
+      "recipient": "Athens",
+      "donor": "London",
+      "decoded": " London.",
+      "tokens": [
+        7148,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 3,
+      "swap": 0,
+      "query": 1,
+      "reverse": 1,
+      "case": "bridge",
+      "recipient": "London",
+      "donor": "Athens",
+      "decoded": " Athens.",
+      "tokens": [
+        45826,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 3,
+      "swap": 1,
+      "query": 0,
+      "reverse": 1,
+      "case": "bridge",
+      "recipient": "London",
+      "donor": "Athens",
+      "decoded": " Athens.",
+      "tokens": [
+        45826,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 3,
+      "swap": 1,
+      "query": 1,
+      "reverse": 1,
+      "case": "bridge",
+      "recipient": "Athens",
+      "donor": "London",
+      "decoded": " London.",
+      "tokens": [
+        7148,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 3,
+      "swap": 0,
+      "query": 0,
+      "reverse": 1,
+      "case": "suffix",
+      "recipient": "Athens",
+      "donor": "London",
+      "decoded": " Athens.",
+      "tokens": [
+        45826,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 3,
+      "swap": 0,
+      "query": 1,
+      "reverse": 1,
+      "case": "suffix",
+      "recipient": "London",
+      "donor": "Athens",
+      "decoded": " London.",
+      "tokens": [
+        7148,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 3,
+      "swap": 1,
+      "query": 0,
+      "reverse": 1,
+      "case": "suffix",
+      "recipient": "London",
+      "donor": "Athens",
+      "decoded": " London.",
+      "tokens": [
+        7148,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 3,
+      "swap": 1,
+      "query": 1,
+      "reverse": 1,
+      "case": "suffix",
+      "recipient": "Athens",
+      "donor": "London",
+      "decoded": " Athens.",
+      "tokens": [
+        45826,
+        13
+      ],
+      "ended": true,
+      "label": "recipient"
+    },
+    {
+      "pair": 3,
+      "swap": 0,
+      "query": 0,
+      "reverse": 1,
+      "case": "full",
+      "recipient": "Athens",
+      "donor": "London",
+      "decoded": " London.",
+      "tokens": [
+        7148,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 3,
+      "swap": 0,
+      "query": 1,
+      "reverse": 1,
+      "case": "full",
+      "recipient": "London",
+      "donor": "Athens",
+      "decoded": " Athens.",
+      "tokens": [
+        45826,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 3,
+      "swap": 1,
+      "query": 0,
+      "reverse": 1,
+      "case": "full",
+      "recipient": "London",
+      "donor": "Athens",
+      "decoded": " Athens.",
+      "tokens": [
+        45826,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    },
+    {
+      "pair": 3,
+      "swap": 1,
+      "query": 1,
+      "reverse": 1,
+      "case": "full",
+      "recipient": "Athens",
+      "donor": "London",
+      "decoded": " London.",
+      "tokens": [
+        7148,
+        13
+      ],
+      "ended": true,
+      "label": "donor"
+    }
+  ]
+}

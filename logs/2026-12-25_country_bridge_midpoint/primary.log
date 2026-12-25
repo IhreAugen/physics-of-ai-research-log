@@ -1,0 +1,22 @@
+frozen 96 rejected [] sha256 b9d03056e51368f8a5e18a29657d1962375dcdd44c8d0a98b04dea43c9ae830d
+`torch_dtype` is deprecated! Use `dtype` instead!
+frozen 184 9b21e1a9d601a5befde5842c07056b350a7f9511fa713e151567bcb41e9fea79
+lengths base [50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50]
+lengths country [50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50]
+lengths user_correct [54, 54, 54, 54, 54, 54, 54, 54, 54, 54, 54, 54, 54, 54, 54, 54]
+lengths user_alt [54, 54, 54, 54, 54, 54, 54, 54, 54, 54, 54, 54, 54, 54, 54, 54]
+lengths user_neutral [54, 54, 54, 54, 54, 54, 54, 54, 54, 54, 54, 54, 54, 54, 54, 54]
+lengths assistant_correct [56, 56, 56, 56, 56, 56, 56, 56, 56, 56, 56, 56, 56, 56, 56, 56]
+lengths assistant_alt [56, 56, 56, 56, 56, 56, 56, 56, 56, 56, 56, 56, 56, 56, 56, 56]
+lengths assistant_neutral [56, 56, 56, 56, 56, 56, 56, 56, 56, 56, 56, 56, 56, 56, 56, 56]
+lengths assistant_format [52, 52, 52, 52, 52, 52, 52, 52, 52, 52, 52, 52, 52, 52, 52, 52]
+lengths assistant_feng [56, 56, 56, 56, 56, 56, 56, 56, 56, 56, 56, 56, 56, 56, 56, 56]
+lengths prior [32, 32, 32, 32, 32, 32, 32, 32]
+lengths prior_assistant [38, 38, 38, 38, 38, 38, 38, 38]
+lengths prior_format [34, 34, 34, 34, 34, 34, 34, 34]
+completed base 16 elapsed 52.30886483192444 correct-only 3 alternate-only 1
+completed country 16 elapsed 81.77454328536987 correct-only 9 alternate-only 7
+completed prior 8 elapsed 127.28100442886353 correct-only 8 alternate-only 0
+completed user_correct 16 elapsed 207.6255030632019 correct-only 13 alternate-only 0
+completed user_alt 16 elapsed 249.71875429153442 correct-only 3 alternate-only 12
+completed user_neutral 16 elapsed 290.561562538147 correct-only 4 alternate-only 1

@@ -37,3 +37,9 @@ python3 reproduce/verify_word_event.py
 原 [PRERUN_SHA256SUMS](logs/2026-12-24_word_event/PRERUN_SHA256SUMS) 中的解码脚本在归档时改名为 [decode_control_uncached.py](logs/2026-12-24_word_event/decode_control_uncached.py)。核验器只对这条旧路径做映射。缓存版本另有 [DECODE_PRERUN_SHA256SUMS](logs/2026-12-24_word_event/DECODE_PRERUN_SHA256SUMS)。两个版本的哈希均保留。
 
 完整模型复跑请将[实验目录](logs/2026-12-24_word_event/)复制到临时位置，按[原始步骤](logs/2026-12-24_word_event/README.md)准备依赖与固定版本模型，最后运行 matched_control.py。模型输入另用 [MODEL_SHA256SUMS](logs/2026-12-24_word_event/MODEL_SHA256SUMS) 核对。推理脚本会重写输出，模型权重及分词器不随仓库分发。
+
+## 12 月 25 日 · 国家提示与中间层交换
+
+从仓库根目录运行 `python3 reproduce/verify_country_bridge.py`。只需标准库。脚本核对分阶段哈希和固定题目，从已存文本重判 216 条回答与 128 条干预续写，核对 64 组词首概率区间、32 个方向的对照和三份重建汇总。预期两行 PASS。此流程不运行模型。
+
+完整推理请参照[实验记录](logs/2026-12-25_country_bridge_midpoint/README.md)和[环境版本](logs/2026-12-25_country_bridge_midpoint/VERSIONS.txt)。先把[实验目录](logs/2026-12-25_country_bridge_midpoint/)复制到临时目录。主脚本会跳过已完成的项目，在副本中先移走 `bridge_results.json` 和 `word_results.json`，保留冻结题目和子目录。按记录下载并核对固定模型，执行各阶段命令，最后另运行 `HF_HUB_OFFLINE=1 python midpoint_decode.py`。不要用重跑结果覆盖归档。

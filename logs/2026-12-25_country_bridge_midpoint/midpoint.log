@@ -1,0 +1,7 @@
+frozen 96 rejected [] sha256 b9d03056e51368f8a5e18a29657d1962375dcdd44c8d0a98b04dea43c9ae830d
+`torch_dtype` is deprecated! Use `dtype` instead!
+layers 24 midpoint 12 site 52
+completed 8 elapsed 54.210917234420776
+completed 16 elapsed 114.20011019706726
+completed 24 elapsed 187.55319499969482
+completed 32 elapsed 272.8512485027313

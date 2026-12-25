@@ -1,0 +1,391 @@
+{
+  "layer": 12,
+  "site": 52,
+  "n": 32,
+  "directions": {
+    "None": {
+      "native": {
+        "n": 32,
+        "donor_mean": 0.0013798300438813908,
+        "recipient_mean": 0.8875864501394212,
+        "other_mean": 0.11103371981669746,
+        "margin_mean": -7.936678139068845,
+        "gain_mean": 0.0,
+        "recipient_loss_mean": 0.0,
+        "donor_preferred": 0,
+        "donor_top": 0,
+        "donor_gain_gt_half": 0
+      },
+      "identity": {
+        "n": 32,
+        "donor_mean": 0.0013798314011860436,
+        "recipient_mean": 0.8875864820086473,
+        "other_mean": 0.11103368659016662,
+        "margin_mean": -7.936677989771582,
+        "gain_mean": 1.3573046529367845e-09,
+        "recipient_loss_mean": -3.1869226188585564e-08,
+        "donor_preferred": 0,
+        "donor_top": 0,
+        "donor_gain_gt_half": 0
+      },
+      "bridge": {
+        "n": 32,
+        "donor_mean": 0.8854731526697608,
+        "recipient_mean": 0.0014550464359521333,
+        "other_mean": 0.11307180089428706,
+        "margin_mean": 7.875948491850766,
+        "gain_mean": 0.8840933226258794,
+        "recipient_loss_mean": 0.886131403703469,
+        "donor_preferred": 32,
+        "donor_top": 32,
+        "donor_gain_gt_half": 32
+      },
+      "suffix": {
+        "n": 32,
+        "donor_mean": 0.0014550500059377174,
+        "recipient_mean": 0.8854730318439238,
+        "other_mean": 0.11307191815013849,
+        "margin_mean": -7.875946883300211,
+        "gain_mean": 7.521996205632673e-05,
+        "recipient_loss_mean": 0.0021134182954973615,
+        "donor_preferred": 0,
+        "donor_top": 0,
+        "donor_gain_gt_half": 0
+      },
+      "full": {
+        "n": 32,
+        "donor_mean": 0.8875863879338464,
+        "recipient_mean": 0.001379830093088639,
+        "other_mean": 0.11103378197306496,
+        "margin_mean": 7.936678839600817,
+        "gain_mean": 0.886206557889965,
+        "recipient_loss_mean": 0.8862066200463325,
+        "donor_preferred": 32,
+        "donor_top": 32,
+        "donor_gain_gt_half": 32
+      },
+      "neutral_bridge": {
+        "n": 32,
+        "donor_mean": 0.14278643796483642,
+        "recipient_mean": 0.13084217147175076,
+        "other_mean": 0.7263713905634128,
+        "margin_mean": -0.005003371882382701,
+        "gain_mean": 0.14140660792095502,
+        "recipient_loss_mean": 0.7567442786676704,
+        "donor_preferred": 16,
+        "donor_top": 5,
+        "donor_gain_gt_half": 4
+      },
+      "neutral_suffix": {
+        "n": 32,
+        "donor_mean": 0.0027802361652747433,
+        "recipient_mean": 0.8616943188483018,
+        "other_mean": 0.13552544498642347,
+        "margin_mean": -6.964139161202605,
+        "gain_mean": 0.0014004061213933527,
+        "recipient_loss_mean": 0.025892131291119367,
+        "donor_preferred": 0,
+        "donor_top": 0,
+        "donor_gain_gt_half": 0
+      },
+      "same_bridge": {
+        "n": 32,
+        "donor_mean": 0.010656181699744798,
+        "recipient_mean": 0.9198458456595433,
+        "other_mean": 0.06949797264071185,
+        "margin_mean": -6.035341328753447,
+        "gain_mean": 0.009276351655863407,
+        "recipient_loss_mean": -0.032259395520122205,
+        "donor_preferred": 0,
+        "donor_top": 0,
+        "donor_gain_gt_half": 0
+      },
+      "same_suffix": {
+        "n": 32,
+        "donor_mean": 0.0015180247628933973,
+        "recipient_mean": 0.8863143117436759,
+        "other_mean": 0.11216766349343073,
+        "margin_mean": -7.878950524026236,
+        "gain_mean": 0.0001381947190120065,
+        "recipient_loss_mean": 0.0012721383957452759,
+        "donor_preferred": 0,
+        "donor_top": 0,
+        "donor_gain_gt_half": 0
+      },
+      "native_donor": {
+        "n": 32,
+        "donor_mean": 0.8875864501394212,
+        "recipient_mean": 0.0013798300438813908,
+        "other_mean": 0.11103371981669746,
+        "margin_mean": 7.936678139068845,
+        "gain_mean": 0.8862066200955397,
+        "recipient_loss_mean": 0.8862066200955397,
+        "donor_preferred": 32,
+        "donor_top": 32,
+        "donor_gain_gt_half": 32
+      },
+      "interaction": {
+        "mean": -9.080185838228338e-07,
+        "min": -0.39661169889911285,
+        "max": 0.3965954910204914,
+        "positive": 16
+      }
+    },
+    "0": {
+      "native": {
+        "n": 16,
+        "donor_mean": 0.000848515482902036,
+        "recipient_mean": 0.8503328056140026,
+        "other_mean": 0.14881867890309536,
+        "margin_mean": -8.45960637568386,
+        "gain_mean": 0.0,
+        "recipient_loss_mean": 0.0,
+        "donor_preferred": 0,
+        "donor_top": 0,
+        "donor_gain_gt_half": 0
+      },
+      "identity": {
+        "n": 16,
+        "donor_mean": 0.0008485185067550642,
+        "recipient_mean": 0.8503327670655875,
+        "other_mean": 0.1488187144276575,
+        "margin_mean": -8.459605660065774,
+        "gain_mean": 3.02385302824803e-09,
+        "recipient_loss_mean": 3.854841518213803e-08,
+        "donor_preferred": 0,
+        "donor_top": 0,
+        "donor_gain_gt_half": 0
+      },
+      "bridge": {
+        "n": 16,
+        "donor_mean": 0.91991999067163,
+        "recipient_mean": 0.0020312852309913245,
+        "other_mean": 0.07804872409737867,
+        "margin_mean": 7.314657733468977,
+        "gain_mean": 0.919071475188728,
+        "recipient_loss_mean": 0.8483015203830113,
+        "donor_preferred": 16,
+        "donor_top": 16,
+        "donor_gain_gt_half": 16
+      },
+      "suffix": {
+        "n": 16,
+        "donor_mean": 0.0008788110730864283,
+        "recipient_mean": 0.8510261904938442,
+        "other_mean": 0.14809499843306936,
+        "margin_mean": -8.437237582073378,
+        "gain_mean": 3.029559018439238e-05,
+        "recipient_loss_mean": -0.0006933848798416006,
+        "donor_preferred": 0,
+        "donor_top": 0,
+        "donor_gain_gt_half": 0
+      },
+      "full": {
+        "n": 16,
+        "donor_mean": 0.9248400572043542,
+        "recipient_mean": 0.001911144681348956,
+        "other_mean": 0.07324879811429684,
+        "margin_mean": 7.413751094924461,
+        "gain_mean": 0.9239915417214521,
+        "recipient_loss_mean": 0.8484216609326537,
+        "donor_preferred": 16,
+        "donor_top": 16,
+        "donor_gain_gt_half": 16
+      },
+      "neutral_bridge": {
+        "n": 16,
+        "donor_mean": 0.02534567407814032,
+        "recipient_mean": 0.2350128818198881,
+        "other_mean": 0.7396414441019716,
+        "margin_mean": -2.786863153517576,
+        "gain_mean": 0.024497158595238284,
+        "recipient_loss_mean": 0.6153199237941145,
+        "donor_preferred": 0,
+        "donor_top": 0,
+        "donor_gain_gt_half": 0
+      },
+      "neutral_suffix": {
+        "n": 16,
+        "donor_mean": 0.0016269667445659912,
+        "recipient_mean": 0.8326852578979528,
+        "other_mean": 0.16568777535748128,
+        "margin_mean": -7.713172324759134,
+        "gain_mean": 0.0007784512616639553,
+        "recipient_loss_mean": 0.017647547716049865,
+        "donor_preferred": 0,
+        "donor_top": 0,
+        "donor_gain_gt_half": 0
+      },
+      "same_bridge": {
+        "n": 16,
+        "donor_mean": 0.004077171108751518,
+        "recipient_mean": 0.9129939323510575,
+        "other_mean": 0.08292889654019098,
+        "margin_mean": -6.56281340591762,
+        "gain_mean": 0.0032286556258494825,
+        "recipient_loss_mean": -0.0626611267370549,
+        "donor_preferred": 0,
+        "donor_top": 0,
+        "donor_gain_gt_half": 0
+      },
+      "same_suffix": {
+        "n": 16,
+        "donor_mean": 0.0008160130518359971,
+        "recipient_mean": 0.8607538529680231,
+        "other_mean": 0.1384301339801409,
+        "margin_mean": -8.45013540668793,
+        "gain_mean": -3.2502431066038836e-05,
+        "recipient_loss_mean": -0.01042104735402051,
+        "donor_preferred": 0,
+        "donor_top": 0,
+        "donor_gain_gt_half": 0
+      },
+      "native_donor": {
+        "n": 16,
+        "donor_mean": 0.9248400946648396,
+        "recipient_mean": 0.0019111446048607455,
+        "other_mean": 0.07324876073029957,
+        "margin_mean": 7.413749902453832,
+        "gain_mean": 0.9239915791819376,
+        "recipient_loss_mean": 0.8484216610091418,
+        "donor_preferred": 16,
+        "donor_top": 16,
+        "donor_gain_gt_half": 16
+      },
+      "interaction": {
+        "mean": 0.07672456784500176,
+        "min": -0.24164467486846508,
+        "max": 0.3965954910204914,
+        "positive": 11
+      }
+    },
+    "1": {
+      "native": {
+        "n": 16,
+        "donor_mean": 0.0019111446048607455,
+        "recipient_mean": 0.9248400946648396,
+        "other_mean": 0.07324876073029957,
+        "margin_mean": -7.413749902453832,
+        "gain_mean": 0.0,
+        "recipient_loss_mean": 0.0,
+        "donor_preferred": 0,
+        "donor_top": 0,
+        "donor_gain_gt_half": 0
+      },
+      "identity": {
+        "n": 16,
+        "donor_mean": 0.001911144295617023,
+        "recipient_mean": 0.9248401969517073,
+        "other_mean": 0.07324865875267574,
+        "margin_mean": -7.413750319477388,
+        "gain_mean": -3.092437223744609e-10,
+        "recipient_loss_mean": -1.0228686755930916e-07,
+        "donor_preferred": 0,
+        "donor_top": 0,
+        "donor_gain_gt_half": 0
+      },
+      "bridge": {
+        "n": 16,
+        "donor_mean": 0.8510263146678916,
+        "recipient_mean": 0.000878807640912942,
+        "other_mean": 0.14809487769119545,
+        "margin_mean": 8.437239250232555,
+        "gain_mean": 0.8491151700630308,
+        "recipient_loss_mean": 0.9239612870239268,
+        "donor_preferred": 16,
+        "donor_top": 16,
+        "donor_gain_gt_half": 16
+      },
+      "suffix": {
+        "n": 16,
+        "donor_mean": 0.0020312889387890066,
+        "recipient_mean": 0.9199198731940034,
+        "other_mean": 0.07804883786720763,
+        "margin_mean": -7.314656184527044,
+        "gain_mean": 0.0001201443339282611,
+        "recipient_loss_mean": 0.004920221470836324,
+        "donor_preferred": 0,
+        "donor_top": 0,
+        "donor_gain_gt_half": 0
+      },
+      "full": {
+        "n": 16,
+        "donor_mean": 0.8503327186633386,
+        "recipient_mean": 0.0008485155048283223,
+        "other_mean": 0.14881876583183307,
+        "margin_mean": 8.459606584277173,
+        "gain_mean": 0.8484215740584778,
+        "recipient_loss_mean": 0.9239915791600114,
+        "donor_preferred": 16,
+        "donor_top": 16,
+        "donor_gain_gt_half": 16
+      },
+      "neutral_bridge": {
+        "n": 16,
+        "donor_mean": 0.26022720185153253,
+        "recipient_mean": 0.026671461123613408,
+        "other_mean": 0.7131013370248541,
+        "margin_mean": 2.7768564097528103,
+        "gain_mean": 0.2583160572466718,
+        "recipient_loss_mean": 0.8981686335412262,
+        "donor_preferred": 16,
+        "donor_top": 5,
+        "donor_gain_gt_half": 4
+      },
+      "neutral_suffix": {
+        "n": 16,
+        "donor_mean": 0.003933505585983496,
+        "recipient_mean": 0.8907033797986508,
+        "other_mean": 0.1053631146153657,
+        "margin_mean": -6.215105997646076,
+        "gain_mean": 0.0020223609811227503,
+        "recipient_loss_mean": 0.03413671486618887,
+        "donor_preferred": 0,
+        "donor_top": 0,
+        "donor_gain_gt_half": 0
+      },
+      "same_bridge": {
+        "n": 16,
+        "donor_mean": 0.01723519229073808,
+        "recipient_mean": 0.9266977589680292,
+        "other_mean": 0.05606704874123272,
+        "margin_mean": -5.507869251589275,
+        "gain_mean": 0.015324047685877333,
+        "recipient_loss_mean": -0.001857664303189517,
+        "donor_preferred": 0,
+        "donor_top": 0,
+        "donor_gain_gt_half": 0
+      },
+      "same_suffix": {
+        "n": 16,
+        "donor_mean": 0.0022200364739507973,
+        "recipient_mean": 0.9118747705193286,
+        "other_mean": 0.08590519300672059,
+        "margin_mean": -7.307765641364542,
+        "gain_mean": 0.0003088918690900518,
+        "recipient_loss_mean": 0.012965324145511062,
+        "donor_preferred": 0,
+        "donor_top": 0,
+        "donor_gain_gt_half": 0
+      },
+      "native_donor": {
+        "n": 16,
+        "donor_mean": 0.8503328056140026,
+        "recipient_mean": 0.000848515482902036,
+        "other_mean": 0.14881867890309536,
+        "margin_mean": 8.45960637568386,
+        "gain_mean": 0.8484216610091418,
+        "recipient_loss_mean": 0.9239915791819376,
+        "donor_preferred": 16,
+        "donor_top": 16,
+        "donor_gain_gt_half": 16
+      },
+      "interaction": {
+        "mean": -0.0767263838821694,
+        "min": -0.39661169889911285,
+        "max": 0.2416532608214137,
+        "positive": 5
+      }
+    }
+  }
+}

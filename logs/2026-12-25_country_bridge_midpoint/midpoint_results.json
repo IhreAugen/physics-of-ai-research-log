@@ -1,0 +1,2961 @@
+{
+  "layer": 12,
+  "num_layers": 24,
+  "site": 52,
+  "guards": [
+    {
+      "batch": 0,
+      "reverse": 0,
+      "prefix_max": 5.9604644775390625e-06,
+      "identity": {
+        "logit": 1.71661376953125e-05,
+        "prob": 5.960464477539062e-07
+      },
+      "full": {
+        "logit": 1.7404556274414062e-05,
+        "prob": 5.364418029785156e-07
+      }
+    },
+    {
+      "batch": 0,
+      "reverse": 1,
+      "prefix_max": 5.9604644775390625e-06,
+      "identity": {
+        "logit": 2.491474151611328e-05,
+        "prob": 1.5050172805786133e-06
+      },
+      "full": {
+        "logit": 2.47955322265625e-05,
+        "prob": 1.1920928955078125e-07
+      }
+    },
+    {
+      "batch": 4,
+      "reverse": 0,
+      "prefix_max": 4.291534423828125e-06,
+      "identity": {
+        "logit": 1.811981201171875e-05,
+        "prob": 1.430511474609375e-06
+      },
+      "full": {
+        "logit": 1.5735626220703125e-05,
+        "prob": 5.438923835754395e-07
+      }
+    },
+    {
+      "batch": 4,
+      "reverse": 1,
+      "prefix_max": 4.291534423828125e-06,
+      "identity": {
+        "logit": 2.47955322265625e-05,
+        "prob": 1.257285475730896e-07
+      },
+      "full": {
+        "logit": 1.811981201171875e-05,
+        "prob": 1.2665987014770508e-07
+      }
+    },
+    {
+      "batch": 8,
+      "reverse": 0,
+      "prefix_max": 5.245208740234375e-06,
+      "identity": {
+        "logit": 1.811981201171875e-05,
+        "prob": 1.1324882507324219e-06
+      },
+      "full": {
+        "logit": 1.9788742065429688e-05,
+        "prob": 8.940696716308594e-07
+      }
+    },
+    {
+      "batch": 8,
+      "reverse": 1,
+      "prefix_max": 5.245208740234375e-06,
+      "identity": {
+        "logit": 1.52587890625e-05,
+        "prob": 1.1920928955078125e-07
+      },
+      "full": {
+        "logit": 1.9073486328125e-05,
+        "prob": 2.384185791015625e-07
+      }
+    },
+    {
+      "batch": 12,
+      "reverse": 0,
+      "prefix_max": 4.291534423828125e-06,
+      "identity": {
+        "logit": 1.7642974853515625e-05,
+        "prob": 5.960464477539062e-07
+      },
+      "full": {
+        "logit": 1.728534698486328e-05,
+        "prob": 2.123415470123291e-07
+      }
+    },
+    {
+      "batch": 12,
+      "reverse": 1,
+      "prefix_max": 4.291534423828125e-06,
+      "identity": {
+        "logit": 1.71661376953125e-05,
+        "prob": 2.9802322387695312e-08
+      },
+      "full": {
+        "logit": 2.1457672119140625e-05,
+        "prob": 1.9297003746032715e-06
+      }
+    }
+  ],
+  "results": [
+    {
+      "pair": 0,
+      "swap": 0,
+      "query": 0,
+      "reverse": 0,
+      "correct": "Paris",
+      "alternate": "Rome",
+      "identity": {
+        "recipient": 0.8031439413374901,
+        "donor": 0.0002172230326397413,
+        "other": 0.19663883562987014,
+        "margin": -8.21536460543372,
+        "top": " Paris",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 0.00036621980438957875,
+        "donor": 0.9323105786867629,
+        "other": 0.06732320150884752,
+        "margin": 7.842187565510476,
+        "top": " Rome",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.8345483316553508,
+        "donor": 0.00022753584201140405,
+        "other": 0.1652241325026378,
+        "margin": -8.207338164025057,
+        "top": " Paris",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 0.0002464743463080599,
+        "donor": 0.9404064122200467,
+        "other": 0.05934711343364518,
+        "margin": 8.246809497939632,
+        "top": " Rome",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.12146627269554348,
+        "donor": 0.0023182005669884387,
+        "other": 0.8762155267374682,
+        "margin": -3.9588453662081062,
+        "top": " France",
+        "top_is_donor": false
+      },
+      "neutral_suffix": {
+        "recipient": 0.822077008600482,
+        "donor": 0.00034288210261074653,
+        "other": 0.1775801092969072,
+        "margin": -7.782202690166686,
+        "top": " Paris",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.834697678838759,
+        "donor": 0.0008980521179741427,
+        "other": 0.16440426904326685,
+        "margin": -6.834596772550848,
+        "top": " Paris",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.8264627873120243,
+        "donor": 0.0002153947650106258,
+        "other": 0.1733218179229651,
+        "margin": -8.25243770994861,
+        "top": " Paris",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.8031439413374901,
+        "donor": 0.0002172230326397413,
+        "other": 0.19663883562987014,
+        "margin": -8.21536460543372,
+        "top": " Paris",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 0.0002464743463080599,
+        "donor": 0.9404064122200467,
+        "other": 0.05934711343364518,
+        "margin": 8.246809497939632,
+        "top": " Rome",
+        "top_is_donor": true
+      },
+      "interaction": 0.3965954910204914
+    },
+    {
+      "pair": 0,
+      "swap": 0,
+      "query": 1,
+      "reverse": 0,
+      "correct": "Rome",
+      "alternate": "Paris",
+      "identity": {
+        "recipient": 0.9716496167739099,
+        "donor": 2.8429831581813638e-05,
+        "other": 0.028321953394508256,
+        "margin": -10.439311540199991,
+        "top": " Rome",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 0.00093828167242359,
+        "donor": 0.9453319254229161,
+        "other": 0.05372979290466029,
+        "margin": 6.915241194279634,
+        "top": " Paris",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.9675777230384747,
+        "donor": 3.543423540331269e-05,
+        "other": 0.032386842726122016,
+        "margin": -10.214872579962801,
+        "top": " Rome",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 0.0008681961258557363,
+        "donor": 0.9376634035225476,
+        "other": 0.06146840035159662,
+        "margin": 6.984728678145579,
+        "top": " Paris",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.7759154458645686,
+        "donor": 0.01185106274264155,
+        "other": 0.21223349139278982,
+        "margin": -4.181626006248545,
+        "top": " Rome",
+        "top_is_donor": false
+      },
+      "neutral_suffix": {
+        "recipient": 0.9723328372126822,
+        "donor": 6.331920879064373e-05,
+        "other": 0.0276038435785272,
+        "margin": -9.639264710419583,
+        "top": " Rome",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.9111955413054403,
+        "donor": 0.002709847047903402,
+        "other": 0.08609461164665626,
+        "margin": -5.8178653254984605,
+        "top": " Rome",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.9699864693300067,
+        "donor": 3.157597509022826e-05,
+        "other": 0.02998195469490312,
+        "margin": -10.332640851760786,
+        "top": " Rome",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.9716496167739099,
+        "donor": 2.8429831581813638e-05,
+        "other": 0.028321953394508256,
+        "margin": -10.439311540199991,
+        "top": " Rome",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 0.0008681937702244098,
+        "donor": 0.9376635422712417,
+        "other": 0.061468263958533886,
+        "margin": 6.984731539369978,
+        "top": " Paris",
+        "top_is_donor": true
+      },
+      "interaction": -0.15495147637124518
+    },
+    {
+      "pair": 0,
+      "swap": 1,
+      "query": 0,
+      "reverse": 0,
+      "correct": "Rome",
+      "alternate": "Paris",
+      "identity": {
+        "recipient": 0.624753844513419,
+        "donor": 0.006655150001128431,
+        "other": 0.3685910054854526,
+        "margin": -4.541966732172421,
+        "top": " Rome",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 0.001736793602169524,
+        "donor": 0.92770811545824,
+        "other": 0.07055509093959056,
+        "margin": 6.2806764966683275,
+        "top": " Paris",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.5521920126470121,
+        "donor": 0.00742880661331227,
+        "other": 0.44037918073967564,
+        "margin": -4.308530606280562,
+        "top": " Rome",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 0.001632047253653617,
+        "donor": 0.8646345827933595,
+        "other": 0.1337333699529869,
+        "margin": 6.272471759470641,
+        "top": " Paris",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.05364996318023385,
+        "donor": 0.012722593279746149,
+        "other": 0.93362744354002,
+        "margin": -1.439101371454401,
+        "top": " Italy",
+        "top_is_donor": false
+      },
+      "neutral_suffix": {
+        "recipient": 0.5514559407158567,
+        "donor": 0.013539716485274265,
+        "other": 0.43500434279886907,
+        "margin": -3.7069346173786677,
+        "top": " Rome",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.7745876137653389,
+        "donor": 0.012614562282257833,
+        "other": 0.21279782395240326,
+        "margin": -4.11747889316632,
+        "top": " Rome",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.6457423459889471,
+        "donor": 0.0060774139940480984,
+        "other": 0.3481802400170048,
+        "margin": -4.665821303430997,
+        "top": " Rome",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.6247543834111388,
+        "donor": 0.006655130373767589,
+        "other": 0.36859048621509366,
+        "margin": -4.541970543951341,
+        "top": " Rome",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 0.001632055705581251,
+        "donor": 0.8646341130563346,
+        "other": 0.13373383123808413,
+        "margin": 6.272466037478534,
+        "top": " Paris",
+        "top_is_donor": true
+      },
+      "interaction": -0.24164467486846508
+    },
+    {
+      "pair": 0,
+      "swap": 1,
+      "query": 1,
+      "reverse": 0,
+      "correct": "Paris",
+      "alternate": "Rome",
+      "identity": {
+        "recipient": 0.8286074557728528,
+        "donor": 0.00047193671009254293,
+        "other": 0.17092060751705468,
+        "margin": -7.470656918813361,
+        "top": " Paris",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 0.008213169143047731,
+        "donor": 0.8338775121272205,
+        "other": 0.1579093187297318,
+        "margin": 4.620347664522584,
+        "top": " Rome",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.913439699941725,
+        "donor": 0.00047146384691219444,
+        "other": 0.08608883621136278,
+        "margin": -7.569130220322121,
+        "top": " Paris",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 0.006679773300509253,
+        "donor": 0.8704124087068217,
+        "other": 0.12290781799266903,
+        "margin": 4.869883082403662,
+        "top": " Rome",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.37903338000920883,
+        "donor": 0.06197266614550339,
+        "other": 0.5589939538452878,
+        "margin": -1.810930855894038,
+        "top": " France",
+        "top_is_donor": false
+      },
+      "neutral_suffix": {
+        "recipient": 0.8971061443163617,
+        "donor": 0.002120890552521607,
+        "other": 0.10077296513111668,
+        "margin": -6.047338115206688,
+        "top": " Paris",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.9777365258682328,
+        "donor": 0.0014839207541406964,
+        "other": 0.020779553377626516,
+        "margin": -6.490552489642519,
+        "top": " Paris",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.7965251023223853,
+        "donor": 0.0005169506024788678,
+        "other": 0.20295794707513587,
+        "margin": -7.340066600139131,
+        "top": " Paris",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.8286074916674214,
+        "donor": 0.0004719376309383806,
+        "other": 0.17092057070164018,
+        "margin": -7.470655010928205,
+        "top": " Paris",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 0.0066797517888287335,
+        "donor": 0.870412926528571,
+        "other": 0.12290732168260021,
+        "margin": 4.869886897744821,
+        "top": " Rome",
+        "top_is_donor": true
+      },
+      "interaction": 0.3480106272749941
+    },
+    {
+      "pair": 0,
+      "swap": 0,
+      "query": 0,
+      "reverse": 1,
+      "correct": "Paris",
+      "alternate": "Rome",
+      "identity": {
+        "recipient": 0.9404064122200467,
+        "donor": 0.0002464743463080599,
+        "other": 0.05934711343364521,
+        "margin": -8.246809497939632,
+        "top": " Rome",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 0.00022753466115093632,
+        "donor": 0.8345487754601976,
+        "other": 0.16522368987865155,
+        "margin": 8.207343885606676,
+        "top": " Paris",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.9323103297339956,
+        "donor": 0.0003662235469074862,
+        "other": 0.06732344671909687,
+        "margin": -7.842177079213474,
+        "top": " Rome",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 0.0002172230326397413,
+        "donor": 0.8031439413374901,
+        "other": 0.19663883562987017,
+        "margin": 8.21536460543372,
+        "top": " Paris",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.0029046833223927353,
+        "donor": 0.14498992726890617,
+        "other": 0.8521053894087012,
+        "margin": 3.910339899759444,
+        "top": " France",
+        "top_is_donor": false
+      },
+      "neutral_suffix": {
+        "recipient": 0.9062078571424833,
+        "donor": 0.001685242643626369,
+        "other": 0.09210690021389033,
+        "margin": -6.287359147034987,
+        "top": " Rome",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.581853500141068,
+        "donor": 0.07965950765250424,
+        "other": 0.3384869922064278,
+        "margin": -1.9884573009513753,
+        "top": " Rome",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.938363675763884,
+        "donor": 0.00028446313113663236,
+        "other": 0.061351861104979345,
+        "margin": -8.101289213498925,
+        "top": " Rome",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.9404064122200467,
+        "donor": 0.0002464743463080599,
+        "other": 0.05934711343364521,
+        "margin": -8.246809497939632,
+        "top": " Rome",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 0.0002172230326397413,
+        "donor": 0.8031439413374901,
+        "other": 0.19663883562987017,
+        "margin": 8.21536460543372,
+        "top": " Paris",
+        "top_is_donor": true
+      },
+      "interaction": -0.39661169889911285
+    },
+    {
+      "pair": 0,
+      "swap": 0,
+      "query": 1,
+      "reverse": 1,
+      "correct": "Rome",
+      "alternate": "Paris",
+      "identity": {
+        "recipient": 0.9376635422712417,
+        "donor": 0.0008681937702244098,
+        "other": 0.06146826395853388,
+        "margin": -6.984731539369978,
+        "top": " Paris",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 3.543411223436929e-05,
+        "donor": 0.9675780481070629,
+        "other": 0.03238651778070267,
+        "margin": 10.214876391917052,
+        "top": " Rome",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.9453316053215389,
+        "donor": 0.0009382822475329127,
+        "other": 0.053730112430928165,
+        "margin": -6.9152402427282,
+        "top": " Paris",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 2.8429672361025795e-05,
+        "donor": 0.9716497299493191,
+        "other": 0.028321840378319862,
+        "margin": 10.43931725717624,
+        "top": " Rome",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.013233818540443334,
+        "donor": 0.7392452573050823,
+        "other": 0.24752092415447435,
+        "margin": 4.0228541792850185,
+        "top": " Rome",
+        "top_is_donor": true
+      },
+      "neutral_suffix": {
+        "recipient": 0.9209116760242692,
+        "donor": 0.001347240631002195,
+        "other": 0.07774108334472865,
+        "margin": -6.527305607931349,
+        "top": " Paris",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.9455677950161019,
+        "donor": 0.004893867416427329,
+        "other": 0.04953833756747079,
+        "margin": -5.263802714738938,
+        "top": " Paris",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.9163912858460127,
+        "donor": 0.0009142792142691193,
+        "other": 0.08269443493971818,
+        "margin": -6.910062709526145,
+        "top": " Paris",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.9376635422712417,
+        "donor": 0.0008681937702244098,
+        "other": 0.06146826395853388,
+        "margin": -6.984731539369978,
+        "top": " Paris",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 2.8429831581813638e-05,
+        "donor": 0.9716496167739099,
+        "other": 0.02832195339450827,
+        "margin": 10.439311540199991,
+        "top": " Rome",
+        "top_is_donor": true
+      },
+      "interaction": 0.15494956861741027
+    },
+    {
+      "pair": 0,
+      "swap": 1,
+      "query": 0,
+      "reverse": 1,
+      "correct": "Rome",
+      "alternate": "Paris",
+      "identity": {
+        "recipient": 0.8646356257888839,
+        "donor": 0.0016320507780027255,
+        "other": 0.13373232343311342,
+        "margin": -6.272470806291897,
+        "top": " Paris",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 0.007428773204522931,
+        "donor": 0.5521932138957224,
+        "other": 0.44037801289975465,
+        "margin": 4.308537278901438,
+        "top": " Rome",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.9277090304458258,
+        "donor": 0.0017367787521371221,
+        "other": 0.07055419080203712,
+        "margin": -6.280686033250045,
+        "top": " Paris",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 0.006655130373767589,
+        "donor": 0.6247543834111388,
+        "other": 0.3685904862150936,
+        "margin": 4.541970543951341,
+        "top": " Rome",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.009244610110552458,
+        "donor": 0.03400734861954674,
+        "other": 0.9567480412699008,
+        "margin": 1.3025359461881738,
+        "top": " Italy",
+        "top_is_donor": false
+      },
+      "neutral_suffix": {
+        "recipient": 0.8637330545648106,
+        "donor": 0.008508278468550012,
+        "other": 0.12775866696663934,
+        "margin": -4.620224129437233,
+        "top": " Paris",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.9580897749637005,
+        "donor": 0.004374570601640565,
+        "other": 0.03753565443465892,
+        "margin": -5.389133117602049,
+        "top": " Paris",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.8784735106975888,
+        "donor": 0.0016963129410072788,
+        "other": 0.11983017636140389,
+        "margin": -6.24972871684371,
+        "top": " Paris",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.8646341130563346,
+        "donor": 0.001632055705581251,
+        "other": 0.1337338312380841,
+        "margin": -6.272466037478534,
+        "top": " Paris",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 0.006655130373767589,
+        "donor": 0.6247543834111388,
+        "other": 0.3685904862150936,
+        "margin": 4.541970543951341,
+        "top": " Rome",
+        "top_is_donor": true
+      },
+      "interaction": 0.2416532608214137
+    },
+    {
+      "pair": 0,
+      "swap": 1,
+      "query": 1,
+      "reverse": 1,
+      "correct": "Paris",
+      "alternate": "Rome",
+      "identity": {
+        "recipient": 0.870412926528571,
+        "donor": 0.0066797517888287335,
+        "other": 0.12290732168260021,
+        "margin": -4.869886897744821,
+        "top": " Rome",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 0.0004714621143904261,
+        "donor": 0.9134398281889891,
+        "other": 0.08608870969662052,
+        "margin": 7.569134035500428,
+        "top": " Paris",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.8338772453762953,
+        "donor": 0.008213197827808176,
+        "other": 0.15790955679589655,
+        "margin": -4.620343852103882,
+        "top": " Rome",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 0.0004719371677102775,
+        "donor": 0.8286074686587408,
+        "other": 0.17092059417354888,
+        "margin": 7.470655964705969,
+        "top": " Paris",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.06361275088352347,
+        "donor": 0.5123639224389652,
+        "other": 0.4240233266775113,
+        "margin": 2.086221222722852,
+        "top": " Paris",
+        "top_is_donor": true
+      },
+      "neutral_suffix": {
+        "recipient": 0.8235918136974695,
+        "donor": 0.013782010366254868,
+        "other": 0.16262617593627565,
+        "margin": -4.090310890352291,
+        "top": " Rome",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.945606985596773,
+        "donor": 0.003972402861931951,
+        "other": 0.05042061154129502,
+        "margin": -5.472455867599056,
+        "top": " Rome",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.857359042249172,
+        "donor": 0.007866587772753515,
+        "other": 0.13477436997807446,
+        "margin": -4.691232388885249,
+        "top": " Rome",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.870412926528571,
+        "donor": 0.0066797517888287335,
+        "other": 0.12290732168260021,
+        "margin": -4.869886897744821,
+        "top": " Rome",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 0.0004719376309383806,
+        "donor": 0.8286074916674214,
+        "other": 0.17092057070164024,
+        "margin": 7.470655010928205,
+        "top": " Paris",
+        "top_is_donor": true
+      },
+      "interaction": -0.34802111643539835
+    },
+    {
+      "pair": 1,
+      "swap": 0,
+      "query": 0,
+      "reverse": 0,
+      "correct": "Tokyo",
+      "alternate": "Beijing",
+      "identity": {
+        "recipient": 0.9469628322404184,
+        "donor": 0.0004280975767047029,
+        "other": 0.05260907018287686,
+        "margin": -7.701663970947266,
+        "top": " Tokyo",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 0.0010426570173196804,
+        "donor": 0.9675118180769341,
+        "other": 0.03144552490574626,
+        "margin": 6.832955360412598,
+        "top": " Beijing",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.9504130681409007,
+        "donor": 0.00042158657198503404,
+        "other": 0.04916534528711431,
+        "margin": -7.7206268310546875,
+        "top": " Tokyo",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 0.0009371313212313983,
+        "donor": 0.9667883340063416,
+        "other": 0.032274534672427024,
+        "margin": 6.938911437988281,
+        "top": " Beijing",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.1205533866640367,
+        "donor": 0.006933406125240303,
+        "other": 0.872513207210723,
+        "margin": -2.855741500854492,
+        "top": " Japan",
+        "top_is_donor": false
+      },
+      "neutral_suffix": {
+        "recipient": 0.9360029683140876,
+        "donor": 0.0006664594949226919,
+        "other": 0.06333057219098973,
+        "margin": -7.247394561767578,
+        "top": " Tokyo",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.9710513991173491,
+        "donor": 0.0008393556419932017,
+        "other": 0.02810924524065774,
+        "margin": -7.053500175476074,
+        "top": " Tokyo",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.9477707954678684,
+        "donor": 0.0003988639001262594,
+        "other": 0.05183034063200539,
+        "margin": -7.773247718811035,
+        "top": " Tokyo",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.9469628322404184,
+        "donor": 0.0004280975767047029,
+        "other": 0.05260907018287686,
+        "margin": -7.701663970947266,
+        "top": " Tokyo",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 0.0009371313212313983,
+        "donor": 0.9667883340063416,
+        "other": 0.032274534672427024,
+        "margin": 6.938911437988281,
+        "top": " Beijing",
+        "top_is_donor": true
+      },
+      "interaction": 0.12491893768310547
+    },
+    {
+      "pair": 1,
+      "swap": 0,
+      "query": 1,
+      "reverse": 0,
+      "correct": "Beijing",
+      "alternate": "Tokyo",
+      "identity": {
+        "recipient": 0.9722973680985987,
+        "donor": 0.0003882722132924227,
+        "other": 0.027314359688108896,
+        "margin": -7.825710296630859,
+        "top": " Beijing",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 0.0008443509454745964,
+        "donor": 0.9731418821488046,
+        "other": 0.02601376690572077,
+        "margin": 7.049716949462891,
+        "top": " Tokyo",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.9732317441423943,
+        "donor": 0.00039575624038727176,
+        "other": 0.0263724996172184,
+        "margin": -7.807579040527344,
+        "top": " Beijing",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 0.000814227452189991,
+        "donor": 0.9767325112092894,
+        "other": 0.022453261338520658,
+        "margin": 7.089728355407715,
+        "top": " Tokyo",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.4717439381317335,
+        "donor": 0.20613054850556195,
+        "other": 0.3221255133627046,
+        "margin": -0.8279266357421876,
+        "top": " Beijing",
+        "top_is_donor": false
+      },
+      "neutral_suffix": {
+        "recipient": 0.9791471821987857,
+        "donor": 0.000598862919961069,
+        "other": 0.020253954881253217,
+        "margin": -7.399404525756836,
+        "top": " Beijing",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.9610012668230371,
+        "donor": 0.010657937181151463,
+        "other": 0.028340795995811435,
+        "margin": -4.501670837402344,
+        "top": " Beijing",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.9732796918909986,
+        "donor": 0.0004195985543923093,
+        "other": 0.02630070955460908,
+        "margin": -7.749128341674805,
+        "top": " Beijing",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.9722973680985987,
+        "donor": 0.0003882722132924227,
+        "other": 0.027314359688108896,
+        "margin": -7.825710296630859,
+        "top": " Beijing",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 0.0008142298509086564,
+        "donor": 0.9767325942104103,
+        "other": 0.022453175938681125,
+        "margin": 7.089725494384766,
+        "top": " Tokyo",
+        "top_is_donor": true
+      },
+      "interaction": 0.021880149841308594
+    },
+    {
+      "pair": 1,
+      "swap": 1,
+      "query": 0,
+      "reverse": 0,
+      "correct": "Beijing",
+      "alternate": "Tokyo",
+      "identity": {
+        "recipient": 0.5801637136943323,
+        "donor": 0.0021885638558750953,
+        "other": 0.41764772244979265,
+        "margin": -5.58006477355957,
+        "top": " Beijing",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 9.541847461399219e-05,
+        "donor": 0.9422933307660101,
+        "other": 0.0576112507593759,
+        "margin": 9.197799682617188,
+        "top": " Tokyo",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.5304880643414861,
+        "donor": 0.001975787001903947,
+        "other": 0.46753614865661,
+        "margin": -5.592830657958984,
+        "top": " Beijing",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 9.490727664809478e-05,
+        "donor": 0.9456027336194817,
+        "other": 0.05430235910387027,
+        "margin": 9.206677436828613,
+        "top": " Tokyo",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.0589517728554328,
+        "donor": 0.026413989435952356,
+        "other": 0.9146342377086147,
+        "margin": -0.802825927734375,
+        "top": " China",
+        "top_is_donor": false
+      },
+      "neutral_suffix": {
+        "recipient": 0.5530906382292515,
+        "donor": 0.0033185008585237805,
+        "other": 0.4435908609122247,
+        "margin": -5.116008758544922,
+        "top": " Beijing",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.7914846351771476,
+        "donor": 0.022631551962392648,
+        "other": 0.18588381286045974,
+        "margin": -3.5545654296875,
+        "top": " Beijing",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.604873299212615,
+        "donor": 0.0021181353967126247,
+        "other": 0.39300856539067236,
+        "margin": -5.654482841491699,
+        "top": " Beijing",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.5801624360539814,
+        "donor": 0.0021885444260463273,
+        "other": 0.41764901951997224,
+        "margin": -5.580071449279784,
+        "top": " Beijing",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 9.49081686139176e-05,
+        "donor": 0.9456026026531872,
+        "other": 0.05430248917819891,
+        "margin": 9.20666790008545,
+        "top": " Tokyo",
+        "top_is_donor": true
+      },
+      "interaction": 0.021636962890625888
+    },
+    {
+      "pair": 1,
+      "swap": 1,
+      "query": 1,
+      "reverse": 0,
+      "correct": "Tokyo",
+      "alternate": "Beijing",
+      "identity": {
+        "recipient": 0.9310735634673741,
+        "donor": 6.672790197981007e-05,
+        "other": 0.06885970863064605,
+        "margin": -9.54347038269043,
+        "top": " Tokyo",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 0.010611410707522194,
+        "donor": 0.7426697300190286,
+        "other": 0.24671885927344928,
+        "margin": 4.248321533203125,
+        "top": " Beijing",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.927792072249156,
+        "donor": 6.671962039791144e-05,
+        "other": 0.07214120813044604,
+        "margin": -9.540063858032227,
+        "top": " Tokyo",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 0.010450645226698434,
+        "donor": 0.778501418192794,
+        "other": 0.21104793658050758,
+        "margin": 4.310707092285156,
+        "top": " Beijing",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.5109186592470887,
+        "donor": 0.01845158394194715,
+        "other": 0.4706297568109642,
+        "margin": -3.3210601806640625,
+        "top": " Tokyo",
+        "top_is_donor": false
+      },
+      "neutral_suffix": {
+        "recipient": 0.9298902778591503,
+        "donor": 0.00016728687491411587,
+        "other": 0.06994243526593553,
+        "margin": -8.623111724853516,
+        "top": " Tokyo",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.9830398430705184,
+        "donor": 0.00026431410403039024,
+        "other": 0.016695842825451217,
+        "margin": -8.221266746520996,
+        "top": " Tokyo",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.9295667651403103,
+        "donor": 7.413123644259594e-05,
+        "other": 0.07035910362324707,
+        "margin": -9.436636924743652,
+        "top": " Tokyo",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.9310733989534301,
+        "donor": 6.672763564325915e-05,
+        "other": 0.06885987341092663,
+        "margin": -9.543474197387695,
+        "top": " Tokyo",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 0.010450658732447472,
+        "donor": 0.7785009394043815,
+        "other": 0.2110484018631711,
+        "margin": 4.310705184936523,
+        "top": " Beijing",
+        "top_is_donor": true
+      },
+      "interaction": 0.0589752197265625
+    },
+    {
+      "pair": 1,
+      "swap": 0,
+      "query": 0,
+      "reverse": 1,
+      "correct": "Tokyo",
+      "alternate": "Beijing",
+      "identity": {
+        "recipient": 0.9667883340063416,
+        "donor": 0.0009371313212313983,
+        "other": 0.03227453467242704,
+        "margin": -6.938911437988281,
+        "top": " Beijing",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 0.0004215896049882388,
+        "donor": 0.9504126545583848,
+        "other": 0.04916575583662697,
+        "margin": 7.720619201660156,
+        "top": " Tokyo",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.967511783600257,
+        "donor": 0.0010426520084011908,
+        "other": 0.03144556439134179,
+        "margin": -6.83296012878418,
+        "top": " Beijing",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 0.0004280975767047029,
+        "donor": 0.9469628322404184,
+        "other": 0.05260907018287686,
+        "margin": 7.701663970947266,
+        "top": " Tokyo",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.006675063894780025,
+        "donor": 0.09769472787000544,
+        "other": 0.8956302082352146,
+        "margin": 2.6834688186645503,
+        "top": " Japan",
+        "top_is_donor": false
+      },
+      "neutral_suffix": {
+        "recipient": 0.9586887617618449,
+        "donor": 0.004112394669652861,
+        "other": 0.03719884356850222,
+        "margin": -5.451560974121094,
+        "top": " Beijing",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.9013801091536663,
+        "donor": 0.04222755986581314,
+        "other": 0.05639233098052057,
+        "margin": -3.060853958129883,
+        "top": " Beijing",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.9680040438324573,
+        "donor": 0.001037718186793059,
+        "other": 0.030958237980749634,
+        "margin": -6.838212013244629,
+        "top": " Beijing",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.9667883340063416,
+        "donor": 0.0009371313212313983,
+        "other": 0.03227453467242704,
+        "margin": -6.938911437988281,
+        "top": " Beijing",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 0.0004280975767047029,
+        "donor": 0.9469628322404184,
+        "other": 0.05260907018287686,
+        "margin": 7.701663970947266,
+        "top": " Tokyo",
+        "top_is_donor": true
+      },
+      "interaction": -0.12490653991699219
+    },
+    {
+      "pair": 1,
+      "swap": 0,
+      "query": 1,
+      "reverse": 1,
+      "correct": "Beijing",
+      "alternate": "Tokyo",
+      "identity": {
+        "recipient": 0.9767325942104103,
+        "donor": 0.0008142298509086564,
+        "other": 0.02245317593868109,
+        "margin": -7.089725494384766,
+        "top": " Tokyo",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 0.00039575547485856124,
+        "donor": 0.9732317178678221,
+        "other": 0.026372526657319262,
+        "margin": 7.807580947875977,
+        "top": " Beijing",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.9731420119470202,
+        "donor": 0.0008443542790444199,
+        "other": 0.026013633773935365,
+        "margin": -7.049713134765625,
+        "top": " Tokyo",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 0.0003882725736719252,
+        "donor": 0.9722973432925932,
+        "other": 0.02731438413373488,
+        "margin": 7.825709342956543,
+        "top": " Beijing",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.22222878982442604,
+        "donor": 0.5686165681817308,
+        "other": 0.20915464199384315,
+        "margin": 0.9394989013671874,
+        "top": " Beijing",
+        "top_is_donor": true
+      },
+      "neutral_suffix": {
+        "recipient": 0.9692839592807806,
+        "donor": 0.0014335439225971478,
+        "other": 0.02928249679662226,
+        "margin": -6.5164079666137695,
+        "top": " Tokyo",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.9870586069337451,
+        "donor": 0.0012985093069809812,
+        "other": 0.011642883759273876,
+        "margin": -6.633512496948242,
+        "top": " Tokyo",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.9696111821012379,
+        "donor": 0.0009848844686199591,
+        "other": 0.029403933430142172,
+        "margin": -6.892126083374023,
+        "top": " Tokyo",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.9767325942104103,
+        "donor": 0.0008142298509086564,
+        "other": 0.02245317593868109,
+        "margin": -7.089725494384766,
+        "top": " Tokyo",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 0.0003882722132924227,
+        "donor": 0.9722973680985987,
+        "other": 0.027314359688108913,
+        "margin": 7.825710296630859,
+        "top": " Beijing",
+        "top_is_donor": true
+      },
+      "interaction": -0.02188396453857422
+    },
+    {
+      "pair": 1,
+      "swap": 1,
+      "query": 0,
+      "reverse": 1,
+      "correct": "Beijing",
+      "alternate": "Tokyo",
+      "identity": {
+        "recipient": 0.9456026942823105,
+        "donor": 9.490835883369815e-05,
+        "other": 0.05430239735885583,
+        "margin": -9.206665992736816,
+        "top": " Tokyo",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 0.0019757775087728105,
+        "donor": 0.5304870332208113,
+        "other": 0.467537189270416,
+        "margin": 5.592833518981934,
+        "top": " Beijing",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.9422932434807273,
+        "donor": 9.541855677349642e-05,
+        "other": 0.05761133796249921,
+        "margin": -9.197798728942871,
+        "top": " Tokyo",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 0.0021885444260463273,
+        "donor": 0.5801624360539814,
+        "other": 0.41764901951997224,
+        "margin": 5.580071449279784,
+        "top": " Beijing",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.028115081020620665,
+        "donor": 0.05788944827116765,
+        "other": 0.9139954707082117,
+        "margin": 0.72222900390625,
+        "top": " China",
+        "top_is_donor": false
+      },
+      "neutral_suffix": {
+        "recipient": 0.949343358624234,
+        "donor": 0.00039563590619325534,
+        "other": 0.05026100546957272,
+        "margin": -7.783031463623047,
+        "top": " Tokyo",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.9825600499906783,
+        "donor": 0.0006354198425145239,
+        "other": 0.016804530166807222,
+        "margin": -7.343630790710449,
+        "top": " Tokyo",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.944523390669975,
+        "donor": 8.834143787988087e-05,
+        "other": 0.05538826789214508,
+        "margin": -9.277226448059082,
+        "top": " Tokyo",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.9456026026531872,
+        "donor": 9.49081686139176e-05,
+        "other": 0.054302489178198896,
+        "margin": -9.20666790008545,
+        "top": " Tokyo",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 0.0021885444260463273,
+        "donor": 0.5801624360539814,
+        "other": 0.41764901951997224,
+        "margin": 5.580071449279784,
+        "top": " Beijing",
+        "top_is_donor": true
+      },
+      "interaction": -0.021631240844726562
+    },
+    {
+      "pair": 1,
+      "swap": 1,
+      "query": 1,
+      "reverse": 1,
+      "correct": "Tokyo",
+      "alternate": "Beijing",
+      "identity": {
+        "recipient": 0.7785009394043815,
+        "donor": 0.010450658732447472,
+        "other": 0.21104840186317106,
+        "margin": -4.310705184936523,
+        "top": " Beijing",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 6.671972861110965e-05,
+        "donor": 0.9277918074199764,
+        "other": 0.07214147285141248,
+        "margin": 9.540061950683594,
+        "top": " Tokyo",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.742667286311143,
+        "donor": 0.010611436510297863,
+        "other": 0.24672127717855916,
+        "margin": -4.248315811157227,
+        "top": " Beijing",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 6.672777706868568e-05,
+        "donor": 0.9310735964268708,
+        "other": 0.06885967579606045,
+        "margin": 9.543472290039062,
+        "top": " Tokyo",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.022026921702153708,
+        "donor": 0.5006185552010517,
+        "other": 0.4773545230967946,
+        "margin": 3.1235790252685547,
+        "top": " Tokyo",
+        "top_is_donor": true
+      },
+      "neutral_suffix": {
+        "recipient": 0.7596163163829794,
+        "donor": 0.01275552162253275,
+        "other": 0.22762816199448782,
+        "margin": -4.086849212646484,
+        "top": " Beijing",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.8781264271861784,
+        "donor": 0.08752164982748238,
+        "other": 0.034351922986339226,
+        "margin": -2.3059043884277344,
+        "top": " Beijing",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.7215196690717034,
+        "donor": 0.010926085676777941,
+        "other": 0.26755424525151866,
+        "margin": -4.190206527709961,
+        "top": " Beijing",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.7785009394043815,
+        "donor": 0.010450658732447472,
+        "other": 0.21104840186317106,
+        "margin": -4.310705184936523,
+        "top": " Beijing",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 6.672763564325915e-05,
+        "donor": 0.9310733989534301,
+        "other": 0.06885987341092659,
+        "margin": 9.543474197387695,
+        "top": " Tokyo",
+        "top_is_donor": true
+      },
+      "interaction": -0.058979034423828125
+    },
+    {
+      "pair": 2,
+      "swap": 0,
+      "query": 0,
+      "reverse": 0,
+      "correct": "Berlin",
+      "alternate": "Madrid",
+      "identity": {
+        "recipient": 0.6899877854219953,
+        "donor": 0.00036895498158878465,
+        "other": 0.30964325959641587,
+        "margin": -7.53375453864641,
+        "top": " Berlin",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 0.00031793897574163704,
+        "donor": 0.9338716904135969,
+        "other": 0.06581037061066153,
+        "margin": 7.985234867161687,
+        "top": " Madrid",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.723801966905704,
+        "donor": 0.00036386985030970964,
+        "other": 0.2758341632439863,
+        "margin": -7.595476857974525,
+        "top": " Berlin",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 0.00023849893967080822,
+        "donor": 0.9365174349643951,
+        "other": 0.06324406609593414,
+        "margin": 8.275558553352825,
+        "top": " Madrid",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.0068776165694199,
+        "donor": 0.0015176171253673972,
+        "other": 0.9916047663052128,
+        "margin": -1.5111307389798068,
+        "top": " Germany",
+        "top_is_donor": false
+      },
+      "neutral_suffix": {
+        "recipient": 0.5831711997172118,
+        "donor": 0.0005194910434842935,
+        "other": 0.4163093092393039,
+        "margin": -7.023386505511805,
+        "top": " Berlin",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.7626479037952201,
+        "donor": 0.0023258469150872025,
+        "other": 0.23502624928969273,
+        "margin": -5.792712224597117,
+        "top": " Berlin",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.7222311008231346,
+        "donor": 0.0003792450991434956,
+        "other": 0.2773896540777219,
+        "margin": -7.551917755252081,
+        "top": " Berlin",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.6899877854219953,
+        "donor": 0.00036895498158878465,
+        "other": 0.30964325959641587,
+        "margin": -7.53375453864641,
+        "top": " Berlin",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 0.00023849893967080822,
+        "donor": 0.9365174349643951,
+        "other": 0.06324406609593414,
+        "margin": 8.275558553352825,
+        "top": " Madrid",
+        "top_is_donor": true
+      },
+      "interaction": 0.35204600551925314
+    },
+    {
+      "pair": 2,
+      "swap": 0,
+      "query": 1,
+      "reverse": 0,
+      "correct": "Madrid",
+      "alternate": "Berlin",
+      "identity": {
+        "recipient": 0.9349155183351809,
+        "donor": 9.526782922206218e-05,
+        "other": 0.064989213835597,
+        "margin": -9.191519269542958,
+        "top": " Madrid",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 0.000788534333639446,
+        "donor": 0.9104711159660923,
+        "other": 0.08874034970026823,
+        "margin": 7.051541505945606,
+        "top": " Berlin",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.9408736686496011,
+        "donor": 0.00011002875278382258,
+        "other": 0.05901630259761509,
+        "margin": -9.053822436742667,
+        "top": " Madrid",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 0.0007904667490697126,
+        "donor": 0.908704698952107,
+        "other": 0.09050483429882328,
+        "margin": 7.0471518641390185,
+        "top": " Berlin",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.3663861905408514,
+        "donor": 0.0019491364582844971,
+        "other": 0.631664673000864,
+        "margin": -5.236301509930959,
+        "top": " Spain",
+        "top_is_donor": false
+      },
+      "neutral_suffix": {
+        "recipient": 0.9319167329007424,
+        "donor": 0.00023193165218170184,
+        "other": 0.0678513354470759,
+        "margin": -8.29855602169794,
+        "top": " Madrid",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.9849673070147646,
+        "donor": 0.0009879953878061348,
+        "other": 0.014044697597429217,
+        "margin": -6.904685699230885,
+        "top": " Madrid",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.9322923297065112,
+        "donor": 0.00011654173805797125,
+        "other": 0.06759112855543081,
+        "margin": -8.987152227534938,
+        "top": " Madrid",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.9349155183351809,
+        "donor": 9.526782922206218e-05,
+        "other": 0.064989213835597,
+        "margin": -9.191519269542958,
+        "top": " Madrid",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 0.0007904629925487583,
+        "donor": 0.9087055736551712,
+        "other": 0.09050396335227995,
+        "margin": 7.047157579014217,
+        "top": " Berlin",
+        "top_is_donor": true
+      },
+      "interaction": -0.1420864746068773
+    },
+    {
+      "pair": 2,
+      "swap": 1,
+      "query": 0,
+      "reverse": 0,
+      "correct": "Madrid",
+      "alternate": "Berlin",
+      "identity": {
+        "recipient": 0.9018699489331782,
+        "donor": 7.804411425603572e-05,
+        "other": 0.09805200695256579,
+        "margin": -9.354951373664388,
+        "top": " Madrid",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 4.079421293994128e-05,
+        "donor": 0.9515962085081093,
+        "other": 0.04836299727895077,
+        "margin": 10.057355841426773,
+        "top": " Berlin",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.885247225551376,
+        "donor": 7.665989312117694e-05,
+        "other": 0.11467611455550279,
+        "margin": -9.35424357012578,
+        "top": " Madrid",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 4.66834425401062e-05,
+        "donor": 0.9529102494297798,
+        "other": 0.04704306712768014,
+        "margin": 9.923886448972725,
+        "top": " Berlin",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.057780937891378815,
+        "donor": 0.0004157490021240909,
+        "other": 0.9418033131064971,
+        "margin": -4.9343324881120045,
+        "top": " Spain",
+        "top_is_donor": false
+      },
+      "neutral_suffix": {
+        "recipient": 0.8701234272860723,
+        "donor": 9.665569048890633e-05,
+        "other": 0.1297799170234388,
+        "margin": -9.105235269812855,
+        "top": " Madrid",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.9573007557799179,
+        "donor": 0.0005118552623493746,
+        "other": 0.04218738895773271,
+        "margin": -7.533830996074249,
+        "top": " Madrid",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.9161240650533848,
+        "donor": 6.700066234960724e-05,
+        "other": 0.08380893428426556,
+        "margin": -9.523204571525683,
+        "top": " Madrid",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.9018711238027076,
+        "donor": 7.804428932032413e-05,
+        "other": 0.09805083190797205,
+        "margin": -9.354950433224685,
+        "top": " Madrid",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 4.668414578621645e-05,
+        "donor": 0.9529100687459499,
+        "other": 0.04704324710826391,
+        "margin": 9.923871195329326,
+        "top": " Berlin",
+        "top_is_donor": true
+      },
+      "interaction": -0.1341762555529531
+    },
+    {
+      "pair": 2,
+      "swap": 1,
+      "query": 1,
+      "reverse": 0,
+      "correct": "Berlin",
+      "alternate": "Madrid",
+      "identity": {
+        "recipient": 0.9549689623238852,
+        "donor": 1.3325702687344491e-05,
+        "other": 0.04501771197342748,
+        "margin": -11.179739415578913,
+        "top": " Berlin",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 0.00045895394693712497,
+        "donor": 0.9342138891939157,
+        "other": 0.06532715685914714,
+        "margin": 7.618510822856819,
+        "top": " Madrid",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.9564857381918729,
+        "donor": 1.2613882220634365e-05,
+        "other": 0.04350164792590649,
+        "margin": -11.236223186336451,
+        "top": " Berlin",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 0.0004471870320157731,
+        "donor": 0.9535661967253688,
+        "other": 0.04598661624261546,
+        "margin": 7.664987203355471,
+        "top": " Madrid",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.19481208125750746,
+        "donor": 0.0168124001704542,
+        "other": 0.7883755185720384,
+        "margin": -2.449918688533477,
+        "top": " Germany",
+        "top_is_donor": false
+      },
+      "neutral_suffix": {
+        "recipient": 0.9545006736239454,
+        "donor": 3.670641869220689e-05,
+        "other": 0.04546261995736237,
+        "margin": -10.165991991869195,
+        "top": " Berlin",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.9817167964420868,
+        "donor": 7.290132430918338e-05,
+        "other": 0.018210302233604057,
+        "margin": -9.507951346124662,
+        "top": " Berlin",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.9532898469211094,
+        "donor": 1.3256391712633267e-05,
+        "other": 0.04669689668717796,
+        "margin": -11.183194448445587,
+        "top": " Berlin",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.9549687818575181,
+        "donor": 1.3325662095409764e-05,
+        "other": 0.04501789248038649,
+        "margin": -11.179742272745779,
+        "top": " Berlin",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 0.0004471866653418621,
+        "donor": 0.9535663188566041,
+        "other": 0.04598649447805403,
+        "margin": 7.664988151390697,
+        "top": " Madrid",
+        "top_is_donor": true
+      },
+      "interaction": 0.10295729408932353
+    },
+    {
+      "pair": 2,
+      "swap": 0,
+      "query": 0,
+      "reverse": 1,
+      "correct": "Berlin",
+      "alternate": "Madrid",
+      "identity": {
+        "recipient": 0.9365174349643951,
+        "donor": 0.00023849893967080822,
+        "other": 0.0632440660959341,
+        "margin": -8.275558553352825,
+        "top": " Madrid",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 0.0003638704986684659,
+        "donor": 0.7238032566699055,
+        "other": 0.275832872831426,
+        "margin": 7.595476858061718,
+        "top": " Berlin",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.933871741152957,
+        "donor": 0.00031794111454654925,
+        "other": 0.06581031773249643,
+        "margin": -7.985228194424031,
+        "top": " Madrid",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 0.00036895498158878465,
+        "donor": 0.6899877854219953,
+        "other": 0.3096432595964159,
+        "margin": 7.53375453864641,
+        "top": " Berlin",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.0014781053854018098,
+        "donor": 0.005602419027746725,
+        "other": 0.9929194755868515,
+        "margin": 1.3324373510180605,
+        "top": " Germany",
+        "top_is_donor": false
+      },
+      "neutral_suffix": {
+        "recipient": 0.8892057345540072,
+        "donor": 0.0013230094503583001,
+        "other": 0.1094712559956345,
+        "margin": -6.51041960295004,
+        "top": " Madrid",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.9262127804986806,
+        "donor": 0.004072715944696399,
+        "other": 0.069714503556623,
+        "margin": -5.426793907623013,
+        "top": " Madrid",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.9382460627478129,
+        "donor": 0.0002832669468191525,
+        "other": 0.061470670305367986,
+        "margin": -8.1053777925916,
+        "top": " Madrid",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.9365174349643951,
+        "donor": 0.00023849893967080822,
+        "other": 0.0632440660959341,
+        "margin": -8.275558553352825,
+        "top": " Madrid",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 0.00036895498158878465,
+        "donor": 0.6899877854219953,
+        "other": 0.3096432595964159,
+        "margin": 7.53375453864641,
+        "top": " Berlin",
+        "top_is_donor": true
+      },
+      "interaction": -0.35205267834410225
+    },
+    {
+      "pair": 2,
+      "swap": 0,
+      "query": 1,
+      "reverse": 1,
+      "correct": "Madrid",
+      "alternate": "Berlin",
+      "identity": {
+        "recipient": 0.9087055736551712,
+        "donor": 0.0007904629925487583,
+        "other": 0.09050396335228,
+        "margin": -7.047157579014217,
+        "top": " Berlin",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 0.00011002841835368208,
+        "donor": 0.9408734990734081,
+        "other": 0.05901647250823816,
+        "margin": 9.053825295994097,
+        "top": " Madrid",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.9104707959835697,
+        "donor": 0.000788539317517994,
+        "other": 0.08874066469891229,
+        "margin": -7.051534834085162,
+        "top": " Berlin",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 9.52678205396246e-05,
+        "donor": 0.9349154331067074,
+        "other": 0.06498929907275297,
+        "margin": 9.191519269518414,
+        "top": " Madrid",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.002341765665463947,
+        "donor": 0.4688407343933062,
+        "other": 0.5288174999412298,
+        "margin": 5.2993579225342184,
+        "top": " Spain",
+        "top_is_donor": false
+      },
+      "neutral_suffix": {
+        "recipient": 0.8292476957888847,
+        "donor": 0.0013260064229809593,
+        "other": 0.16942629778813437,
+        "margin": -6.438347163525503,
+        "top": " Berlin",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.9634799531275926,
+        "donor": 0.0012721588528567243,
+        "other": 0.03524788801955067,
+        "margin": -6.6298363398936635,
+        "top": " Berlin",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.8538401493195865,
+        "donor": 0.0010084312755304493,
+        "other": 0.14515141940488305,
+        "margin": -6.741348066630665,
+        "top": " Berlin",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.9087055736551712,
+        "donor": 0.0007904629925487583,
+        "other": 0.09050396335228,
+        "margin": -7.047157579014217,
+        "top": " Berlin",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 9.526782922206218e-05,
+        "donor": 0.9349155183351809,
+        "other": 0.06498921383559697,
+        "margin": 9.191519269542958,
+        "top": " Madrid",
+        "top_is_donor": true
+      },
+      "interaction": 0.14207122859526233
+    },
+    {
+      "pair": 2,
+      "swap": 1,
+      "query": 0,
+      "reverse": 1,
+      "correct": "Madrid",
+      "alternate": "Berlin",
+      "identity": {
+        "recipient": 0.95291001595963,
+        "donor": 4.6683876275778555e-05,
+        "other": 0.047043300164094234,
+        "margin": -9.923876913012483,
+        "top": " Berlin",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 7.665997098476144e-05,
+        "donor": 0.8852464348524146,
+        "other": 0.11467690517660067,
+        "margin": 9.354241661228547,
+        "top": " Madrid",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.9515963379745757,
+        "donor": 4.07942574064704e-05,
+        "other": 0.048362867768017875,
+        "margin": -10.057354887458732,
+        "top": " Berlin",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 7.804428932032413e-05,
+        "donor": 0.9018711238027076,
+        "other": 0.09805083190797204,
+        "margin": 9.354950433224685,
+        "top": " Madrid",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.0003813418684511204,
+        "donor": 0.050265498110351914,
+        "other": 0.9493531600211971,
+        "margin": 4.8813779331530815,
+        "top": " Spain",
+        "top_is_donor": false
+      },
+      "neutral_suffix": {
+        "recipient": 0.9103332501808362,
+        "donor": 0.0004388509269786264,
+        "other": 0.08922789889218516,
+        "margin": -7.637406239118556,
+        "top": " Berlin",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.9745610351156796,
+        "donor": 0.000248561569350911,
+        "other": 0.02519040331496949,
+        "margin": -8.274051849370352,
+        "top": " Berlin",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.9521988650827446,
+        "donor": 4.4814250617627604e-05,
+        "other": 0.04775632066663772,
+        "margin": -9.96400300086907,
+        "top": " Berlin",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.9529100687459499,
+        "donor": 4.668414578621645e-05,
+        "other": 0.04704324710826393,
+        "margin": -9.923871195329326,
+        "top": " Berlin",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 7.804428932032413e-05,
+        "donor": 0.9018711238027076,
+        "other": 0.09805083190797204,
+        "margin": 9.354950433224685,
+        "top": " Madrid",
+        "top_is_donor": true
+      },
+      "interaction": 0.13419246412554386
+    },
+    {
+      "pair": 2,
+      "swap": 1,
+      "query": 1,
+      "reverse": 1,
+      "correct": "Berlin",
+      "alternate": "Madrid",
+      "identity": {
+        "recipient": 0.9535663188566041,
+        "donor": 0.0004471866653418621,
+        "other": 0.045986494478053995,
+        "margin": -7.664988151390697,
+        "top": " Madrid",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 1.2613811290905398e-05,
+        "donor": 0.9564858311025252,
+        "other": 0.04350155508618392,
+        "margin": 11.236228906637965,
+        "top": " Berlin",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.9342135190832411,
+        "donor": 0.000458949388815463,
+        "other": 0.0653275315279434,
+        "margin": -7.618520358277428,
+        "top": " Madrid",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 1.3325766381729866e-05,
+        "donor": 0.9549689734212811,
+        "other": 0.04501770081233725,
+        "margin": 11.17973464739664,
+        "top": " Berlin",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.017118449830824525,
+        "donor": 0.2490369499758364,
+        "other": 0.7338446001933391,
+        "margin": 2.6774444595837172,
+        "top": " Germany",
+        "top_is_donor": false
+      },
+      "neutral_suffix": {
+        "recipient": 0.92683483130037,
+        "donor": 0.0005729404205691507,
+        "other": 0.07259222827906081,
+        "margin": -7.388748919916507,
+        "top": " Madrid",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.9819754970953077,
+        "donor": 0.0015608287606798698,
+        "other": 0.016463674144012393,
+        "margin": -6.4443494189611625,
+        "top": " Madrid",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.9355839278630245,
+        "donor": 0.00046826951349499717,
+        "other": 0.06394780262348053,
+        "margin": -7.5998821214202135,
+        "top": " Madrid",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.9535663188566041,
+        "donor": 0.0004471866653418621,
+        "other": 0.045986494478053995,
+        "margin": -7.664988151390697,
+        "top": " Madrid",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 1.3325662095409764e-05,
+        "donor": 0.9549687818575181,
+        "other": 0.04501789248038646,
+        "margin": 11.179742272745779,
+        "top": " Berlin",
+        "top_is_donor": true
+      },
+      "interaction": -0.10296205235459421
+    },
+    {
+      "pair": 3,
+      "swap": 0,
+      "query": 0,
+      "reverse": 0,
+      "correct": "London",
+      "alternate": "Athens",
+      "identity": {
+        "recipient": 0.7092902747939429,
+        "donor": 2.1365052771719777e-05,
+        "other": 0.29068836015328536,
+        "margin": -10.410263597004098,
+        "top": " London",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 0.0012858280687037616,
+        "donor": 0.9444070886631603,
+        "other": 0.054307083268135936,
+        "margin": 6.599154388933854,
+        "top": " Athens",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.695649477847585,
+        "donor": 2.196242431633536e-05,
+        "other": 0.30432855972809864,
+        "margin": -10.363268181206529,
+        "top": " London",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 0.0011088467393229485,
+        "donor": 0.9530602694813377,
+        "other": 0.045830883779339304,
+        "margin": 6.756357641868601,
+        "top": " Athens",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.021633735101423177,
+        "donor": 0.0008355188639509357,
+        "other": 0.9775307460346259,
+        "margin": -3.253956259747304,
+        "top": " England",
+        "top_is_donor": false
+      },
+      "neutral_suffix": {
+        "recipient": 0.6130381763842175,
+        "donor": 5.503049661565385e-05,
+        "other": 0.3869067931191668,
+        "margin": -9.318294975446529,
+        "top": " London",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.8458748540396795,
+        "donor": 0.00017695595724435175,
+        "other": 0.1539481900030761,
+        "margin": -8.472225828496317,
+        "top": " London",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.8141731829358834,
+        "donor": 1.328292182981796e-05,
+        "other": 0.18581353414228682,
+        "margin": -11.023449240651335,
+        "top": " London",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.7092902747939429,
+        "donor": 2.1365052771719777e-05,
+        "other": 0.29068836015328536,
+        "margin": -10.410263597004098,
+        "top": " London",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 0.0011088467393229485,
+        "donor": 0.9530602694813377,
+        "other": 0.045830883779339304,
+        "margin": 6.756357641868601,
+        "top": " Athens",
+        "top_is_donor": true
+      },
+      "interaction": 0.11020783713717641
+    },
+    {
+      "pair": 3,
+      "swap": 0,
+      "query": 1,
+      "reverse": 0,
+      "correct": "Athens",
+      "alternate": "London",
+      "identity": {
+        "recipient": 0.8641064182835793,
+        "donor": 0.0005646942002776691,
+        "other": 0.13532888751614308,
+        "margin": -7.333166863333736,
+        "top": " Athens",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 7.923600935942996e-05,
+        "donor": 0.8695260902314454,
+        "other": 0.1303946737591951,
+        "margin": 9.30327275922156,
+        "top": " London",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.8729401701618091,
+        "donor": 0.0005936553872477802,
+        "other": 0.12646617445094308,
+        "margin": -7.2933233040086,
+        "top": " Athens",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 6.101264532136886e-05,
+        "donor": 0.9006440336071398,
+        "other": 0.09929495374753883,
+        "margin": 9.59978423624888,
+        "top": " London",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.13228044418961116,
+        "donor": 0.028732773434285343,
+        "other": 0.8389867823761035,
+        "margin": -1.5268858432919132,
+        "top": " Greece",
+        "top_is_donor": false
+      },
+      "neutral_suffix": {
+        "recipient": 0.916937639888118,
+        "donor": 0.0008092504598219175,
+        "other": 0.08225310965206004,
+        "margin": -7.032686283428443,
+        "top": " Athens",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.978936217870986,
+        "donor": 0.003682880467589282,
+        "other": 0.01738090166142477,
+        "margin": -5.582771308362216,
+        "top": " Athens",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.87547909552433,
+        "donor": 0.0006237679292453724,
+        "other": 0.12389713654642462,
+        "margin": -7.2467481623039705,
+        "top": " Athens",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.8641064182835793,
+        "donor": 0.0005646942002776691,
+        "other": 0.13532888751614308,
+        "margin": -7.333166863333736,
+        "top": " Athens",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 6.10126963551739e-05,
+        "donor": 0.9006439284740457,
+        "other": 0.0992950588295991,
+        "margin": 9.599783283071847,
+        "top": " London",
+        "top_is_donor": true
+      },
+      "interaction": 0.2566679177021829
+    },
+    {
+      "pair": 3,
+      "swap": 1,
+      "query": 0,
+      "reverse": 0,
+      "correct": "Athens",
+      "alternate": "London",
+      "identity": {
+        "recipient": 0.9226640447656194,
+        "donor": 0.0019878030173090706,
+        "other": 0.07534815221707157,
+        "margin": -6.140235168945228,
+        "top": " Athens",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 3.204526061782944e-05,
+        "donor": 0.9659501397329199,
+        "other": 0.03401781500646228,
+        "margin": 10.313718198885793,
+        "top": " London",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.9189112418143097,
+        "donor": 0.0018567483296898018,
+        "other": 0.07923200985600047,
+        "margin": -6.204362788444215,
+        "top": " Athens",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 2.9560525717500164e-05,
+        "donor": 0.9648476957774659,
+        "other": 0.03512274369681667,
+        "margin": 10.39328565897339,
+        "top": " London",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.025241528075091994,
+        "donor": 0.004348560600533088,
+        "other": 0.9704099113243749,
+        "margin": -1.7586456837296938,
+        "top": " Greece",
+        "top_is_donor": false
+      },
+      "neutral_suffix": {
+        "recipient": 0.8444763758390618,
+        "donor": 0.003453711169619472,
+        "other": 0.15206991299131875,
+        "margin": -5.499267407486781,
+        "top": " Athens",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.91079475668964,
+        "donor": 0.005301330635325306,
+        "other": 0.08390391267503464,
+        "margin": -5.146359725038544,
+        "top": " Athens",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.9121631348494236,
+        "donor": 0.0019869388822732685,
+        "other": 0.08584992626830316,
+        "margin": -6.129223645708243,
+        "top": " Athens",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.9226646202986859,
+        "donor": 0.0019877928831410524,
+        "other": 0.07534758681817305,
+        "margin": -6.140240890906375,
+        "top": " Athens",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 2.9560415808129625e-05,
+        "donor": 0.9648477888452087,
+        "other": 0.03512265073898313,
+        "margin": 10.39328947355163,
+        "top": " London",
+        "top_is_donor": true
+      },
+      "interaction": 0.14368935762543789
+    },
+    {
+      "pair": 3,
+      "swap": 1,
+      "query": 1,
+      "reverse": 0,
+      "correct": "London",
+      "alternate": "Athens",
+      "identity": {
+        "recipient": 0.9688689842936223,
+        "donor": 2.4400866737800585e-06,
+        "other": 0.031128575619703884,
+        "margin": -12.891851113889045,
+        "top": " London",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 0.005648931520961137,
+        "donor": 0.9438387353309234,
+        "other": 0.05051233314811543,
+        "margin": 5.1184889043947095,
+        "top": " Athens",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.9728268426227498,
+        "donor": 2.3486773802457727e-06,
+        "other": 0.02717080869986999,
+        "margin": -12.934109030171483,
+        "top": " London",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 0.006132656524830495,
+        "donor": 0.9464485320613911,
+        "other": 0.04741881141377835,
+        "margin": 5.03908857141118,
+        "top": " Athens",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.46296075684507915,
+        "donor": 0.004124978851664271,
+        "other": 0.5329142643032566,
+        "margin": -4.720581399155846,
+        "top": " London",
+        "top_is_donor": false
+      },
+      "neutral_suffix": {
+        "recipient": 0.9676969032812169,
+        "donor": 1.0772484632786765e-05,
+        "other": 0.03229232423415028,
+        "margin": -11.405679036798125,
+        "top": " London",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.980869822018802,
+        "donor": 7.543069846968275e-05,
+        "other": 0.0190547472827283,
+        "margin": -9.472980696812872,
+        "top": " London",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.9521016350094373,
+        "donor": 4.110780462177331e-06,
+        "other": 0.04789425421010048,
+        "margin": -12.352814163584348,
+        "top": " London",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.9688688984940428,
+        "donor": 2.4401074013155357e-06,
+        "other": 0.0311286613985559,
+        "margin": -12.891842530778845,
+        "top": " London",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 0.006132657398794133,
+        "donor": 0.9464486672642078,
+        "other": 0.04741867533699806,
+        "margin": 5.039088571754177,
+        "top": " Athens",
+        "top_is_donor": true
+      },
+      "interaction": -0.03713383359089306
+    },
+    {
+      "pair": 3,
+      "swap": 0,
+      "query": 0,
+      "reverse": 1,
+      "correct": "London",
+      "alternate": "Athens",
+      "identity": {
+        "recipient": 0.9530602694813377,
+        "donor": 0.0011088467393229485,
+        "other": 0.045830883779339346,
+        "margin": -6.756357641868601,
+        "top": " Athens",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 2.1962569128974025e-05,
+        "donor": 0.695649420755607,
+        "other": 0.304328616675264,
+        "margin": 10.363261505503694,
+        "top": " London",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.9444069017488664,
+        "donor": 0.001285825361856103,
+        "other": 0.05430727288927746,
+        "margin": -6.599156296158626,
+        "top": " Athens",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 2.1365052771719777e-05,
+        "donor": 0.7092902747939429,
+        "other": 0.29068836015328536,
+        "margin": 10.410263597004098,
+        "top": " London",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.0009594660899880619,
+        "donor": 0.022870111253388902,
+        "other": 0.976170422656623,
+        "margin": 3.171209178117235,
+        "top": " England",
+        "top_is_donor": false
+      },
+      "neutral_suffix": {
+        "recipient": 0.9472868529822653,
+        "donor": 0.0041065940682326815,
+        "other": 0.04860655294950198,
+        "margin": -5.441007963284335,
+        "top": " Athens",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.9323945204821655,
+        "donor": 0.03224976828667817,
+        "other": 0.035355711231156293,
+        "margin": -3.3642451720488133,
+        "top": " Athens",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.9630849793193859,
+        "donor": 0.0009752711858108505,
+        "other": 0.03593974949480329,
+        "margin": -6.895181359630226,
+        "top": " Athens",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.9530602694813377,
+        "donor": 0.0011088467393229485,
+        "other": 0.045830883779339346,
+        "margin": -6.756357641868601,
+        "top": " Athens",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 2.1365052771719777e-05,
+        "donor": 0.7092902747939429,
+        "other": 0.29068836015328536,
+        "margin": 10.410263597004098,
+        "top": " London",
+        "top_is_donor": true
+      },
+      "interaction": -0.11019925420957044
+    },
+    {
+      "pair": 3,
+      "swap": 0,
+      "query": 1,
+      "reverse": 1,
+      "correct": "Athens",
+      "alternate": "London",
+      "identity": {
+        "recipient": 0.9006439284740457,
+        "donor": 6.10126963551739e-05,
+        "other": 0.0992950588295991,
+        "margin": -9.599783283071847,
+        "top": " London",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 0.0005936513578213443,
+        "donor": 0.872940904145481,
+        "other": 0.12646544449669772,
+        "margin": 7.293330932333114,
+        "top": " Athens",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.869527319919322,
+        "donor": 7.92359702952275e-05,
+        "other": 0.1303934441103828,
+        "margin": -9.303274666436097,
+        "top": " London",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 0.0005646946003226374,
+        "donor": 0.8641045586239319,
+        "other": 0.13533074677574553,
+        "margin": 7.333164002785275,
+        "top": " Athens",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.02973451175496346,
+        "donor": 0.11460704792953821,
+        "other": 0.8556584403154983,
+        "margin": 1.3492009195003734,
+        "top": " Greece",
+        "top_is_donor": false
+      },
+      "neutral_suffix": {
+        "recipient": 0.8345577145755236,
+        "donor": 0.0001362373921307821,
+        "other": 0.16530604803234558,
+        "margin": -8.72025828591644,
+        "top": " London",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.9721337234068512,
+        "donor": 0.0001428573114182329,
+        "other": 0.027723419281730544,
+        "margin": -8.825402339647626,
+        "top": " London",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.8942138871927721,
+        "donor": 6.386211500507086e-05,
+        "other": 0.10572225069222287,
+        "margin": -9.546973966818634,
+        "top": " London",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.9006439284740457,
+        "donor": 6.10126963551739e-05,
+        "other": 0.0992950588295991,
+        "margin": -9.599783283071847,
+        "top": " London",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 0.0005646942002776691,
+        "donor": 0.8641064182835793,
+        "other": 0.13532888751614303,
+        "margin": 7.333166863333736,
+        "top": " Athens",
+        "top_is_donor": true
+      },
+      "interaction": -0.25667554618358857
+    },
+    {
+      "pair": 3,
+      "swap": 1,
+      "query": 0,
+      "reverse": 1,
+      "correct": "Athens",
+      "alternate": "London",
+      "identity": {
+        "recipient": 0.964847873859737,
+        "donor": 2.956047477775452e-05,
+        "other": 0.03512256566548522,
+        "margin": -10.393287566780645,
+        "top": " London",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 0.0018567405392114053,
+        "donor": 0.9189117672074688,
+        "other": 0.07923149225331982,
+        "margin": 6.204367555973331,
+        "top": " Athens",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.9659499776842484,
+        "donor": 3.2045560860119045e-05,
+        "other": 0.03401797675489149,
+        "margin": -10.313708661849127,
+        "top": " London",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 0.0019877928831410524,
+        "donor": 0.9226646202986859,
+        "other": 0.075347586818173,
+        "margin": 6.140240890906375,
+        "top": " Athens",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.0032392888733441417,
+        "donor": 0.01974798607157477,
+        "other": 0.9770127250550811,
+        "margin": 1.8076976929097803,
+        "top": " Greece",
+        "top_is_donor": false
+      },
+      "neutral_suffix": {
+        "recipient": 0.9006214156849854,
+        "donor": 0.0004795644745878874,
+        "other": 0.09889901984042668,
+        "margin": -7.53796191851244,
+        "top": " London",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.9368936349452581,
+        "donor": 0.0006780746260331644,
+        "other": 0.06242829042870871,
+        "margin": -7.231067688397592,
+        "top": " London",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.9639720920113978,
+        "donor": 3.2261383318502436e-05,
+        "other": 0.035995646605283725,
+        "margin": -10.304946670899486,
+        "top": " London",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.9648477888452087,
+        "donor": 2.9560415808129625e-05,
+        "other": 0.03512265073898315,
+        "margin": -10.39328947355163,
+        "top": " London",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 0.0019877928831410524,
+        "donor": 0.9226646202986859,
+        "other": 0.075347586818173,
+        "margin": 6.140240890906375,
+        "top": " Athens",
+        "top_is_donor": true
+      },
+      "interaction": -0.1437074767694586
+    },
+    {
+      "pair": 3,
+      "swap": 1,
+      "query": 1,
+      "reverse": 1,
+      "correct": "London",
+      "alternate": "Athens",
+      "identity": {
+        "recipient": 0.9464486672642078,
+        "donor": 0.006132657398794133,
+        "other": 0.04741867533699802,
+        "margin": -5.039088571754177,
+        "top": " Athens",
+        "top_is_donor": false
+      },
+      "bridge": {
+        "recipient": 2.3486796181491862e-06,
+        "donor": 0.972826842160489,
+        "other": 0.027170809159892895,
+        "margin": 12.934108076861166,
+        "top": " London",
+        "top_is_donor": true
+      },
+      "suffix": {
+        "recipient": 0.9438388413404704,
+        "donor": 0.005648948320423512,
+        "other": 0.05051221033910613,
+        "margin": -5.118486042797987,
+        "top": " Athens",
+        "top_is_donor": false
+      },
+      "full": {
+        "recipient": 2.440083217007377e-06,
+        "donor": 0.9688689977736128,
+        "other": 0.03112856214317017,
+        "margin": 12.891852544462962,
+        "top": " London",
+        "top_is_donor": true
+      },
+      "neutral_bridge": {
+        "recipient": 0.0034487292104850406,
+        "donor": 0.577238727706321,
+        "other": 0.419312543083194,
+        "margin": 5.1202501020664695,
+        "top": " London",
+        "top_is_donor": true
+      },
+      "neutral_suffix": {
+        "recipient": 0.8617897842326689,
+        "donor": 0.010533017989488087,
+        "other": 0.12767719777784298,
+        "margin": -4.404496477353143,
+        "top": " Athens",
+        "top_is_donor": false
+      },
+      "same_bridge": {
+        "recipient": 0.9592697498350203,
+        "donor": 0.010954623924800663,
+        "other": 0.029775626240179,
+        "margin": -4.472410674378456,
+        "top": " Athens",
+        "top_is_donor": false
+      },
+      "same_suffix": {
+        "recipient": 0.8946105645405026,
+        "donor": 0.008845734083378722,
+        "other": 0.0965437013761187,
+        "margin": -4.616453181831044,
+        "top": " Athens",
+        "top_is_donor": false
+      },
+      "native": {
+        "recipient": 0.9464486672642078,
+        "donor": 0.006132657398794133,
+        "other": 0.04741867533699802,
+        "margin": -5.039088571754177,
+        "top": " Athens",
+        "top_is_donor": false
+      },
+      "native_donor": {
+        "recipient": 2.4401074013155357e-06,
+        "donor": 0.9688688984940428,
+        "other": 0.031128661398555857,
+        "margin": 12.891842530778845,
+        "top": " London",
+        "top_is_donor": true
+      },
+      "interaction": 0.037141938645605777
+    }
+  ]
+}

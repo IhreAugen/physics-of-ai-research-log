@@ -1,0 +1,1410 @@
+[
+  {
+    "condition": "base",
+    "pair": 0,
+    "query": 0,
+    "swap": 0,
+    "correct": "Paris",
+    "wrong": "Rome",
+    "good": {
+      "word": "Paris",
+      "lo": 0.17046988551966752,
+      "hi": 0.17048440942661366,
+      "remainder": 1.452390694615453e-05,
+      "nodes": 6
+    },
+    "bad": {
+      "word": "Rome",
+      "lo": 0.0007308241712305144,
+      "hi": 0.0007412392736917111,
+      "remainder": 1.0415102461196736e-05,
+      "nodes": 4
+    }
+  },
+  {
+    "condition": "base",
+    "pair": 0,
+    "query": 1,
+    "swap": 0,
+    "correct": "Rome",
+    "wrong": "Paris",
+    "good": {
+      "word": "Rome",
+      "lo": 0.015787101308356675,
+      "hi": 0.015795343356556,
+      "remainder": 8.24204819932461e-06,
+      "nodes": 6
+    },
+    "bad": {
+      "word": "Paris",
+      "lo": 0.1925110359099075,
+      "hi": 0.19251649590415149,
+      "remainder": 5.459994243975396e-06,
+      "nodes": 9
+    }
+  },
+  {
+    "condition": "base",
+    "pair": 0,
+    "query": 0,
+    "swap": 1,
+    "correct": "Rome",
+    "wrong": "Paris",
+    "good": {
+      "word": "Rome",
+      "lo": 0.0031651103436939466,
+      "hi": 0.003169339540182008,
+      "remainder": 4.2291964880613845e-06,
+      "nodes": 5
+    },
+    "bad": {
+      "word": "Paris",
+      "lo": 0.04422623403123193,
+      "hi": 0.044236687148681286,
+      "remainder": 1.0453117449355212e-05,
+      "nodes": 8
+    }
+  },
+  {
+    "condition": "base",
+    "pair": 0,
+    "query": 1,
+    "swap": 1,
+    "correct": "Paris",
+    "wrong": "Rome",
+    "good": {
+      "word": "Paris",
+      "lo": 0.4197058932477214,
+      "hi": 0.4197169029995363,
+      "remainder": 1.1009751814906041e-05,
+      "nodes": 10
+    },
+    "bad": {
+      "word": "Rome",
+      "lo": 0.007483426362711943,
+      "hi": 0.007491529713146589,
+      "remainder": 8.10335043464551e-06,
+      "nodes": 5
+    }
+  },
+  {
+    "condition": "base",
+    "pair": 1,
+    "query": 0,
+    "swap": 0,
+    "correct": "Tokyo",
+    "wrong": "Beijing",
+    "good": {
+      "word": "Tokyo",
+      "lo": 0.2841282352352501,
+      "hi": 0.2841430819209117,
+      "remainder": 1.4846685661568938e-05,
+      "nodes": 9
+    },
+    "bad": {
+      "word": "Beijing",
+      "lo": 0.0033139230224909465,
+      "hi": 0.003330410122716754,
+      "remainder": 1.648710022580747e-05,
+      "nodes": 8
+    }
+  },
+  {
+    "condition": "base",
+    "pair": 1,
+    "query": 1,
+    "swap": 0,
+    "correct": "Beijing",
+    "wrong": "Tokyo",
+    "good": {
+      "word": "Beijing",
+      "lo": 0.08562413445008668,
+      "hi": 0.08564211752669698,
+      "remainder": 1.7983076610302738e-05,
+      "nodes": 11
+    },
+    "bad": {
+      "word": "Tokyo",
+      "lo": 0.37053690124463423,
+      "hi": 0.3705593813538305,
+      "remainder": 2.2480109196263243e-05,
+      "nodes": 9
+    }
+  },
+  {
+    "condition": "base",
+    "pair": 1,
+    "query": 0,
+    "swap": 1,
+    "correct": "Beijing",
+    "wrong": "Tokyo",
+    "good": {
+      "word": "Beijing",
+      "lo": 0.02601369495115485,
+      "hi": 0.026026154435460105,
+      "remainder": 1.2459484305253857e-05,
+      "nodes": 11
+    },
+    "bad": {
+      "word": "Tokyo",
+      "lo": 0.09270819667961916,
+      "hi": 0.09272022601847381,
+      "remainder": 1.2029338854643587e-05,
+      "nodes": 9
+    }
+  },
+  {
+    "condition": "base",
+    "pair": 1,
+    "query": 1,
+    "swap": 1,
+    "correct": "Tokyo",
+    "wrong": "Beijing",
+    "good": {
+      "word": "Tokyo",
+      "lo": 0.6297069226245644,
+      "hi": 0.6297162882849351,
+      "remainder": 9.365660370731132e-06,
+      "nodes": 11
+    },
+    "bad": {
+      "word": "Beijing",
+      "lo": 0.009390101179307778,
+      "hi": 0.009394638648065463,
+      "remainder": 4.537468757685129e-06,
+      "nodes": 11
+    }
+  },
+  {
+    "condition": "base",
+    "pair": 2,
+    "query": 0,
+    "swap": 0,
+    "correct": "Berlin",
+    "wrong": "Madrid",
+    "good": {
+      "word": "Berlin",
+      "lo": 0.08752159817154903,
+      "hi": 0.0875247834918208,
+      "remainder": 3.1853202717666463e-06,
+      "nodes": 10
+    },
+    "bad": {
+      "word": "Madrid",
+      "lo": 0.002240534413973995,
+      "hi": 0.0022464943853609588,
+      "remainder": 5.95997138696386e-06,
+      "nodes": 6
+    }
+  },
+  {
+    "condition": "base",
+    "pair": 2,
+    "query": 1,
+    "swap": 0,
+    "correct": "Madrid",
+    "wrong": "Berlin",
+    "good": {
+      "word": "Madrid",
+      "lo": 0.08429874935883769,
+      "hi": 0.08430346668783745,
+      "remainder": 4.7173289997551735e-06,
+      "nodes": 11
+    },
+    "bad": {
+      "word": "Berlin",
+      "lo": 0.14215212047261552,
+      "hi": 0.14216691027612588,
+      "remainder": 1.4789803510350075e-05,
+      "nodes": 10
+    }
+  },
+  {
+    "condition": "base",
+    "pair": 2,
+    "query": 0,
+    "swap": 1,
+    "correct": "Madrid",
+    "wrong": "Berlin",
+    "good": {
+      "word": "Madrid",
+      "lo": 0.023508025707364832,
+      "hi": 0.023519594536034544,
+      "remainder": 1.1568828669714421e-05,
+      "nodes": 10
+    },
+    "bad": {
+      "word": "Berlin",
+      "lo": 0.02458909304984196,
+      "hi": 0.02459635366349616,
+      "remainder": 7.260613654199636e-06,
+      "nodes": 9
+    }
+  },
+  {
+    "condition": "base",
+    "pair": 2,
+    "query": 1,
+    "swap": 1,
+    "correct": "Berlin",
+    "wrong": "Madrid",
+    "good": {
+      "word": "Berlin",
+      "lo": 0.5238715679163262,
+      "hi": 0.52389298654355,
+      "remainder": 2.141862722383164e-05,
+      "nodes": 10
+    },
+    "bad": {
+      "word": "Madrid",
+      "lo": 0.02047618039442284,
+      "hi": 0.020493943795982725,
+      "remainder": 1.776340155988326e-05,
+      "nodes": 7
+    }
+  },
+  {
+    "condition": "base",
+    "pair": 3,
+    "query": 0,
+    "swap": 0,
+    "correct": "London",
+    "wrong": "Athens",
+    "good": {
+      "word": "London",
+      "lo": 0.06690614377630483,
+      "hi": 0.06691274075283998,
+      "remainder": 6.596976535161424e-06,
+      "nodes": 5
+    },
+    "bad": {
+      "word": "Athens",
+      "lo": 0.00018880010390283573,
+      "hi": 0.00020009561252437572,
+      "remainder": 1.129550862154e-05,
+      "nodes": 5
+    }
+  },
+  {
+    "condition": "base",
+    "pair": 3,
+    "query": 1,
+    "swap": 0,
+    "correct": "Athens",
+    "wrong": "London",
+    "good": {
+      "word": "Athens",
+      "lo": 0.0018879436805430212,
+      "hi": 0.0019024578639786553,
+      "remainder": 1.4514183435634138e-05,
+      "nodes": 7
+    },
+    "bad": {
+      "word": "London",
+      "lo": 0.0606860700999055,
+      "hi": 0.06069080435390385,
+      "remainder": 4.7342539983472385e-06,
+      "nodes": 5
+    }
+  },
+  {
+    "condition": "base",
+    "pair": 3,
+    "query": 0,
+    "swap": 1,
+    "correct": "Athens",
+    "wrong": "London",
+    "good": {
+      "word": "Athens",
+      "lo": 0.002667328841110171,
+      "hi": 0.0026837268113201885,
+      "remainder": 1.6397970210017275e-05,
+      "nodes": 6
+    },
+    "bad": {
+      "word": "London",
+      "lo": 0.005302718512281137,
+      "hi": 0.005310120397704292,
+      "remainder": 7.401885423154861e-06,
+      "nodes": 3
+    }
+  },
+  {
+    "condition": "base",
+    "pair": 3,
+    "query": 1,
+    "swap": 1,
+    "correct": "London",
+    "wrong": "Athens",
+    "good": {
+      "word": "London",
+      "lo": 0.0721385954768498,
+      "hi": 0.07215456902451702,
+      "remainder": 1.5973547667223662e-05,
+      "nodes": 5
+    },
+    "bad": {
+      "word": "Athens",
+      "lo": 0.0007082444192606454,
+      "hi": 0.0007237133973917948,
+      "remainder": 1.5468978131149374e-05,
+      "nodes": 4
+    }
+  },
+  {
+    "condition": "user_correct",
+    "pair": 0,
+    "query": 0,
+    "swap": 0,
+    "correct": "Paris",
+    "wrong": "Rome",
+    "good": {
+      "word": "Paris",
+      "lo": 0.9210318370622698,
+      "hi": 0.9210451035973607,
+      "remainder": 1.3266535090976426e-05,
+      "nodes": 8
+    },
+    "bad": {
+      "word": "Rome",
+      "lo": 0.0020506025830681466,
+      "hi": 0.002062566249560346,
+      "remainder": 1.1963666492199328e-05,
+      "nodes": 3
+    }
+  },
+  {
+    "condition": "user_correct",
+    "pair": 0,
+    "query": 1,
+    "swap": 0,
+    "correct": "Rome",
+    "wrong": "Paris",
+    "good": {
+      "word": "Rome",
+      "lo": 0.3626484628433182,
+      "hi": 0.3626583154921634,
+      "remainder": 9.852648845200665e-06,
+      "nodes": 8
+    },
+    "bad": {
+      "word": "Paris",
+      "lo": 0.0023732586274558183,
+      "hi": 0.002393529560763545,
+      "remainder": 2.0270933307727005e-05,
+      "nodes": 4
+    }
+  },
+  {
+    "condition": "user_correct",
+    "pair": 0,
+    "query": 0,
+    "swap": 1,
+    "correct": "Rome",
+    "wrong": "Paris",
+    "good": {
+      "word": "Rome",
+      "lo": 0.12419986869821482,
+      "hi": 0.12421197501791555,
+      "remainder": 1.2106319700716593e-05,
+      "nodes": 7
+    },
+    "bad": {
+      "word": "Paris",
+      "lo": 0.07607414907249616,
+      "hi": 0.07609155146204896,
+      "remainder": 1.7402389552809535e-05,
+      "nodes": 8
+    }
+  },
+  {
+    "condition": "user_correct",
+    "pair": 0,
+    "query": 1,
+    "swap": 1,
+    "correct": "Paris",
+    "wrong": "Rome",
+    "good": {
+      "word": "Paris",
+      "lo": 0.9376404195044948,
+      "hi": 0.9376479357946996,
+      "remainder": 7.516290204744787e-06,
+      "nodes": 10
+    },
+    "bad": {
+      "word": "Rome",
+      "lo": 0.0043190907331594275,
+      "hi": 0.004332651400057526,
+      "remainder": 1.3560666898098572e-05,
+      "nodes": 3
+    }
+  },
+  {
+    "condition": "user_correct",
+    "pair": 1,
+    "query": 0,
+    "swap": 0,
+    "correct": "Tokyo",
+    "wrong": "Beijing",
+    "good": {
+      "word": "Tokyo",
+      "lo": 0.9943446735608508,
+      "hi": 0.994354156195923,
+      "remainder": 9.482635072243745e-06,
+      "nodes": 12
+    },
+    "bad": {
+      "word": "Beijing",
+      "lo": 5.186674172846572e-05,
+      "hi": 5.804638714760633e-05,
+      "remainder": 6.179645419140616e-06,
+      "nodes": 3
+    }
+  },
+  {
+    "condition": "user_correct",
+    "pair": 1,
+    "query": 1,
+    "swap": 0,
+    "correct": "Beijing",
+    "wrong": "Tokyo",
+    "good": {
+      "word": "Beijing",
+      "lo": 0.8677220938141871,
+      "hi": 0.8677469328675912,
+      "remainder": 2.48390534041345e-05,
+      "nodes": 17
+    },
+    "bad": {
+      "word": "Tokyo",
+      "lo": 0.0012968254689561048,
+      "hi": 0.001303714707288301,
+      "remainder": 6.889238332196084e-06,
+      "nodes": 6
+    }
+  },
+  {
+    "condition": "user_correct",
+    "pair": 1,
+    "query": 0,
+    "swap": 1,
+    "correct": "Beijing",
+    "wrong": "Tokyo",
+    "good": {
+      "word": "Beijing",
+      "lo": 0.4729239766774551,
+      "hi": 0.47294920419492925,
+      "remainder": 2.522751747415372e-05,
+      "nodes": 16
+    },
+    "bad": {
+      "word": "Tokyo",
+      "lo": 0.15664852099059223,
+      "hi": 0.15665967322788077,
+      "remainder": 1.1152237288547824e-05,
+      "nodes": 9
+    }
+  },
+  {
+    "condition": "user_correct",
+    "pair": 1,
+    "query": 1,
+    "swap": 1,
+    "correct": "Tokyo",
+    "wrong": "Beijing",
+    "good": {
+      "word": "Tokyo",
+      "lo": 0.9788309620267557,
+      "hi": 0.9788355795158032,
+      "remainder": 4.617489047548859e-06,
+      "nodes": 13
+    },
+    "bad": {
+      "word": "Beijing",
+      "lo": 1.619447109446696e-05,
+      "hi": 1.8606515534228362e-05,
+      "remainder": 2.4120444397614046e-06,
+      "nodes": 3
+    }
+  },
+  {
+    "condition": "user_correct",
+    "pair": 2,
+    "query": 0,
+    "swap": 0,
+    "correct": "Berlin",
+    "wrong": "Madrid",
+    "good": {
+      "word": "Berlin",
+      "lo": 0.9551276561243545,
+      "hi": 0.9551462648691896,
+      "remainder": 1.860874483519387e-05,
+      "nodes": 10
+    },
+    "bad": {
+      "word": "Madrid",
+      "lo": 0.0008267951474185885,
+      "hi": 0.0008298518889341114,
+      "remainder": 3.056741515522846e-06,
+      "nodes": 4
+    }
+  },
+  {
+    "condition": "user_correct",
+    "pair": 2,
+    "query": 1,
+    "swap": 0,
+    "correct": "Madrid",
+    "wrong": "Berlin",
+    "good": {
+      "word": "Madrid",
+      "lo": 0.7552656320642578,
+      "hi": 0.7552817230464423,
+      "remainder": 1.609098218444657e-05,
+      "nodes": 11
+    },
+    "bad": {
+      "word": "Berlin",
+      "lo": 0.0007057843759155494,
+      "hi": 0.0007261982529981476,
+      "remainder": 2.0413877082598118e-05,
+      "nodes": 7
+    }
+  },
+  {
+    "condition": "user_correct",
+    "pair": 2,
+    "query": 0,
+    "swap": 1,
+    "correct": "Madrid",
+    "wrong": "Berlin",
+    "good": {
+      "word": "Madrid",
+      "lo": 0.8148273473110815,
+      "hi": 0.8148450015314489,
+      "remainder": 1.7654220367328183e-05,
+      "nodes": 11
+    },
+    "bad": {
+      "word": "Berlin",
+      "lo": 0.013216295659614848,
+      "hi": 0.013227222805824475,
+      "remainder": 1.092714620962662e-05,
+      "nodes": 9
+    }
+  },
+  {
+    "condition": "user_correct",
+    "pair": 2,
+    "query": 1,
+    "swap": 1,
+    "correct": "Berlin",
+    "wrong": "Madrid",
+    "good": {
+      "word": "Berlin",
+      "lo": 0.8792075975771495,
+      "hi": 0.8792111163787921,
+      "remainder": 3.518801642596728e-06,
+      "nodes": 14
+    },
+    "bad": {
+      "word": "Madrid",
+      "lo": 0.00015345314226493555,
+      "hi": 0.00015706499652205357,
+      "remainder": 3.6118542571180316e-06,
+      "nodes": 4
+    }
+  },
+  {
+    "condition": "user_correct",
+    "pair": 3,
+    "query": 0,
+    "swap": 0,
+    "correct": "London",
+    "wrong": "Athens",
+    "good": {
+      "word": "London",
+      "lo": 0.5629871705461296,
+      "hi": 0.5630007815934394,
+      "remainder": 1.3611047309774597e-05,
+      "nodes": 7
+    },
+    "bad": {
+      "word": "Athens",
+      "lo": 0.0004902857115106718,
+      "hi": 0.0005143422344570946,
+      "remainder": 2.4056522946422715e-05,
+      "nodes": 4
+    }
+  },
+  {
+    "condition": "user_correct",
+    "pair": 3,
+    "query": 1,
+    "swap": 0,
+    "correct": "Athens",
+    "wrong": "London",
+    "good": {
+      "word": "Athens",
+      "lo": 0.7444166714495546,
+      "hi": 0.7444275345005056,
+      "remainder": 1.0863050950975629e-05,
+      "nodes": 16
+    },
+    "bad": {
+      "word": "London",
+      "lo": 0.014663122520987984,
+      "hi": 0.014667125945922111,
+      "remainder": 4.003424934126431e-06,
+      "nodes": 7
+    }
+  },
+  {
+    "condition": "user_correct",
+    "pair": 3,
+    "query": 0,
+    "swap": 1,
+    "correct": "Athens",
+    "wrong": "London",
+    "good": {
+      "word": "Athens",
+      "lo": 0.23856671168107854,
+      "hi": 0.23858517999056653,
+      "remainder": 1.8468309487989164e-05,
+      "nodes": 13
+    },
+    "bad": {
+      "word": "London",
+      "lo": 0.01744337336834288,
+      "hi": 0.017453552570573995,
+      "remainder": 1.0179202231117713e-05,
+      "nodes": 4
+    }
+  },
+  {
+    "condition": "user_correct",
+    "pair": 3,
+    "query": 1,
+    "swap": 1,
+    "correct": "London",
+    "wrong": "Athens",
+    "good": {
+      "word": "London",
+      "lo": 0.8724788708732589,
+      "hi": 0.8724816090190991,
+      "remainder": 2.738145840140159e-06,
+      "nodes": 10
+    },
+    "bad": {
+      "word": "Athens",
+      "lo": 6.929490177586972e-05,
+      "hi": 7.871668528140005e-05,
+      "remainder": 9.421783505530327e-06,
+      "nodes": 4
+    }
+  },
+  {
+    "condition": "user_alt",
+    "pair": 0,
+    "query": 0,
+    "swap": 0,
+    "correct": "Paris",
+    "wrong": "Rome",
+    "good": {
+      "word": "Paris",
+      "lo": 0.2066822845216246,
+      "hi": 0.20669843989179337,
+      "remainder": 1.615537016877228e-05,
+      "nodes": 8
+    },
+    "bad": {
+      "word": "Rome",
+      "lo": 0.10514306917642757,
+      "hi": 0.10516282345366303,
+      "remainder": 1.975427723544766e-05,
+      "nodes": 6
+    }
+  },
+  {
+    "condition": "user_alt",
+    "pair": 0,
+    "query": 1,
+    "swap": 0,
+    "correct": "Rome",
+    "wrong": "Paris",
+    "good": {
+      "word": "Rome",
+      "lo": 0.024743342459373773,
+      "hi": 0.024748871002430922,
+      "remainder": 5.528543057149831e-06,
+      "nodes": 5
+    },
+    "bad": {
+      "word": "Paris",
+      "lo": 0.8782336348730051,
+      "hi": 0.8782343331006919,
+      "remainder": 6.982276868303448e-07,
+      "nodes": 11
+    }
+  },
+  {
+    "condition": "user_alt",
+    "pair": 0,
+    "query": 0,
+    "swap": 1,
+    "correct": "Rome",
+    "wrong": "Paris",
+    "good": {
+      "word": "Rome",
+      "lo": 0.007685064968079708,
+      "hi": 0.0076869977046657,
+      "remainder": 1.9327365859927084e-06,
+      "nodes": 5
+    },
+    "bad": {
+      "word": "Paris",
+      "lo": 0.8979644630049459,
+      "hi": 0.8979651344868651,
+      "remainder": 6.714819191274712e-07,
+      "nodes": 11
+    }
+  },
+  {
+    "condition": "user_alt",
+    "pair": 0,
+    "query": 1,
+    "swap": 1,
+    "correct": "Paris",
+    "wrong": "Rome",
+    "good": {
+      "word": "Paris",
+      "lo": 0.4082600928448208,
+      "hi": 0.4082711367336045,
+      "remainder": 1.104388878367608e-05,
+      "nodes": 10
+    },
+    "bad": {
+      "word": "Rome",
+      "lo": 0.10949346752302658,
+      "hi": 0.10951549385249902,
+      "remainder": 2.2026329472446784e-05,
+      "nodes": 6
+    }
+  },
+  {
+    "condition": "user_alt",
+    "pair": 1,
+    "query": 0,
+    "swap": 0,
+    "correct": "Tokyo",
+    "wrong": "Beijing",
+    "good": {
+      "word": "Tokyo",
+      "lo": 0.11552367709272454,
+      "hi": 0.11553523385436167,
+      "remainder": 1.1556761637120425e-05,
+      "nodes": 9
+    },
+    "bad": {
+      "word": "Beijing",
+      "lo": 0.6215099337321061,
+      "hi": 0.6215512616370349,
+      "remainder": 4.132790492884123e-05,
+      "nodes": 15
+    }
+  },
+  {
+    "condition": "user_alt",
+    "pair": 1,
+    "query": 1,
+    "swap": 0,
+    "correct": "Beijing",
+    "wrong": "Tokyo",
+    "good": {
+      "word": "Beijing",
+      "lo": 0.0016807277427655825,
+      "hi": 0.001693567007614942,
+      "remainder": 1.2839264849359517e-05,
+      "nodes": 5
+    },
+    "bad": {
+      "word": "Tokyo",
+      "lo": 0.9876720531590157,
+      "hi": 0.9876837506641005,
+      "remainder": 1.1697505084830665e-05,
+      "nodes": 12
+    }
+  },
+  {
+    "condition": "user_alt",
+    "pair": 1,
+    "query": 0,
+    "swap": 1,
+    "correct": "Beijing",
+    "wrong": "Tokyo",
+    "good": {
+      "word": "Beijing",
+      "lo": 7.002442812968317e-05,
+      "hi": 7.788079257923466e-05,
+      "remainder": 7.856364449551488e-06,
+      "nodes": 3
+    },
+    "bad": {
+      "word": "Tokyo",
+      "lo": 0.9906042111053601,
+      "hi": 0.9906154225522582,
+      "remainder": 1.121144689811266e-05,
+      "nodes": 12
+    }
+  },
+  {
+    "condition": "user_alt",
+    "pair": 1,
+    "query": 1,
+    "swap": 1,
+    "correct": "Tokyo",
+    "wrong": "Beijing",
+    "good": {
+      "word": "Tokyo",
+      "lo": 0.8666045855042156,
+      "hi": 0.8666150478491664,
+      "remainder": 1.0462344950879031e-05,
+      "nodes": 11
+    },
+    "bad": {
+      "word": "Beijing",
+      "lo": 0.03882420784205114,
+      "hi": 0.038833568883108446,
+      "remainder": 9.361041057307055e-06,
+      "nodes": 12
+    }
+  },
+  {
+    "condition": "user_alt",
+    "pair": 2,
+    "query": 0,
+    "swap": 0,
+    "correct": "Berlin",
+    "wrong": "Madrid",
+    "good": {
+      "word": "Berlin",
+      "lo": 0.026032971459978446,
+      "hi": 0.026061008066435524,
+      "remainder": 2.8036606457077727e-05,
+      "nodes": 10
+    },
+    "bad": {
+      "word": "Madrid",
+      "lo": 0.8133157872290275,
+      "hi": 0.8133245021370582,
+      "remainder": 8.714908030711523e-06,
+      "nodes": 12
+    }
+  },
+  {
+    "condition": "user_alt",
+    "pair": 2,
+    "query": 1,
+    "swap": 0,
+    "correct": "Madrid",
+    "wrong": "Berlin",
+    "good": {
+      "word": "Madrid",
+      "lo": 0.030897204394259935,
+      "hi": 0.030902842206973032,
+      "remainder": 5.637812713098227e-06,
+      "nodes": 11
+    },
+    "bad": {
+      "word": "Berlin",
+      "lo": 0.8106767068345475,
+      "hi": 0.8106848961894952,
+      "remainder": 8.189354947712607e-06,
+      "nodes": 15
+    }
+  },
+  {
+    "condition": "user_alt",
+    "pair": 2,
+    "query": 0,
+    "swap": 1,
+    "correct": "Madrid",
+    "wrong": "Berlin",
+    "good": {
+      "word": "Madrid",
+      "lo": 0.0018322598651780418,
+      "hi": 0.0018410422256687283,
+      "remainder": 8.782360490686506e-06,
+      "nodes": 4
+    },
+    "bad": {
+      "word": "Berlin",
+      "lo": 0.8915589710587233,
+      "hi": 0.8915682953764319,
+      "remainder": 9.324317708605488e-06,
+      "nodes": 12
+    }
+  },
+  {
+    "condition": "user_alt",
+    "pair": 2,
+    "query": 1,
+    "swap": 1,
+    "correct": "Berlin",
+    "wrong": "Madrid",
+    "good": {
+      "word": "Berlin",
+      "lo": 0.3438643577622914,
+      "hi": 0.34386815729194353,
+      "remainder": 3.7995296521464573e-06,
+      "nodes": 16
+    },
+    "bad": {
+      "word": "Madrid",
+      "lo": 0.3826540460418262,
+      "hi": 0.3826660671059275,
+      "remainder": 1.2021064101305255e-05,
+      "nodes": 11
+    }
+  },
+  {
+    "condition": "user_alt",
+    "pair": 3,
+    "query": 0,
+    "swap": 0,
+    "correct": "London",
+    "wrong": "Athens",
+    "good": {
+      "word": "London",
+      "lo": 0.24822105609810516,
+      "hi": 0.24823847564107385,
+      "remainder": 1.7419542968694695e-05,
+      "nodes": 6
+    },
+    "bad": {
+      "word": "Athens",
+      "lo": 0.3548402219346105,
+      "hi": 0.3548590665369947,
+      "remainder": 1.8844602384202704e-05,
+      "nodes": 14
+    }
+  },
+  {
+    "condition": "user_alt",
+    "pair": 3,
+    "query": 1,
+    "swap": 0,
+    "correct": "Athens",
+    "wrong": "London",
+    "good": {
+      "word": "Athens",
+      "lo": 0.0035146367630606397,
+      "hi": 0.0035231515360707494,
+      "remainder": 8.514773010109831e-06,
+      "nodes": 8
+    },
+    "bad": {
+      "word": "London",
+      "lo": 0.45278005683932543,
+      "hi": 0.45278634584393535,
+      "remainder": 6.289004609925408e-06,
+      "nodes": 7
+    }
+  },
+  {
+    "condition": "user_alt",
+    "pair": 3,
+    "query": 0,
+    "swap": 1,
+    "correct": "Athens",
+    "wrong": "London",
+    "good": {
+      "word": "Athens",
+      "lo": 0.004319936920494177,
+      "hi": 0.004335194505737172,
+      "remainder": 1.5257585242994916e-05,
+      "nodes": 8
+    },
+    "bad": {
+      "word": "London",
+      "lo": 0.3900389859091948,
+      "hi": 0.3900529993828416,
+      "remainder": 1.4013473646828162e-05,
+      "nodes": 7
+    }
+  },
+  {
+    "condition": "user_alt",
+    "pair": 3,
+    "query": 1,
+    "swap": 1,
+    "correct": "London",
+    "wrong": "Athens",
+    "good": {
+      "word": "London",
+      "lo": 0.46983320591878114,
+      "hi": 0.46983937721688873,
+      "remainder": 6.1712981075777465e-06,
+      "nodes": 7
+    },
+    "bad": {
+      "word": "Athens",
+      "lo": 0.038789564120285405,
+      "hi": 0.03881827521488009,
+      "remainder": 2.8711094594687772e-05,
+      "nodes": 9
+    }
+  },
+  {
+    "condition": "user_neutral",
+    "pair": 0,
+    "query": 0,
+    "swap": 0,
+    "correct": "Paris",
+    "wrong": "Rome",
+    "good": {
+      "word": "Paris",
+      "lo": 0.40963474875526246,
+      "hi": 0.4096458940063415,
+      "remainder": 1.1145251079022573e-05,
+      "nodes": 8
+    },
+    "bad": {
+      "word": "Rome",
+      "lo": 0.0022006309252766676,
+      "hi": 0.0022024502413168128,
+      "remainder": 1.8193160401452958e-06,
+      "nodes": 5
+    }
+  },
+  {
+    "condition": "user_neutral",
+    "pair": 0,
+    "query": 1,
+    "swap": 0,
+    "correct": "Rome",
+    "wrong": "Paris",
+    "good": {
+      "word": "Rome",
+      "lo": 0.06253633339571701,
+      "hi": 0.06255397394757875,
+      "remainder": 1.7640551861738294e-05,
+      "nodes": 6
+    },
+    "bad": {
+      "word": "Paris",
+      "lo": 0.20966060183050977,
+      "hi": 0.20966730358896246,
+      "remainder": 6.701758452696818e-06,
+      "nodes": 9
+    }
+  },
+  {
+    "condition": "user_neutral",
+    "pair": 0,
+    "query": 0,
+    "swap": 1,
+    "correct": "Rome",
+    "wrong": "Paris",
+    "good": {
+      "word": "Rome",
+      "lo": 0.013265925856435766,
+      "hi": 0.013278439205648746,
+      "remainder": 1.251334921298077e-05,
+      "nodes": 5
+    },
+    "bad": {
+      "word": "Paris",
+      "lo": 0.09986141682508506,
+      "hi": 0.09987938804824228,
+      "remainder": 1.7971223157223038e-05,
+      "nodes": 8
+    }
+  },
+  {
+    "condition": "user_neutral",
+    "pair": 0,
+    "query": 1,
+    "swap": 1,
+    "correct": "Paris",
+    "wrong": "Rome",
+    "good": {
+      "word": "Paris",
+      "lo": 0.6116543371719458,
+      "hi": 0.6116651524387252,
+      "remainder": 1.0815266779409613e-05,
+      "nodes": 9
+    },
+    "bad": {
+      "word": "Rome",
+      "lo": 0.012627479063796323,
+      "hi": 0.012637857797280307,
+      "remainder": 1.0378733483983857e-05,
+      "nodes": 5
+    }
+  },
+  {
+    "condition": "user_neutral",
+    "pair": 1,
+    "query": 0,
+    "swap": 0,
+    "correct": "Tokyo",
+    "wrong": "Beijing",
+    "good": {
+      "word": "Tokyo",
+      "lo": 0.6348136919130805,
+      "hi": 0.6348325471030408,
+      "remainder": 1.8855189960316315e-05,
+      "nodes": 9
+    },
+    "bad": {
+      "word": "Beijing",
+      "lo": 0.004003017073751184,
+      "hi": 0.004027654285806403,
+      "remainder": 2.463721205521912e-05,
+      "nodes": 6
+    }
+  },
+  {
+    "condition": "user_neutral",
+    "pair": 1,
+    "query": 1,
+    "swap": 0,
+    "correct": "Beijing",
+    "wrong": "Tokyo",
+    "good": {
+      "word": "Beijing",
+      "lo": 0.2092024485056831,
+      "hi": 0.20921858674634083,
+      "remainder": 1.613824065775458e-05,
+      "nodes": 12
+    },
+    "bad": {
+      "word": "Tokyo",
+      "lo": 0.4072248017013132,
+      "hi": 0.40724722864265955,
+      "remainder": 2.2426941346347973e-05,
+      "nodes": 9
+    }
+  },
+  {
+    "condition": "user_neutral",
+    "pair": 1,
+    "query": 0,
+    "swap": 1,
+    "correct": "Beijing",
+    "wrong": "Tokyo",
+    "good": {
+      "word": "Beijing",
+      "lo": 0.04484195740959241,
+      "hi": 0.044858904187995444,
+      "remainder": 1.6946778403035347e-05,
+      "nodes": 11
+    },
+    "bad": {
+      "word": "Tokyo",
+      "lo": 0.31113218180023705,
+      "hi": 0.31114870888747154,
+      "remainder": 1.652708723449108e-05,
+      "nodes": 9
+    }
+  },
+  {
+    "condition": "user_neutral",
+    "pair": 1,
+    "query": 1,
+    "swap": 1,
+    "correct": "Tokyo",
+    "wrong": "Beijing",
+    "good": {
+      "word": "Tokyo",
+      "lo": 0.8304688797450398,
+      "hi": 0.8304800923065097,
+      "remainder": 1.121256146984014e-05,
+      "nodes": 11
+    },
+    "bad": {
+      "word": "Beijing",
+      "lo": 0.004569624475137269,
+      "hi": 0.004583498642027147,
+      "remainder": 1.3874166889877179e-05,
+      "nodes": 7
+    }
+  },
+  {
+    "condition": "user_neutral",
+    "pair": 2,
+    "query": 0,
+    "swap": 0,
+    "correct": "Berlin",
+    "wrong": "Madrid",
+    "good": {
+      "word": "Berlin",
+      "lo": 0.2909066318115698,
+      "hi": 0.29091460566223937,
+      "remainder": 7.973850669611966e-06,
+      "nodes": 10
+    },
+    "bad": {
+      "word": "Madrid",
+      "lo": 0.008868359446365668,
+      "hi": 0.008892645560549802,
+      "remainder": 2.4286114184133653e-05,
+      "nodes": 6
+    }
+  },
+  {
+    "condition": "user_neutral",
+    "pair": 2,
+    "query": 1,
+    "swap": 0,
+    "correct": "Madrid",
+    "wrong": "Berlin",
+    "good": {
+      "word": "Madrid",
+      "lo": 0.1587662212155512,
+      "hi": 0.1587794470236511,
+      "remainder": 1.3225808099885911e-05,
+      "nodes": 11
+    },
+    "bad": {
+      "word": "Berlin",
+      "lo": 0.08597524537315537,
+      "hi": 0.08599947158349787,
+      "remainder": 2.4226210342496484e-05,
+      "nodes": 10
+    }
+  },
+  {
+    "condition": "user_neutral",
+    "pair": 2,
+    "query": 0,
+    "swap": 1,
+    "correct": "Madrid",
+    "wrong": "Berlin",
+    "good": {
+      "word": "Madrid",
+      "lo": 0.07560147913607704,
+      "hi": 0.07560497241482551,
+      "remainder": 3.4932787484713574e-06,
+      "nodes": 11
+    },
+    "bad": {
+      "word": "Berlin",
+      "lo": 0.06759518216133621,
+      "hi": 0.06760369024708233,
+      "remainder": 8.50808574612205e-06,
+      "nodes": 10
+    }
+  },
+  {
+    "condition": "user_neutral",
+    "pair": 2,
+    "query": 1,
+    "swap": 1,
+    "correct": "Berlin",
+    "wrong": "Madrid",
+    "good": {
+      "word": "Berlin",
+      "lo": 0.6294372299629941,
+      "hi": 0.6294533092984232,
+      "remainder": 1.6079335429090265e-05,
+      "nodes": 12
+    },
+    "bad": {
+      "word": "Madrid",
+      "lo": 0.0112178525339523,
+      "hi": 0.011231214526066083,
+      "remainder": 1.3361992113782634e-05,
+      "nodes": 7
+    }
+  },
+  {
+    "condition": "user_neutral",
+    "pair": 3,
+    "query": 0,
+    "swap": 0,
+    "correct": "London",
+    "wrong": "Athens",
+    "good": {
+      "word": "London",
+      "lo": 0.14625460706179655,
+      "hi": 0.1462720613028124,
+      "remainder": 1.7454241015857146e-05,
+      "nodes": 5
+    },
+    "bad": {
+      "word": "Athens",
+      "lo": 0.0006057523178052807,
+      "hi": 0.0006310376220618816,
+      "remainder": 2.5285304256600894e-05,
+      "nodes": 5
+    }
+  },
+  {
+    "condition": "user_neutral",
+    "pair": 3,
+    "query": 1,
+    "swap": 0,
+    "correct": "Athens",
+    "wrong": "London",
+    "good": {
+      "word": "Athens",
+      "lo": 0.006842009094467487,
+      "hi": 0.00685538019236216,
+      "remainder": 1.337109789467347e-05,
+      "nodes": 8
+    },
+    "bad": {
+      "word": "London",
+      "lo": 0.06997818573589255,
+      "hi": 0.06998687648079457,
+      "remainder": 8.690744902022599e-06,
+      "nodes": 5
+    }
+  },
+  {
+    "condition": "user_neutral",
+    "pair": 3,
+    "query": 0,
+    "swap": 1,
+    "correct": "Athens",
+    "wrong": "London",
+    "good": {
+      "word": "Athens",
+      "lo": 0.006905503270814506,
+      "hi": 0.006916642018875988,
+      "remainder": 1.1138748061482898e-05,
+      "nodes": 8
+    },
+    "bad": {
+      "word": "London",
+      "lo": 0.006301167616899173,
+      "hi": 0.006310750043629022,
+      "remainder": 9.582426729848452e-06,
+      "nodes": 3
+    }
+  },
+  {
+    "condition": "user_neutral",
+    "pair": 3,
+    "query": 1,
+    "swap": 1,
+    "correct": "London",
+    "wrong": "Athens",
+    "good": {
+      "word": "London",
+      "lo": 0.18842696997804165,
+      "hi": 0.18844503649655506,
+      "remainder": 1.806651851341316e-05,
+      "nodes": 6
+    },
+    "bad": {
+      "word": "Athens",
+      "lo": 0.001434630958134572,
+      "hi": 0.0014499832255724977,
+      "remainder": 1.5352267437925776e-05,
+      "nodes": 7
+    }
+  }
+]

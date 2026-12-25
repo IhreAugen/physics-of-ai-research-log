@@ -15,3 +15,7 @@
 ## 2026-12-24 · Qwen 的单 token 误判与显式答案对照
 
 [初始方案](logs/2026-12-24_word_event/PREREGISTRATION.md)仅有 1/12 组通过单 token 门槛。看到无上下文的分词现象后，追加[词首概率检验](logs/2026-12-24_word_event/WORD_EVENT.md)，实际完成 8 个事实问题和 32 个假想首都条件。原有 144 条贪心续写暴露出间接题的困难，随后登记[配对对照](logs/2026-12-24_word_event/MATCHED_CONTROL.md)。两种显式提示都救回了全部 13 个失败样例。保留原始失败、后续对照及各阶段哈希。[完整记录](logs/2026-12-24_word_event/README.md) · [复核与限制](RESEARCH_PLAN.md)
+
+## 2026-12-25 · 国家提示与中间层交换
+
+[主实验](logs/2026-12-25_country_bridge_midpoint/PREREGISTRATION.md)的国家提取只达到 9/16，随后登记[记录顺序对照](logs/2026-12-25_country_bridge_midpoint/ORDER_FOLLOWUP.md)。两种助手预填都能稳定给出相应首都后，登记[固定中点干预](logs/2026-12-25_country_bridge_midpoint/MIDPOINT_PREREG.md)。保存原有失败、64 组词首事件、32 个方向和 128 条干预续写。[实验全文](logs/2026-12-25_country_bridge_midpoint/README.md) · [复核脚本](reproduce/verify_country_bridge.py)
